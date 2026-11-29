@@ -1,0 +1,248 @@
+{
+ "_note": "Shape example taken from the Turin map (engine concrete/0.3). Copy the structure, not the content. Keys starting with _ are comments: leave them out of the real file.",
+ "meta": {
+  "id": "<city-id>",
+  "name": "<City>",
+  "engine": "concrete/0.3",
+  "source": "kon",
+  "updated": "YYYY-MM-DD"
+ },
+ "cfg": {
+  "baseFile": "base.json",
+  "mapsLink": "pin"
+ },
+ "cc": "(already filled in the skeleton city.json: keep it)",
+ "data": {
+  "routes": [],
+  "sights": [
+   {
+    "id": "civicorifugio",
+    "name": "Palazzo Civico air-raid shelter",
+    "lat": 45.073,
+    "lon": 7.6815,
+    "main": false,
+    "opt": false,
+    "blurb": "A 1940 shelter 10 m under the town hall's courtyard: 20 × 3 m for 50 staff, rusting gas-tight doors and original wall signs.",
+    "when": "Free visits since 2017; current schedule not found.",
+    "nv": true,
+    "q": "Palazzo Civico, Piazza Palazzo di Città 1, Torino",
+    "days": null,
+    "k": "under",
+    "v": "B",
+    "ip": [
+     4,
+     3
+    ]
+   },
+   {
+    "id": "lavazza",
+    "name": "Lavazza's first shop",
+    "lat": 45.0725,
+    "lon": 7.681,
+    "main": false,
+    "opt": false,
+    "blurb": "Luigi Lavazza's 1895 grocery where he began blending coffee, now a café with company photos.",
+    "when": "Café hours.",
+    "nv": false,
+    "q": "San Tommaso 10, Via San Tommaso 10, Torino",
+    "days": null,
+    "k": "cafe",
+    "v": "B",
+    "ip": [
+     3,
+     3
+    ]
+   },
+   {
+    "id": "baci",
+    "name": "\"Baci Urbani\"",
+    "lat": 45.07266,
+    "lon": 7.6825,
+    "main": false,
+    "opt": false,
+    "blurb": "An oversized metal \"piercing\" ring stuck into the corner of an 18th-century building. It was meant as a temporary art installation and never removed.",
+    "when": "",
+    "nv": false,
+    "q": "Via Palazzo di Città 19, Torino",
+    "days": null,
+    "k": "relic",
+    "v": "B",
+    "ip": [
+     2,
+     1
+    ],
+    "pin": "a",
+    "f": 3,
+    "pid": "<Google place id if found>"
+   }
+  ],
+  "offmap": [
+   {
+    "name": "Cesana Pariol bobsleigh/luge track",
+    "blurb": "A long zig-zag \"serpentone\" of concrete and sheet metal down a larch slope, with refrigeration plant and stands. It is the nearest thing in Italy to Sarajevo's Trebević track.",
+    "when": "€9M has been allocated for (partial) demolition and \"rinaturalizzazione\".",
+    "q": "Pista di bob Cesana Pariol, Cesana Torinese"
+   }
+  ]
+ },
+ "guide": {
+  "civicorifugio": {
+   "t": "Palazzo Civico air-raid shelter",
+   "l": "minor stop",
+   "p": [
+    "Ten metres under the Cortile d'Onore of the town hall lies a shelter built in 1940 for city staff: a single room 20 by 3 metres for 50 people, with its original gas-tight doors and the signs painted on the walls.",
+    "It was built in the first months of the war, when everyone feared gas attacks as in 1915–18, hence the heavy airtight doors. It's a small, intact time capsule compared with the big public shelters like Piazza Risorgimento.",
+    "Free visits have been offered since 2017, with guided visits for groups on the fourth Tuesday of the month booked through the Cerimoniale office. I could not find the current schedule."
+   ],
+   "s": "GuidaTorino. Map pin approximate"
+  },
+  "lavazza": {
+   "t": "Lavazza's first shop",
+   "l": "minor stop",
+   "p": [
+    "Luigi Lavazza's grocery of 1895 at Via San Tommaso 10, where he started buying coffee from different countries and blending it, the idea that built the brand. It's now the \"San Tommaso 10\" café and restaurant, with company-history photos on the walls.",
+    "Lavazza is still a Turin family company and one of the world's biggest coffee roasters; espresso as Italians drink it was largely shaped by Turin firms and Turin inventions (the first espresso machine patent was filed here in 1884). Have an espresso where it started."
+   ],
+   "s": "Lavazza; Michelin guide. Map pin approximate"
+  },
+  "baci": {
+   "t": "\"Baci Urbani\"",
+   "l": "minor stop",
+   "p": [
+    "Look up at the fourth-floor corner of Piazzetta Corpus Domini 19: an oversized metal ring pierces the corner of an 18th-century building, like an earring. It is *Baci Urbani*, \"urban kisses\", an art installation meant to be temporary that was simply never taken down.",
+    "It's a small joke on an old building, and a good example of Turin's habit of contemporary art in its historic streets (the upside-down David and the bull bursting from a wall are others on this map). Most people walk underneath without noticing it.",
+    "The little square around it, with the church of Corpus Domini, is where a legendary miracle of the host is said to have happened in 1453."
+   ],
+   "s": "Report on Turin's pass-by sights, Oct 2026"
+  }
+ },
+ "offids": [
+  "cesana"
+ ],
+ "routes": [
+  {
+   "id": "1",
+   "name": "Quadrilatero and Porta Palazzo: cannonballs, ice-houses and the arsenal",
+   "color": "#e6194b",
+   "days": "Tue–Sat",
+   "dset": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "when": "The Mercato Centrale is closed on Mondays and Sundays; Al Bicerin closes on Wednesdays.",
+   "summary": "The town-hall shelter, the lost civic tower, the pierced palazzo, Lavazza's first shop, the Duomo meridian, Rousseau's church, a 1682 pharmacy, the bull in the wall, the 1706 cannonballs, a bicerin, the ice-houses under the market, the arsenal plaque, Ponte Mosca and the old Ceres terminus. About 3 km.",
+   "stops": [
+    "civicorifugio",
+    "lavazza",
+    "baci"
+   ]
+  }
+ ],
+ "tours": [
+  {
+   "id": "siege",
+   "kind": "era",
+   "name": "Sieges, science and the guillotine: 18th-century Turin",
+   "color": "#8d6e63",
+   "intro": "In 1706 a French army besieged Turin; its shot is still in the walls and its tunnels under the Cittadella. The century that followed measured the meridian, opened the cafés and ended with a French guillotine in Piazza Carlina.",
+   "how": "On foot, west to east across the old centre. Book the Pietro Micca tunnels ahead.",
+   "tags": [
+    "History",
+    "War",
+    "Science",
+    "Food and drink"
+   ],
+   "stops": [
+    {
+     "id": "mastio",
+     "note": "The 1564 keep, the only part of the Cittadella that held out in 1706 and still stands."
+    },
+    {
+     "id": "micca",
+     "note": "The counter-mine galleries where Pietro Micca fired the mine on the night of 29–30 August 1706.",
+     "tag": "fact"
+    },
+    {
+     "id": "beccaria",
+     "note": "Beccaria measured his geodetic baseline from here in 1760; the obelisk went up in 1808."
+    }
+   ],
+   "story": [
+    "The century opens with the siege of 1706: 117 days, a war fought partly underground in the counter-mine galleries, and Pietro Micca's mine. The shot fired into the city was later walled into façades as memorials.",
+    "Peace built a capital of science and cafés: Beccaria's meridian baseline (1760), the Academy of Sciences and its observatory, Del Cambio, Al Bicerin, Fiorio.",
+    "It closes with the French: from 1798 Piazza Carlina became the Place de la Liberté and its guillotine."
+   ],
+   "era": "1706–1814",
+   "y": 1706
+  }
+ ],
+ "plans": [
+  {
+   "id": "d4",
+   "name": "3–5 days",
+   "short": "3–5 days",
+   "note": "Two walks a day, by area.",
+   "routes": [
+    {
+     "id": "1a",
+     "name": "Day 1 morning: <area>",
+     "color": "#e6194b",
+     "days": "Tue–Sat",
+     "dset": [
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "when": "The Mercato Centrale is closed on Mondays and Sundays; Al Bicerin closes on Wednesdays.",
+     "summary": "The town-hall shelter, the lost civic tower, the pierced palazzo, Lavazza's first shop, the Duomo meridian, Rousseau's church, a 1682 pharmacy, the bull in the wall, the 1706 cannonballs, a bicerin, the ice-houses under the market, the arsenal plaque, Ponte Mosca and the old Ceres terminus. About 3 km.",
+     "stops": [
+      "civicorifugio",
+      "lavazza",
+      "baci"
+     ]
+    }
+   ],
+   "flavours": [
+    {
+     "id": "uncommon",
+     "name": "Uncommon",
+     "note": "Odd corners, few famous names.",
+     "routes": [
+      {
+       "id": "u1a",
+       "name": "Day 1 morning: <area>",
+       "color": "#e6194b",
+       "days": "Tue–Sat",
+       "dset": [
+        2,
+        3,
+        4,
+        5,
+        6
+       ],
+       "when": "The Mercato Centrale is closed on Mondays and Sundays; Al Bicerin closes on Wednesdays.",
+       "summary": "The town-hall shelter, the lost civic tower, the pierced palazzo, Lavazza's first shop, the Duomo meridian, Rousseau's church, a 1682 pharmacy, the bull in the wall, the 1706 cannonballs, a bicerin, the ice-houses under the market, the arsenal plaque, Ponte Mosca and the old Ceres terminus. About 3 km.",
+       "stops": [
+        "civicorifugio",
+        "lavazza"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "evdata": {
+  "EV": [],
+  "CLOSED": [],
+  "LATER": [],
+  "start": null,
+  "note": ""
+ },
+ "paths": null
+}

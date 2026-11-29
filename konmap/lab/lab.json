@@ -12,6 +12,12 @@
    "name": "Rome (web search test)",
    "engine": "concrete/0.3",
    "trying": "research with plain web search"
+  },
+  {
+   "id": "athens-ws",
+   "name": "Athens (exhaustive search test)",
+   "engine": "concrete/0.3",
+   "trying": "exhaustive plain web search"
   }
  ]
 }

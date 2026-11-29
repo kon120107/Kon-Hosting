@@ -1,0 +1,75 @@
+{
+ "meta": {
+  "id": "athens-ws",
+  "name": "Athens (exhaustive search test)",
+  "engine": "concrete/0.3",
+  "source": "kon",
+  "updated": "2026-11-29"
+ },
+ "cfg": {
+  "baseFile": "base.json",
+  "mapsLink": "pin"
+ },
+ "cc": {
+  "lat": 37.98,
+  "core": [
+   [
+    37.962,
+    23.712
+   ],
+   [
+    37.992,
+    23.752
+   ]
+  ],
+  "center": [
+   [
+    37.9,
+    23.62
+   ],
+   [
+    38.07,
+    23.88
+   ]
+  ],
+  "labels": [
+   [
+    37.9755,
+    23.7348,
+    "Athens",
+    "big city"
+   ],
+   [
+    37.942,
+    23.646,
+    "Piraeus",
+    "city"
+   ]
+  ],
+  "attr": "Streets, rail and rivers: © OpenStreetMap contributors (ODbL). Coast: OSM via @geo-maps. Outer roads: Natural Earth.",
+  "baseOn": "Base map: OpenStreetMap — every street in central Athens and Piraeus, main roads, rail and rivers across Attica.",
+  "lists": [],
+  "extrasNote": "Off the planned walks: add them with Custom, or go on their own.",
+  "helpNote": "Test build: researched with ordinary web search only.",
+  "slug": "athens-ws",
+  "name": "Athens (exhaustive search test)"
+ },
+ "data": {
+  "routes": [],
+  "sights": [],
+  "offmap": []
+ },
+ "guide": {},
+ "offids": [],
+ "evdata": {
+  "EV": [],
+  "CLOSED": [],
+  "LATER": [],
+  "start": null,
+  "note": ""
+ },
+ "routes": [],
+ "paths": null,
+ "tours": [],
+ "plans": []
+}

@@ -109,4 +109,7 @@ Plovdiv 1.0 (replaced by cities/plovdiv) · Apps (HTML holder prototype). Old Gi
   base), kit in `konmap/tests/rome-ws/` (KICKOFF, BRIEF, LOG, STATUS, example-city.json). New `tools/check_city.py`
   checks a city file against "Done means done" (fields, guides ≥2 paragraphs, one walk per stop, walk/leg lengths,
   tour/plan ids, distance to mapped streets).
+- 2026-11-29 — Athens exhaustive-search test set up in KonMap Lab: city `athens-ws` (skeleton, Athens OSM base), kit in
+  `konmap/tests/athens-ws/` (KICKOFF, BRIEF with a ≥600-search floor, subagent lanes per zone, S/K origin marks,
+  saturation rule; example file from Turin so the old Athens stays unseen).
 
