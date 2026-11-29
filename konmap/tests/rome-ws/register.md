@@ -41,12 +41,10 @@ Pancrazio (1849 shell scars, Museo della Repubblica Romana), Fontanone (La grand
 Biblioteca/Accademia dei Lincei (Corsiniana), Orto Botanico, Monteverde Vecchio villini, Villa Pamphilj, Trastevere
 station, Ponte Sisto.
 
-### Testaccio–Ostiense–Garbatella (planned batch 2)
-Non-Catholic Cemetery (Keats, Shelley, Gramsci), Pyramid of Cestius, Monte Testaccio (amphora hill), ex-Mattatoio,
-Palazzo delle Poste Aventino (Libera, 1933–35), Porta San Paolo (10 Sept 1943 battle), Centrale Montemartini,
-Gazometro, ex-Mercati Generali, Ponte di Ferro (Ponte dell'Industria), Garbatella lotti + Albergo Rosso (Sabbatini),
-Teatro Palladium, San Paolo fuori le Mura, ex-Mira Lanza / Teatro India, Ponte Settimia Spizzichino, Aventine
-keyhole, Santa Sabina, Giardino degli Aranci, Checchino (amphora cellar), Ostiense street art.
+### Testaccio–Ostiense–Garbatella — BUILT in batch 2 (21 stops); left as leads:
+Montagnola 1943 monument, Giardino degli Aranci, Checchino (amphora cellar), Wall of Fame (Via dei Magazzini Generali),
+Ponte della Scienza, Roma Tre rectorate (ex-Vetrerie), Garbatella school and baths (Sabbatini lots 12–13), San Saba,
+Terme di Caracalla (shelters?), Ostiense necropolis (new 2026 finds), Città dell'Altra Economia.
 
 ### Esquilino–San Lorenzo–Pigneto
 Santa Maria Maggiore, Porta Magica (Piazza Vittorio), Termini (Montuori 1950 'dinosaur'), Santa Maria degli Angeli

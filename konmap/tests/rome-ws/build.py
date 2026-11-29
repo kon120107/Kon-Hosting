@@ -7,7 +7,7 @@ import importlib.util, json, os, glob, datetime
 HERE = os.path.dirname(os.path.abspath(__file__))
 CITY = os.path.join(HERE, '..', '..', 'cities', 'rome-ws', 'city.json')
 LISTS = [["A", "Classics"], ["C", "Churches & relics"], ["H", "Micro-history"], ["M", "Modern & concrete"],
-         ["T", "Cafés & thinkers"], ["L", "Libraries & science"], ["U", "Underground"], ["F", "Film & books"]]
+         ["T", "Cafés & thinkers"], ["L", "Libraries & science"], ["U", "Underground"], ["F", "Film & books"], ["X", "Cemeteries & campuses"]]
 d = json.load(open(CITY))
 sights, guide, routes, tours, offmap, offids, plans = [], {}, [], [], [], [], []
 for f in sorted(glob.glob(os.path.join(HERE, 'src', 'b*.py'))):
