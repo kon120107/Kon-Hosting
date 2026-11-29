@@ -105,3 +105,8 @@ Plovdiv 1.0 (replaced by cities/plovdiv) · Apps (HTML holder prototype). Old Gi
   with Locate on it names the area you are in. Loader: `cfg.areasFile` resolved like reportsFile; `window.KONMAP_ROOT`
   overrides ROOT (the Lab launcher sits in lab/). Method and categories: project doc claude/athens/athens-areas.md.
   Main KonMap artifact not republished (no visible change there).
+- 2026-11-29 — Rome web-search test set up in KonMap Lab: city `rome-ws` (skeleton city.json, base.json = Rome's OSM
+  base), kit in `konmap/tests/rome-ws/` (KICKOFF, BRIEF, LOG, STATUS, example-city.json). New `tools/check_city.py`
+  checks a city file against "Done means done" (fields, guides ≥2 paragraphs, one walk per stop, walk/leg lengths,
+  tour/plan ids, distance to mapped streets).
+

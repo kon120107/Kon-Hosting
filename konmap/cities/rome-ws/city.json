@@ -1,0 +1,93 @@
+{
+ "meta": {
+  "id": "rome-ws",
+  "name": "Rome (web search test)",
+  "engine": "concrete/0.3",
+  "source": "kon",
+  "updated": "2026-11-29"
+ },
+ "cfg": {
+  "baseFile": "base.json",
+  "mapsLink": "pin"
+ },
+ "cc": {
+  "slug": "rome-ws",
+  "name": "Rome (web search test)",
+  "lat": 41.9,
+  "core": [
+   [
+    41.885,
+    12.462
+   ],
+   [
+    41.912,
+    12.5
+   ]
+  ],
+  "center": [
+   [
+    41.88,
+    12.455
+   ],
+   [
+    41.915,
+    12.505
+   ]
+  ],
+  "labels": [
+   [
+    41.8986,
+    12.4769,
+    "Rome",
+    "big city"
+   ],
+   [
+    41.902,
+    12.454,
+    "Vatican",
+    "minor"
+   ],
+   [
+    41.888,
+    12.47,
+    "Trastevere",
+    "minor"
+   ],
+   [
+    41.8336,
+    12.465,
+    "EUR",
+    "minor"
+   ],
+   [
+    41.733,
+    12.285,
+    "Ostia",
+    "minor"
+   ]
+  ],
+  "attr": "Streets, parks, rail, Tevere and Aniene: © OpenStreetMap contributors (ODbL), Geofabrik extract Dec 2023. Coast: OSM via @geo-maps. Outer rivers and roads: Natural Earth.",
+  "baseOn": "Base map: OpenStreetMap streets, parks and water for all of Rome inside and around the GRA, out to Ostia, Fiumicino and Maccarese (extract of Dec 2023).",
+  "lists": [],
+  "extrasNote": "Off the planned walks: add them with Custom, or go on their own.",
+  "helpNote": "Test build: researched with ordinary web search only."
+ },
+ "data": {
+  "routes": [],
+  "sights": [],
+  "offmap": []
+ },
+ "guide": {},
+ "offids": [],
+ "evdata": {
+  "EV": [],
+  "CLOSED": [],
+  "LATER": [],
+  "start": null,
+  "note": ""
+ },
+ "routes": [],
+ "paths": null,
+ "tours": [],
+ "plans": []
+}

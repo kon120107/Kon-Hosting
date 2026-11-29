@@ -1,0 +1,245 @@
+{
+ "_note": "Shape example taken from the Athens map (engine concrete/0.3). Copy the structure, not the content. Keys starting with _ are comments: leave them out of the real file.",
+ "meta": {
+  "id": "<city-id>",
+  "name": "<City>",
+  "engine": "concrete/0.3",
+  "source": "kon",
+  "updated": "YYYY-MM-DD"
+ },
+ "cfg": {
+  "baseFile": "base.json",
+  "mapsLink": "pin"
+ },
+ "cc": "(already filled in cities/rome-ws/city.json: keep it)",
+ "data": {
+  "routes": [],
+  "sights": [
+   {
+    "id": "zenetos-school",
+    "name": "Zenetos's Circular School",
+    "lat": 37.94171,
+    "lon": 23.73788,
+    "main": true,
+    "opt": false,
+    "blurb": "A disc-shaped school of the 1970s wrapped in sun-tuned louvres: the best-known built work of Greece's great utopian modernist.",
+    "when": "Working state school with about 1,500 pupils: view from outside, not at school-run times.",
+    "nv": false,
+    "q": "Strongylo Scholeio, Agios Dimitrios",
+    "days": null,
+    "k": "arch",
+    "v": "A",
+    "ip": [
+     5,
+     4
+    ]
+   },
+   {
+    "id": "areopagus",
+    "name": "Areopagus",
+    "lat": 37.9723,
+    "lon": 23.7235,
+    "main": false,
+    "opt": false,
+    "blurb": "The rock of the ancient court where St Paul spoke to the Athenians; a bronze plaque has his speech.",
+    "when": "Free; slippery steps (2025 works may have changed them).",
+    "nv": false,
+    "q": "Areopagus Hill",
+    "days": null,
+    "k": "relic",
+    "v": "K",
+    "ip": [
+     3,
+     4
+    ]
+   },
+   {
+    "id": "pnyx",
+    "name": "Pnyx",
+    "lat": 37.9718,
+    "lon": 23.7194,
+    "main": true,
+    "opt": false,
+    "blurb": "Where the Athenian assembly met: a rock-cut speaker's platform and 58 niches for votives to Zeus Hypsistos. Free.",
+    "when": "Free, always; mornings best.",
+    "nv": false,
+    "q": "Pnyx, Athens",
+    "days": null,
+    "k": "relic",
+    "v": "K",
+    "ip": [
+     5,
+     4
+    ],
+    "pin": "a",
+    "f": 3,
+    "pid": "<Google place id if found>"
+   }
+  ],
+  "offmap": [
+   {
+    "name": "Myloi rolling-stock graveyard, Argolida",
+    "blurb": "An abandoned junction of the dead Peloponnese metre-gauge network with rusting trains on its sidings, about 2 hours from Athens.",
+    "when": "Unverified since 2018; check recent photos before going.",
+    "q": "Stathmos Mylon, Argolida"
+   }
+  ]
+ },
+ "guide": {
+  "zenetos-school": {
+   "t": "Zenetos's Circular School",
+   "l": "main stop",
+   "p": [
+    "A round, three-storey concrete school sits in a grid of ordinary apartment blocks, its southern half wrapped in layered louvred overhangs set to the angle of the sun. Takis Zenetos designed it in 1969–76 so that the classrooms could open into one huge hall; it is his most famous built work and the counterpart of his Lycabettus Theatre.",
+    "Zenetos (1926–77) was the visionary of Greek modernism: in 1962 he published 'Electronic Urbanism', a city of floating structures and remote work decades before the internet. Most of his houses have been altered or destroyed; this school, renovated from 2000, is the place where his ideas still stand at full size. The TEE heritage register says he 'broadened the international brutalist code in an imaginative way'.",
+    "It is a working school, so look from the street. Walk round the curve to see how the louvres change depth with orientation."
+   ],
+   "s": "TEE architecture register; archetype.gr; Athens master research (Oct 2026)."
+  },
+  "areopagus": {
+   "t": "Areopagus",
+   "l": "minor stop",
+   "p": [
+    "The hill of Ares below the Acropolis was the seat of the oldest court; tradition says St Paul preached here (Acts 17), recorded on a bronze plaque at the foot. The polished rock steps are slippery; a 2025 project reworked the plateau."
+   ],
+   "s": "K1 (Nov 2026)."
+  },
+  "pnyx": {
+   "t": "Pnyx",
+   "l": "main stop",
+   "p": [
+    "On this hill the citizens of Athens met in assembly; Themistocles, Pericles and Demosthenes spoke from the rock-cut bema, about 8.35 m wide with side steps (its last phase c. 340–330 BC). The view to the Acropolis is the one they had.",
+    "Find-it: east of the bema, 58 small niches cut in the rock held votive plaques to Zeus Hypsistos, a healing god of later antiquity (Forsén 1993). Look also for the cuttings of two unfinished stoas and for the quarry marks. The astronomer Meton set up a heliotropion here in 433 BC; no trace is known."
+   ],
+   "s": "K1 (Nov 2026); Forsén (Hesperia 1993)."
+  }
+ },
+ "offids": [
+  "myloi"
+ ],
+ "routes": [
+  {
+   "id": "1",
+   "name": "Acropolis, the hills and the Observatory",
+   "color": "#e6194b",
+   "days": "Daily; Acropolis winter 8–17",
+   "dset": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "when": "Start at the Acropolis opening slot; the Observatory visitor centre opens in the evening, so end there or come back.",
+   "summary": "The Acropolis for its curves and scars, the quiet North Slope caves, the Theatre of Dionysus, then over the Areopagus to Pikionis's paths, the Pnyx and the Observatory hill.",
+   "stops": [
+    "areopagus",
+    "pnyx"
+   ]
+  }
+ ],
+ "tours": [
+  {
+   "id": "church-eras",
+   "kind": "theme",
+   "theme": "Church hunt",
+   "era": "5th century–2020",
+   "name": "Church hunt through the ages: one day in the centre",
+   "color": "#3949ab",
+   "tags": [
+    "Sacred",
+    "History"
+   ],
+   "intro": "Athens's religious buildings are best where one era sits inside another: a column through a roof, a church made of carvings, a chapel under a ministry, a cave church, a Bauhaus pulpit, a mosque with no minaret. One clue per stop.",
+   "how": "On foot plus one metro hop to Votanikos (or end at Loumbardiaris). Churches open mornings; the Christuskirche only on Sunday, Agioi Isidoroi 9–12.",
+   "story": [
+    "Athens was a small town when it became the capital in 1834, and the planners of King Otto demolished dozens of Byzantine churches to lay out the new streets; the survivors are scattered among shops and offices. That is why the hunt is good here: every old church is a survivor of a plan.",
+    "The order is chronological: early Christian foundations, Byzantine churches built of spolia, Ottoman-era chapels, the Bavarian 19th century, then the modernists and the new mosque."
+   ],
+   "stops": [
+    {
+     "id": "megali-panagia",
+     "note": "5th century: trace four apses in the courtyard of Hadrian's Library."
+    },
+    {
+     "id": "ag-ioannis-kolona",
+     "note": "Roman column through a chapel roof; fevers were tied to it with thread. Find the capital among the branches."
+    }
+   ],
+   "off": [
+    "omorfokklisia",
+    "davelis-cave"
+   ]
+  }
+ ],
+ "plans": [
+  {
+   "id": "d4",
+   "name": "3–5 days",
+   "short": "3–5 days",
+   "note": "Two walks a day, by area. The last day is for a longer stay.",
+   "routes": [
+    {
+     "id": "1a",
+     "name": "Day 1 morning: <area>",
+     "color": "#e6194b",
+     "days": "Daily; Acropolis winter 8–17",
+     "dset": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "when": "Start at the Acropolis opening slot; the Observatory visitor centre opens in the evening, so end there or come back.",
+     "summary": "The Acropolis for its curves and scars, the quiet North Slope caves, the Theatre of Dionysus, then over the Areopagus to Pikionis's paths, the Pnyx and the Observatory hill.",
+     "stops": [
+      "areopagus",
+      "pnyx"
+     ]
+    }
+   ],
+   "flavours": [
+    {
+     "id": "uncommon",
+     "name": "Uncommon",
+     "note": "Odd corners, few famous names.",
+     "routes": [
+      {
+       "id": "u1a",
+       "name": "Day 1 morning: <area>",
+       "color": "#e6194b",
+       "days": "Daily; Acropolis winter 8–17",
+       "dset": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+       ],
+       "when": "Start at the Acropolis opening slot; the Observatory visitor centre opens in the evening, so end there or come back.",
+       "summary": "The Acropolis for its curves and scars, the quiet North Slope caves, the Theatre of Dionysus, then over the Areopagus to Pikionis's paths, the Pnyx and the Observatory hill.",
+       "stops": [
+        "pnyx"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "evdata": {
+  "EV": [],
+  "CLOSED": [],
+  "LATER": [],
+  "start": null,
+  "note": ""
+ },
+ "paths": null
+}

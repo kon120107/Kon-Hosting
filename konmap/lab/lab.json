@@ -1,6 +1,17 @@
 {
  "default": "athens",
  "cities": [
-  {"id": "athens", "name": "Athens", "engine": "concrete/0.3", "trying": "Areas"}
+  {
+   "id": "athens",
+   "name": "Athens",
+   "engine": "concrete/0.3",
+   "trying": "Areas"
+  },
+  {
+   "id": "rome-ws",
+   "name": "Rome (web search test)",
+   "engine": "concrete/0.3",
+   "trying": "research with plain web search"
+  }
  ]
 }
