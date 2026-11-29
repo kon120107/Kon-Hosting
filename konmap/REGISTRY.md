@@ -5,7 +5,7 @@
 | Artifact | Slug | Holds |
 |---|---|---|
 | KonMap | `4a7c9607-30c8-4227-9c02-8a2602db3250` | launcher, all engines, all migrated cities |
-| KonMap Lab | not created yet | experiments; created on the first one |
+| KonMap Lab | `c466c4e7-a3af-45a2-81e9-59b6ca27285e` | experiments: launcher `lab/index.html` (published as `index.html`) + `lab/lab.json`, the same engine and city files; now Athens with the Areas trial |
 
 Republish from this folder with `publish_files` (patch mode: send only the files that changed).
 
@@ -98,4 +98,10 @@ Plovdiv 1.0 (replaced by cities/plovdiv) · Apps (HTML holder prototype). Old Gi
   `destination_place_id`; a city with `cfg.mapsLink:'pin'` (Plovdiv) links places without a pid to the pin's
   coordinates instead of a text search. Other cities unchanged (no pid, no mapsLink). Register:
   project doc claude/plovdiv/plovdiv-pin-check-2026-11-26.md.
-
+- 2026-11-29 — KonMap Lab created (c466c4e7…). Trial "Areas" on Athens: concrete/0.3 gets a module that runs only when
+  `window.KONMAP_LAB` is set and the city has `cfg.areasFile` (main KonMap unchanged: checked Athens and Rome, no tab, no
+  errors). An Areas tab paints hand-drawn areas from cities/athens/areas.json (47 inner-ring areas, 6 lenses: Walk through,
+  Buildings, Street life, After dark, Watch yourself, Green & high ground); tap an area for text, "keep going" and sources;
+  with Locate on it names the area you are in. Loader: `cfg.areasFile` resolved like reportsFile; `window.KONMAP_ROOT`
+  overrides ROOT (the Lab launcher sits in lab/). Method and categories: project doc claude/athens/athens-areas.md.
+  Main KonMap artifact not republished (no visible change there).

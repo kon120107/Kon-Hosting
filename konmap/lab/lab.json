@@ -1,0 +1,6 @@
+{
+ "default": "athens",
+ "cities": [
+  {"id": "athens", "name": "Athens", "engine": "concrete/0.3", "trying": "Areas"}
+ ]
+}

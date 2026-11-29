@@ -3648,6 +3648,167 @@ function gExtra(s){
     '</div><div class="lgh">Tap a pin</div><p class="lgt">The card shows the essentials and Star / Fade. “More” (or “Read the guide”) opens the full view with route, scores, tours, your rating and Visited.</p></div>';
   dl.insertAdjacentHTML('beforebegin',h);
 })();
+// ---- module areas (Lab, 29 Nov 2026): an "Areas" tab that paints the city by what people write about its streets ----
+// Only in KonMap Lab (window.KONMAP_LAB) and only for a city with cfg.areasFile. One lens at a time:
+// level lenses (0–3, one colour, stronger = darker) or category lenses (one colour per kind). Tap an area for
+// what walking through it is like, where to keep going, and the sources. Places are hidden unless asked for.
+if(window.KONMAP_LAB && CFG.areasFile){ (function(){
+  var AR={d:null, lens:sget(SK+'arlens','walk')||'walk', sel:null, pins:!!sget(SK+'arpins',false), here:null, lastMe:null};
+  map.createPane('areas'); map.getPane('areas').style.zIndex=160;
+  var arRen=L.svg({pane:'areas',padding:.5});
+  var arLG=L.layerGroup(), arTop=L.layerGroup(), arLbl=L.layerGroup();
+  HINT.areas='Painted by what people say about the streets. Pick a lens, tap an area.';
+  function dark(){ var t=document.documentElement.getAttribute('data-theme'); if(t) return t==='dark'; try{ return matchMedia('(prefers-color-scheme: dark)').matches; }catch(e){ return false; } }
+  function lens(){ var l=AR.d.lenses.filter(function(x){ return x.id===AR.lens; })[0]; return l||AR.d.lenses[0]; }
+  function lensById(id){ return AR.d.lenses.filter(function(x){ return x.id===id; })[0]; }
+  function cat(l,id){ return (l.cats||[]).filter(function(c){ return c.id===id; })[0]; }
+  function vals(a,l){ var v=a.v[l.id]; return v==null?[]:(Array.isArray(v)?v:[v]); }
+  function paint(a,l){
+    var v=a.v[l.id];
+    if(l.type==='level'){ v=+v||0; if(!v) return null; return {c:mix(l.color,[0,.3,.6,1][v]),o:[0,.3,.6,1][v]}; }
+    var c=cat(l,vals(a,l)[0]); return c?{c:c.color,o:1}:null;
+  }
+  function mix(hex,t){ var b=dark()?0:255, n=parseInt(hex.slice(1),16), r=n>>16&255, g=n>>8&255, bl=n&255;
+    function m(c){ return Math.round(b+(c-b)*t); } return 'rgb('+m(r)+','+m(g)+','+m(bl)+')'; }
+  function centroid(p){ var la=0,lo=0; p.forEach(function(x){ la+=x[0]; lo+=x[1]; }); return [la/p.length,lo/p.length]; }
+  function inPoly(pt,p){ var x=pt[1],y=pt[0],ins=false; for(var i=0,j=p.length-1;i<p.length;j=i++){ var xi=p[i][1],yi=p[i][0],xj=p[j][1],yj=p[j][0]; if(((yi>y)!==(yj>y))&&(x<(xj-xi)*(y-yi)/(yj-yi)+xi)) ins=!ins; } return ins; }
+  function byId(id){ return AR.d.areas.filter(function(a){ return a.id===id; })[0]; }
+
+  // tab + pane
+  var seg=document.querySelector('.tabs .seg[role=tablist]');
+  var tb=document.createElement('button'); tb.id='tAreas'; tb.type='button'; tb.setAttribute('role','tab'); tb.setAttribute('aria-selected','false'); tb.textContent='Areas';
+  seg.insertBefore(tb,$('tEvents'));
+  var n=0; each(seg.querySelectorAll('button'),function(x){ if(!x.hidden) n++; }); seg.style.gridTemplateColumns='repeat('+n+',1fr)'; seg.style.display=n<2?'none':'';
+  var p=document.createElement('div'); p.className='pane'; p.id='pAreas'; p.hidden=true;
+  p.innerHTML='<div id="arHere" class="arhere" hidden></div>'+
+    '<div id="arCard" class="arcard" hidden></div>'+
+    '<div class="arlens" id="arLens" role="group" aria-label="Lens"></div>'+
+    '<p class="note" id="arNote"></p><div class="arleg" id="arLeg"></div>'+
+    '<label class="tgl"><input type="checkbox" id="arPins"> Show places too</label>'+
+    '<div class="sec" id="arListH">Areas</div><ul class="arlist" id="arList"></ul>'+
+    '<p class="note" id="arAbout"></p>';
+  $('pEvents').parentNode.insertBefore(p,$('pEvents'));
+  var st=document.createElement('style');
+  st.textContent='.leaflet-areas-pane{mix-blend-mode:multiply;filter:blur(3px);opacity:.45}html.ar-dark .leaflet-areas-pane{mix-blend-mode:screen;opacity:.5}'+
+    '.arlens{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:4px 0 8px}.arlens button{font-size:12.5px;padding:8px 4px;border:1px solid var(--line);background:var(--panel);color:var(--fg);border-radius:8px}'+
+    '.arlens button[aria-pressed="true"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}'+
+    '.arleg{display:flex;flex-wrap:wrap;gap:4px 12px;margin:2px 0 10px;font-size:12.5px}.arleg span{display:inline-flex;align-items:center;gap:6px}.arleg i{width:14px;height:14px;border-radius:4px;display:inline-block}'+
+    '.arlist{list-style:none;margin:0;padding:0}.arlist li{display:flex;align-items:center;gap:8px;padding:9px 2px;border-top:1px solid var(--line);cursor:pointer}.arlist li i{flex:none;width:12px;height:12px;border-radius:3px}.arlist li small{margin-left:auto;color:var(--muted);font-size:11.5px;text-align:right}'+
+    '.arlist li.off{color:var(--muted)}.arcard{border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:0 0 12px;background:var(--panel)}.arcard h3{margin:0 0 6px;font-size:16px}'+
+    '.arcard .chips{display:flex;flex-wrap:wrap;gap:4px;margin:0 0 8px}.arcard .chips span{font-size:11.5px;padding:2px 7px;border-radius:10px;background:var(--chip)}.arcard p{margin:0 0 8px;line-height:1.45}'+
+    '.arcard .next{font-weight:600}.arcard .src{font-size:12px;color:var(--muted)}.arcard .src a{color:inherit}.arcard .btnrow{margin-top:6px}'+
+    '.arhere{border-left:3px solid var(--fg);padding:4px 10px;margin:0 0 10px;font-size:13px}'+
+    '.arlbl{font:600 11px var(--font-body);color:var(--fg);text-shadow:0 0 3px var(--bg),0 0 3px var(--bg);white-space:nowrap;pointer-events:none}';
+  document.head.appendChild(st);
+
+  function legend(){
+    var l=lens(), h='';
+    if(l.type==='level'){ for(var v=1;v<=3;v++) h+='<span><i style="background:'+mix(l.color,[0,.3,.6,1][v])+'"></i>'+esc(l.levels[v])+'</span>'; }
+    else (l.cats||[]).forEach(function(c){ h+='<span><i style="background:'+c.color+'"></i>'+esc(c.name)+'</span>'; });
+    $('arLeg').innerHTML=h; $('arNote').textContent=l.note||'';
+  }
+  function lensBtns(){
+    $('arLens').innerHTML=AR.d.lenses.map(function(l){ return '<button type="button" data-l="'+esc(l.id)+'" aria-pressed="'+(l.id===AR.lens)+'">'+esc(l.name)+'</button>'; }).join('');
+  }
+  function tagFor(a,l){
+    if(l.type==='level'){ var v=+a.v[l.id]||0; return v?l.levels[v]:''; }
+    return vals(a,l).map(function(id){ var c=cat(l,id); return c?c.name:''; }).join(' + ');
+  }
+  function list(){
+    var l=lens(), A=AR.d.areas.slice();
+    if(l.type==='level') A.sort(function(a,b){ return (+b.v[l.id]||0)-(+a.v[l.id]||0) || a.name.localeCompare(b.name); });
+    else { var ord={}; (l.cats||[]).forEach(function(c,i){ ord[c.id]=i; }); A.sort(function(a,b){ return (ord[vals(a,l)[0]]||0)-(ord[vals(b,l)[0]]||0) || a.name.localeCompare(b.name); }); }
+    $('arList').innerHTML=A.map(function(a){ var pt=paint(a,l);
+      return '<li data-a="'+esc(a.id)+'"'+(pt?'':' class="off"')+'><i style="background:'+(pt?pt.c:'transparent')+';border:1px solid '+(pt?'transparent':'var(--line)')+'"></i>'+esc(a.name)+'<small>'+esc(tagFor(a,l)||'—')+'</small></li>'; }).join('');
+  }
+  function card(){
+    var a=AR.sel&&byId(AR.sel), el=$('arCard');
+    if(!a){ el.hidden=true; el.innerHTML=''; return; }
+    var chips=AR.d.lenses.map(function(l){ var t=tagFor(a,l); return t?'<span>'+esc(l.name)+': '+esc(t)+'</span>':''; }).join('');
+    var c=centroid(a.poly);
+    var src=(a.src||[]).map(function(s){ return s[1]?'<a href="'+esc(s[1])+'" target="_blank" rel="noopener">'+esc(s[0])+'</a>':esc(s[0]); }).join(' · ');
+    el.innerHTML='<h3>'+esc(a.name)+'</h3><div class="chips">'+chips+'</div><p>'+esc(a.text)+'</p>'+
+      (a.next?'<p><span class="next">Keep going: </span>'+esc(a.next)+'</p>':'')+
+      '<p class="src">'+(src?'From: '+src:'No good sources yet: rough guess.')+'</p>'+
+      '<div class="btnrow"><a class="ghost-a" href="https://www.google.com/maps/search/?api=1&query='+c[0].toFixed(5)+','+c[1].toFixed(5)+'" target="_blank" rel="noopener">Google Maps</a><button type="button" class="ghost sm" id="arClose">Close</button></div>';
+    el.hidden=false;
+  }
+  function here(){
+    var el=$('arHere'), me=ME&&ME.last;
+    if(!me){ el.hidden=true; return; }
+    var hit=AR.d.areas.filter(function(a){ return inPoly(me,a.poly); });
+    if(!hit.length){ el.innerHTML='You are outside the painted areas.'; el.hidden=false; return; }
+    var a=hit[hit.length-1];
+    el.innerHTML='You are in <b>'+esc(a.name)+'</b>.'+(a.next?' Keep going: '+esc(a.next):'');
+    el.hidden=false;
+  }
+  function draw(){
+    arLG.clearLayers(); arTop.clearLayers(); arLbl.clearLayers();
+    document.documentElement.classList.toggle('ar-dark',dark());
+    var l=lens(), z=map.getZoom();
+    function sz(a){ var b=L.latLngBounds(a.poly); return (b.getNorth()-b.getSouth())*(b.getEast()-b.getWest()); }
+    AR.d.areas.slice().sort(function(x,y){ return sz(y)-sz(x); }).forEach(function(a){
+      var pt=paint(a,l);
+      var pg=L.polygon(a.poly,{renderer:arRen,pane:'areas',stroke:false,fill:true,fillColor:pt?pt.c:'#000',fillOpacity:pt?1:0.001,interactive:true,bubblingMouseEvents:false});
+      pg.on('click',function(){ select(a.id,false); });
+      arLG.addLayer(pg);
+      if(pt && z>=14) arLbl.addLayer(L.marker(centroid(a.poly),{pane:'labels',interactive:false,icon:L.divIcon({className:'arlbl',html:esc(a.name),iconSize:null})}));
+      if(AR.sel===a.id) arTop.addLayer(L.polygon(a.poly,{pane:'lines',color:tok('--fg'),weight:2,dashArray:'5 5',fill:false,interactive:false}));
+    });
+    [arLG,arTop,arLbl].forEach(function(g){ if(!map.hasLayer(g)) g.addTo(map); });
+  }
+  function drawPins(){
+    pinLG.clearLayers(); lineLG.clearLayers(); walkLG.clearLayers(); if(typeof spLG!=='undefined') spLG.clearLayers();
+    if(map.hasLayer(evLG)) map.removeLayer(evLG);
+    if(!AR.pins) return;
+    sights.forEach(function(s){ if(!markVis(s.id)) return; setPin(s._m,{id:s.id,color:KCOL[s.k],size:s.main?20:14,glyph:s.k,cls:' dim',top:s.main}); pinLG.addLayer(s._m); });
+  }
+  function select(id,fly){
+    AR.sel=id; card(); draw();
+    if(!id) return;
+    var a=byId(id);
+    if(fly && a) flyBounds(L.latLngBounds(a.poly).pad(.6),{maxZoom:16,duration:.5});
+    if(isPhone() && (SH.state==='mini'||SH.state==='peek')) setSheet('half');
+    if($('app').classList.contains('full') && !isPhone()) setPanel(true);
+    $('side').scrollTop=0;
+  }
+  function render(){ lensBtns(); legend(); list(); card(); here(); $('arPins').checked=AR.pins; $('arAbout').textContent=AR.d.note||''; }
+
+  $('arLens').addEventListener('click',function(e){ var b=e.target.closest('[data-l]'); if(!b) return; AR.lens=b.getAttribute('data-l'); sset(SK+'arlens',AR.lens); render(); draw(); });
+  $('arList').addEventListener('click',function(e){ var li=e.target.closest('[data-a]'); if(li) select(li.getAttribute('data-a'),true); });
+  $('arCard').addEventListener('click',function(e){ if(e.target.id==='arClose') select(null); });
+  $('arPins').addEventListener('change',function(e){ AR.pins=e.target.checked; sset(SK+'arpins',AR.pins); drawPins(); if(typeof stopLabels==='function') stopLabels(); });
+  map.on('zoomend',function(){ if(mode==='areas') draw(); });
+  setInterval(function(){ if(mode!=='areas') return; var m=ME&&ME.last; var key=m?m[0].toFixed(4)+','+m[1].toFixed(4):''; if(key!==AR.lastMe){ AR.lastMe=key; here(); } },4000);
+
+  var _refreshA=refresh;
+  refresh=function(){
+    if(mode!=='areas'){ [arLG,arTop,arLbl].forEach(function(g){ if(map.hasLayer(g)) map.removeLayer(g); }); return _refreshA(); }
+    if($('deck')) $('deck').hidden=true;
+    if(!AR.d){ counts(); panelLabel(); return; }
+    drawPins(); draw(); render(); counts(); panelLabel();
+    if(typeof stopLabels==='function') stopLabels();
+  };
+  var _fitModeA=fitMode;
+  fitMode=function(){ if(mode==='areas'&&AR.d){ var b=L.latLngBounds([]); AR.d.areas.forEach(function(a){ b.extend(a.poly); }); flyBounds(b,{padding:[6,6],duration:.5}); } else _fitModeA(); };
+  var _setModeA=setMode;
+  setMode=function(m){
+    if(mode==='areas' && m!=='areas'){ $('pAreas').hidden=true; [arLG,arTop,arLbl].forEach(function(g){ if(map.hasLayer(g)) map.removeLayer(g); }); }
+    _setModeA(m);
+    $('pAreas').hidden=mode!=='areas';
+    tb.setAttribute('aria-selected',mode==='areas');
+    if(mode==='areas'){ $('tRoutes').setAttribute('aria-selected','false'); if($('tSites')) $('tSites').setAttribute('aria-selected','false'); if($('rSub')) $('rSub').hidden=true; if($('sSub')) $('sSub').hidden=true; }
+  };
+  tb.addEventListener('click',function(){ setMode('areas'); });
+  var hl=document.querySelector('#help dl');
+  if(hl) hl.insertAdjacentHTML('beforeend','<dt>Areas</dt><dd>A trial: the city painted by what people write about its streets. Pick a lens (where it is worth walking, what the buildings are, street life, after dark, where to watch yourself, green), then tap an area for what it is like, which way to keep going, and the sources. With Locate on, it says which area you are in.</dd>');
+
+  fetch(CFG.areasFile).then(function(r){ if(!r.ok) throw new Error('areas '+r.status); return r.json(); }).then(function(d){
+    AR.d=d; if(!lensById(AR.lens)) AR.lens=d.lenses[0].id;
+    if(sget(SK+'mode','routes')==='areas'){ setMode('areas'); }
+    else if(mode==='areas') { refresh(); fitMode(); }
+  }).catch(function(e){ console.error(e); tb.hidden=true; });
+})(); }
 var startMode=sget(SK+'mode','routes');
 refresh();
 if(startMode==='explore'||startMode==='events') setMode(startMode);
@@ -3664,7 +3825,7 @@ try{ var mq=window.matchMedia('(prefers-color-scheme: dark)'); var th=function()
 // The city comes from the #hash (artifact viewers pass only a plain #name). Data: cities/<id>/city.json.
 (function(){
   var ENGINE='concrete/0.3', ECFG={"base": "gl", "paths": false, "glyphFile": "glyphs.json", "libs": {"leaflet": "https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js", "maplibre": "https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.js", "bridge": "https://cdn.jsdelivr.net/npm/@maplibre/maplibre-gl-leaflet@0.0.22/leaflet-maplibre-gl.js"}, "variant": "core", "labelZoom": 14.5};
-  var ROOT=/\/engines\/[^\/]+\/[^\/]+\/[^\/]*$/.test(location.pathname)?'../../../':'';
+  var ROOT=window.KONMAP_ROOT!=null?window.KONMAP_ROOT:(/\/engines\/[^\/]+\/[^\/]+\/[^\/]*$/.test(location.pathname)?'../../../':'');
   var city=window.KONMAP_CITY||(location.hash||'').replace(/^#/,'')||new URLSearchParams(location.search).get('city');
   window.addEventListener('hashchange',function(){ location.reload(); });
   function fail(msg){ document.body.insertAdjacentHTML('afterbegin','<div style="padding:16px;font:14px system-ui">'+msg+' <a href="#" onclick="location.hash=\'\';location.reload();return false">All cities</a></div>'); }
@@ -3676,6 +3837,7 @@ try{ var mq=window.matchMedia('(prefers-color-scheme: dark)'); var th=function()
     var cfg={}, k; for(k in ECFG) cfg[k]=ECFG[k]; for(k in d.cfg) cfg[k]=d.cfg[k];
     if(cfg.baseFile) cfg.baseFile=dir+cfg.baseFile;
     if(cfg.reportsFile) cfg.reportsFile=dir+cfg.reportsFile;
+    if(cfg.areasFile) cfg.areasFile=dir+cfg.areasFile;
     cfg.glyphFile=ROOT+'shared/glyphs.json';
     var cc=d.cc; cc.tours=d.tours||[]; cc.plans=d.plans||[];
     document.title=d.meta.name+' · KonMap';

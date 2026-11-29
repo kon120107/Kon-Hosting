@@ -65,7 +65,8 @@
     "sub": "Manual pass, 11 Nov 2026",
     "min": 5
    }
-  ]
+  ],
+  "areasFile": "areas.json"
  },
  "cc": {
   "lat": 37.98,
