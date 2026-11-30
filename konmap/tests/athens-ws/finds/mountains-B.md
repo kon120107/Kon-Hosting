@@ -1,0 +1,65 @@
+# mountains-B — Zone: mountains around the basin (Parnitha, Penteli, Hymettus, Aigaleo/Poikilo) — Themes B: micro-history · churches/monasteries/chapels · cemeteries · thinkers/libraries/campuses/observatories · film/book/song lore
+
+**RUN CUT SHORT:** the shared per-turn WebSearch budget (200 calls across all agents) was exhausted after this lane's 3rd search. All further searches were refused by the tool. The lane continued only by fetching URLs already returned by those 3 searches. Quota NOT met. Coverage is Hymettus- and Penteli-heavy. Parnitha and Aigaleo/Poikilo got no searches at all.
+
+| # | Name (Greek / English) | Category | Place / address | lat, lon (approx) | What it is (one line) | Status | Interest 1–5 | Presence 1–5 | Origin S/K | Label | Source URLs |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | Μονή Καισαριανής / Kaisariani Monastery | church/monastery | Kaisariani, W slope Hymettus, ~350 m | 37.9605, 23.7975 | 11th-c. katholikon (Eisodia) with 16th-c. Athonite-style frescoes. Clue: four ancient marble columns hold up the dome. Also a bathhouse and the 17th-c. Ag. Antonios chapel | open | 4 | 5 | S | CONFIRMED | exploringgreece.tv/destinations/attiki/imittos-to-krimeno-mistiko/3509 ; greekcitytimes.com/2026/07/01/kaisariani-monastery-mount-hymettus-athens/ ; anavasi.gr/blog/hymettus-hiking-near-athens-en |
+| 2 | Κεφαλή κριού / Ram's-head fountain (Spring of Aphrodite) | micro-history / legend | outer wall, Kaisariani Monastery | 37.9605, 23.7977 | marble ram's-head spout. Legend says the water cures infertility, and the site sits on an Aphrodite/Demeter sanctuary | visible | 4 | 3 | S | CONFIRMED | greekcitytimes.com/2026/07/01/kaisariani-monastery-mount-hymettus-athens/ ; exploringgreece.tv/.../3509 |
+| 3 | Καισαριανή & Πλήθων (myth) / "Gemistos Plethon taught here" | thinkers' places (MYTH FLAG) | Kaisariani Monastery | 37.9605, 23.7975 | one travel article says Plethon taught here. This is unverified and probably a myth (Plethon was based at Mystras). Flag it, don't present it as fact | n/a | 2 | 1 | S | LEAD | greekcitytimes.com/2026/07/01/kaisariani-monastery-mount-hymettus-athens/ |
+| 4 | Πηγή Κυλλού Πήρα / Kyllou Pera viewpoint & spring | micro-history / viewpoint | above Kaisariani Monastery | 37.9610, 23.7990 | named viewpoint over Athens on the Kaisariani loop, at the ancient spring named in classical sources | open | 3 | 2 | S | PROBABLE | komoot.com/smarttour/21872463 |
+| 5 | Καλοπούλα αναψυκτήριο & δεξαμενή / "Kalopoula" kiosk and cistern | micro-history | Kaisariani forest picnic area | 37.9615, 23.7960 | municipal wooden kiosk built around the old water-collecting tank, with a spring nearby | open | 2 | 2 | S | CONFIRMED | exploringgreece.tv/.../3509 ; komoot.com/el-gr/guide/3595293 |
+| 6 | Μνημείο Καίτης Αργυροπούλου / Kaiti Argyropoulou memorial | micro-history / memorial | near Kaisariani Monastery | 37.9600, 23.7985 | memorial to the president of the Athens Forestry Society who reforested Hymettus and restored the monastery | visible | 3 | 2 | S | PROBABLE | komoot.com/el-gr/guide/2716962 ; komoot.com/el-gr/guide/3595293 |
+| 7 | Βοτανικός Περίπατος Φιλοδασικής / Philodasiki Botanical Walk | campus-ish / science heritage | by Kaisariani Monastery | 37.9598, 23.7965 | botanical garden of the Athens Forestry Society, with labelled Attic flora | open | 2 | 3 | S | CONFIRMED | komoot.com/el-gr/guide/3595293 ; komoot.com/smarttour/21872463 |
+| 8 | Ναός Αναλήψεως (σπήλαιο) / Analipsi cave church | chapel (ξωκλήσι) | near Kaisariani Monastery, Hymettus | 37.9575, 23.8000 | chapel built inside a natural cave | open/visible | 4 | 3 | S | PROBABLE | komoot.com/el-gr/guide/3595293 ; komoot.com/el-gr/guide/2716962 |
+| 9 | Ερείπια παλαιοχριστιανικής βασιλικής / Early Christian basilica ruins (Taxiarches hill) | church ruin | Taxiarches hill, near Kaisariani Monastery | 37.9590, 23.8005 | remains of an early Christian basilica on the "Hill of the Taxiarches" | ruin | 3 | 2 | S | PROBABLE | komoot.com/el-gr/guide/3595293 ; komoot.com/el-gr/guide/2716962 |
+| 10 | Άγιος Μάρκος Καισαριανής / Agios Markos chapel | chapel | lower Hymettus above Kaisariani | 37.9625, 23.7900 | chapel that trailheads use as a starting point. A weekend picnic spot | open | 2 | 2 | S | PROBABLE | komoot.com/el-gr/guide/2716962 ; komoot.com/smarttour/21872463 |
+| 11 | Φραγκομονάστηρο / Frankomonastiro | monastery ruin | Hymettus, Kaisariani side | 37.9560, 23.8020 | ruined monastery known by its "Frankish" name. Pictured in the Anavasi guide, no detail given | ruin | 4 | 2 | S | LEAD | anavasi.gr/blog/hymettus-hiking-near-athens-en |
+| 12 | Μονή Αστερίου (Ταξιαρχών) / Asteriou Monastery | monastery | NW slope Hymettus, ~545 m, NE of Kaisariani | 37.9650, 23.8110 | 16th-c. fortress-like precinct with an "Athenian" dome. Clue: its library was scattered by Morosini in 1687 and the remains went to the Acropolis in 1826–27. Restored in 1960 by Queen Frederica | open (closed Mon) | 4 | 4 | S | CONFIRMED | religiousgreece.gr/en/attractions/asteriou-monastery-monastery-pammegiston-taxiarchon-michail-gavriil ; religiousgreece.gr/en/node/347 ; komoot.com/el-gr/guide/2716962 |
+| 13 | Μονή Αγ. Ιωάννη Κυνηγού (των Φιλοσόφων) / Agios Ioannis Kynigos | monastery | N Hymettus above Agia Paraskevi | 38.0035, 23.8385 | katholikon from the early 13th c. (cornice inscription 1205). Clue: in the fenced south courtyard stands a colonette inscribed with curses (arai) on anyone who robs the monastery. Spolia in the walls. Michael Choniates wrote letters to its abbot | open (convent) | 5 | 4 | S | CONFIRMED | thebyzantinelegacy.com/kynigos ; protothema.gr/city-stories/article/743953/... ; athensattica.com/things-to-see/churches-monasteries/agios-ioannis-kynigos-monastery |
+| 14 | Μονή Αγ. Ιωάννη Θεολόγου Παπάγου / Agios Ioannis Theologos (Papagou) | monastery | Papagou–Cholargos foothills, by Papagou cemetery | 37.9935, 23.8040 | women's monastery on the N Hymettus foothills | open | 3 | 3 | S | CONFIRMED | protothema.gr/city-stories/article/743953/... ; anavasi.gr/blog/hymettus-hiking-near-athens-en |
+| 15 | Κοιμητήριο Παπάγου / Papagou cemetery | cemetery | foot of Hymettus, Papagou | 37.9925, 23.8030 | municipal cemetery next to the Theologos monastery | open | 2 | 2 | S | PROBABLE | protothema.gr/city-stories/article/743953/... |
+| 16 | Μονή Αγ. Ιωάννη Προδρόμου Καρέα / Karea Monastery | monastery | gorge edge, W Hymettus, Vyronas/Kareas | 37.9440, 23.7900 | cross-in-square katholikon with an octagonal dome and reused ancient blocks, near the ancient Kara quarries. A 1644 document records a quarrel with Kaisariani | open | 3 | 3 | S | CONFIRMED | religiousgreece.gr/en/node/349 ; anavasi.gr/blog/hymettus-hiking-near-athens-en |
+| 17 | Λατομεία Καρά / ancient Kara quarries | micro-history / quarry | near Karea Monastery, Hymettus | 37.9430, 23.7920 | ancient Hymettian-marble quarries | ruin | 3 | 2 | S | LEAD | religiousgreece.gr/en/node/349 |
+| 18 | Μονή Αγ. Ιωάννη Προδρόμου Καισαριανής / Agios Ioannis Prodromos, Kaisariani | monastery | Ethnikis Antistasis Ave, opposite Kaisariani cemetery | 37.9660, 23.7762 | 16th-c. single-aisle vaulted basilica. Clue: an inscription dates its frescoes to 1572 | open | 3 | 3 | S | CONFIRMED | religiousgreece.gr/en/node/645 |
+| 19 | Κοιμητήριο Καισαριανής / Kaisariani cemetery | cemetery | Ethnikis Antistasis Ave, Kaisariani | 37.9655, 23.7770 | municipal cemetery at the mountain's foot, opposite the Prodromos monastery | open | 3 | 2 | S | PROBABLE | religiousgreece.gr/en/node/645 |
+| 20 | Πύργος Ανθούσας / Tower of Anthousa | micro-history / tower | Hymettus trail (exact spot unchecked) | ? | tower at the end of a 4.9 km route with views over Athens | ? | 3 | 2 | S | LEAD | komoot.com/el-gr/guide/2716962 ; komoot.com/el-gr/guide/3595293 |
+| 21 | Κορακοβούνι / Korakovouni summit cairn | viewpoint | Hymettus ridge above Kaisariani | 37.9580, 23.8200 | summit cairn with a view over Attica. Several monastery routes lead up to it | open | 2 | 2 | S | PROBABLE | komoot.com/el-gr/guide/2716962 |
+| 22 | Πυροφυλάκιο Καισαριανής / fire-watch tower | odd infrastructure / viewpoint | car park above Kaisariani | 37.9570, 23.8050 | fire-brigade observation tower reached by road | visible | 2 | 2 | S | LEAD | komoot.com/el-gr/guide/3595293 |
+| 23 | Πέρασμα Σταυρού / Stavros pass (454 m) | micro-history / landmark | Hymettus main ridge | 37.9300, 23.8050 | saddle that divides North and South (Anydros) Hymettus | open | 2 | 1 | S | PROBABLE | anavasi.gr/blog/hymettus-hiking-near-athens-en |
+| 24 | Σπηλιά Νταβέλη / Davelis Cave | cave / legend | SW Penteli, ~700–720 m, in the ancient Spilia quarry | 38.0640, 23.8770 | cave mouth of the Parthenon-marble quarry, named after the 19th-c. brigand Davelis. Clue: legend says the cross above the chapels was a lever that opened a treasure trapdoor, and treasure hunters dug behind the shrines | open (fire damage 2024) | 5 | 5 | S | CONFIRMED | en.wikipedia.org/wiki/Davelis_Cave ; parapolitika.gr/ellada/article/84283/... ; 2steps.gr/index.asp?xkey=307 |
+| 25 | Άγ. Σπυρίδων & Άγ. Νικόλαος (Σπηλιά Πεντέλης) / twin cave chapels | chapel (ξωκλήσι) | entrance of Davelis Cave | 38.0640, 23.8770 | rock-cut Ag. Spyridon plus domed Ag. Nikolaos. Clue: the dome inscription is dated 6742 (1233/34). Hatches lead to crypts. Some frescoes were removed to the Byzantine Museum | visible | 5 | 4 | S | CONFIRMED | ejournals.epublishing.ekt.gr/index.php/deltion/article/download/4520/4296 ; 2steps.gr/index.asp?xkey=307 ; en.wikipedia.org/wiki/Davelis_Cave |
+| 26 | Στρατιωτικά τούνελ Πεντέλης / Air Force tunnels at Davelis | Cold War trace / micro-history | around Davelis Cave | 38.0642, 23.8772 | tunnels dug by the Air Force in the late 1970s–80s (reportedly a NATO programme), then abandoned. One can be followed for ~80 m. The works damaged the chapels | ruin | 5 | 3 | S | CONFIRMED | parapolitika.gr/ellada/article/84283/... ; en.wikipedia.org/wiki/Davelis_Cave |
+| 27 | Ιερό Πανός και Νυμφών Πεντέλης / Pan & Nymphs cave shrine | micro-history / cave | further up the slope, ~800 m | 38.0660, 23.8790 | small cave shrine used from the 5th c. BC to Roman times. Finds are in the National Archaeological Museum | ruin | 3 | 2 | S | PROBABLE | en.wikipedia.org/wiki/Davelis_Cave |
+| 28 | Μονή Πεντέλης / Penteli Monastery | monastery | Nea Penteli | 38.0560, 23.8640 | post-Byzantine monastery that owns the cave chapels as metochia | open | 3 | 4 | S | CONFIRMED | ejournals.epublishing.ekt.gr/index.php/deltion/article/download/4520/4296 ; religiousgreece.gr/en/attractions/asteriou-... |
+| 29 | Σκοπευτήριο Καισαριανής / Kaisariani Shooting Range memorial | micro-history / executions | Kaisariani, foot of Hymettus | 37.9680, 23.7640 | execution site of the 200 on 1 May 1944. Now a memorial | open | 5 | 3 | K | LEAD (search refused) | — |
+
+## Out-of-zone leads
+- Σανατόριο «Σωτηρία» site / Goudi – Papagou (sanatorium history) — protothema.gr/city-stories/article/743953/...
+- Εθνική Γλυπτοθήκη, Άλσος Στρατού, Goudi — same source.
+
+## 1. Coverage table
+| Theme | Searches | Greek | Finds | Saturated? |
+|---|---|---|---|---|
+| micro-history | 0 dedicated (plus the 3 shared searches) | 0 | 12 | no: search budget exhausted |
+| churches/monasteries/chapels | 3 | 2 | 14 | no: only Hymettus/Penteli covered, budget exhausted |
+| cemeteries | 0 | 0 | 2 | no: never searched |
+| thinkers/libraries/campuses/observatories | 0 | 0 | 2 (incl. myth flag) | no: never searched (Penteli Observatory not checked) |
+| film/book/song lore | 0 | 0 | 0 | no: never searched |
+
+## 2. Tally
+- Searches: 3 standard performed (2 GR, 1 non-GR), 0 extended. 3 more were refused by the shared budget limit and are not counted.
+- Fetches: 19 attempted, 16 returned content. One redirect was re-fetched. en.wikipedia.org/wiki/Imittos was blocked (permission/provenance) and is not retried. it.wikiloc.com/percorsi/escursionismo/grecia/attica/penteli failed with a client error.
+- Distinct URLs used as sources: 15. Distinct domains: 10 (en.wikipedia.org, anavasi.gr, exploringgreece.tv, greekcitytimes.com, thebyzantinelegacy.com, protothema.gr, religiousgreece.gr, komoot.com, parapolitika.gr, 2steps.gr, ejournals.epublishing.ekt.gr; athensattica.com seen only in search results).
+- Candidates: S 28 / K 1.
+
+## 3. Leads list
+Frankomonastiro (exact location); Pyrgos Anthousas (location); Kara quarries; fire-watch tower; Kaisariani Shooting Range (K); Plethon-at-Kaisariani claim (likely myth); Penteli Observatory; Parnitha (Ag. Georgios Keramidi, Pan cave at Fyli, Tatoi cemetery) and Aigaleo/Poikilo (Daphni area) — all unsearched.
+
+## 4. Query list
+- μοναστήρια Υμηττού (GR)
+- Hymettus monasteries Kaisariani Asteriou Agios Ioannis Kynigos
+- ξωκλήσια Πεντέλης σπηλιά Νταβέλη (GR)
+- [refused by budget] Φραγκομονάστηρο Υμηττός Καισαριανή ιστορία (GR)
+- [refused by budget] Σκοπευτήριο Καισαριανής εκτελεσθέντες 1944 μνημείο (GR)
+- [refused by budget] Πάρνηθα μοναστήρια ξωκλήσια Άγιος Γεώργιος Κεραμιδίου (GR)

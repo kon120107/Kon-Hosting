@@ -1,15 +1,13 @@
 # Athens exhaustive-search test — status (handoff between chats)
 
-**Phase:** 1 — discovery, wave 1 running (chat 1, 2026-11-30).
+**Phase:** 1 — discovery. Wave 1 done (chat 1, 2026-11-30): 18 lanes, 200 searches (68% Greek), 822 raw candidates
+(819 S / 3 K), files in finds/. No zone saturated; every lane stopped at the **200-searches-per-turn cap shared by all
+agents**. Per-lane numbers and gaps: LOG.md notes + each file's coverage table.
 
-**Lanes launched (18, parallel):** centre-A/B, inner-A/B, piraeus-A/B, west-A/B, south-A/B, east-A/B, north-A/B,
-mountains-A/B, attica-A (West Attica + Lavreotiki), attica-B (NE Attica, Mesogeia, Aegina). Set A = majors,
-modernist/architects, housing, industry/infra, war/Cold War/abandoned. Set B = micro-history, churches, cemeteries,
-thinkers/libraries/campuses, lore. Lane rules: LANE-BRIEF.md (≥ 34 searches, ≥ 14 Greek each). Output:
-finds/<lane>.md, each ending with a coverage table, tally, leads list and query list.
-
-**Next:**
-1. When all lanes finish: total the tallies into LOG.md; check the 600-search / 40%-Greek floor.
-2. Wave 2: lanes for any zone not saturated, plus a leads lane per zone (every LEAD gets its own search) and
-   catalogue sweeps (listed monuments, architects' registers, Greek Wikipedia categories).
-3. Merge into register.md (§6.1), then pins, build, publish (BRIEF §6).
+**Next (wave 2+, one fresh turn each, ≤ ~190 searches per turn):**
+1. Relaunch lanes on the themes/areas each file lists as unsearched (biggest gaps: cemeteries, thinkers/libraries,
+   lore everywhere; modernist by architect name; Parnitha/Aigaleo; Agios Dimitrios–Alimos–Argyroupoli–Voula–Vari;
+   Chalandri–Galatsi–N. Filadelfeia–Vrilissia; Oropos, Spata, Markopoulo, Porto Rafti, Mati; inner ring beyond
+   Exarchia/Kypseli/Petralona). Lanes APPEND to their existing finds file and update its tallies.
+2. Then a leads wave (each LEAD searched) and catalogue sweeps, until 600 searches and saturation.
+3. Merge → register.md, pins, build, publish (BRIEF §6).

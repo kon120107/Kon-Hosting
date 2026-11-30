@@ -4,7 +4,7 @@ Kon fills in the usage lines; the chats fill in the rest. One row per chat sessi
 
 | Chat / lane | Date, start–end | Searches (std / ext) | of which Greek | Fetches | Places queries | Distinct URLs / domains | Candidates S / K | Stops added | Usage used (Kon) |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 / main | | | | | | | | | |
+| 1 / wave 1 (18 lanes) | 2026-11-30, 08:30– | 200 / 0 (+~50 refused by the per-turn cap) | 136 (68%) | ~283 ok / ~330 tried | 0 | ~450 URLs / ~250 domains (lane sums, not deduped) | 819 S / 3 K (raw, before dedup) | 0 | |
 
 ## Totals
 - Searches (Greek %): · Fetches: · Places: · Distinct sources (URLs): · Distinct domains:
@@ -20,3 +20,10 @@ Where the method found plenty, where it came up thin, and why (blocked sites, la
   size kept to ~34+ so a subagent's context survives 5–8k-token searches. (2) Google Places left out of discovery
   (output too large), used later for pins. (3) Shared lane instructions in LANE-BRIEF.md. (4) Snowball/catalogue rounds
   run inside each lane first; a second wave of lanes follows for unsaturated zones and the leads lists.
+- Wave 1 hit a hard cap: **200 WebSearch calls per turn, shared by all agents**. Lanes got 3–19 searches each
+  (quota 34). The 600 floor therefore needs ≥ 3 turns; wave 2 relaunches lanes in a fresh turn. Some Wikipedia fetches
+  failed because subagent permission prompts timed out unanswered.
+- Per lane (searches / Greek / ok fetches / candidates S+K): centre-A 15/8/13/67 · centre-B 9/5/13/57 · inner-A 19/11/15/43 ·
+  inner-B 3/2/6/36 · piraeus-A 12/8/17/55 · piraeus-B 15/10/20/37 · west-A 6/5/14/36 · west-B 9/7/18/24 ·
+  south-A 14/11/16/35 (1 K) · south-B 10/8/13/49 · east-A 15/11/14/36 · east-B 15/12/17/61 · north-A 11/8/20/50 ·
+  north-B 13/8/12/45 · mountains-A 6/4/17/42 · mountains-B 3/2/16/29 (1 K) · attica-A 10/7/30/76 (1 K) · attica-B 15/9/12/44.
