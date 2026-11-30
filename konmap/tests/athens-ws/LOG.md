@@ -6,10 +6,11 @@ Kon fills in the usage lines; the chats fill in the rest. One row per chat sessi
 |---|---|---|---|---|---|---|---|---|---|
 | 1 / wave 1 (18 lanes) | 2026-11-30, 08:30– | 200 / 0 (+~50 refused by the per-turn cap) | 136 (68%) | ~283 ok / ~330 tried | 0 | ~450 URLs / ~250 domains (lane sums, not deduped) | 819 S / 3 K (raw, before dedup) | 0 | |
 | 1 / wave 2 (12 lanes, Sonnet) | 2026-11-30, 10:56– | 180 / 0 | 140 (78%) | ~290 ok | 0 | ~300 URLs / ~150 domains (lane sums) | 599 S / 1 K (raw) | 0 | |
+| 1 / wave 3 (12 lanes, Sonnet) | 2026-11-30, 11:03– | 179 / 0 | 131 (73%) | ~260 ok | 0 | lane sums | 312 S / 5 K (raw, many are upgrades of leads) | 0 | |
 
 ## Totals
-- Searches (Greek %): 380 (276 Greek, 73%) after wave 2 · Fetches: ~570 ok · Places: 0 · URLs/domains: lane sums only, dedup at merge
-- Register: raw finds 1,418 S / 4 K / 1,422 (before dedup) · Stops: · Walks: · Tours: · Day trips: · Plans:
+- Searches (Greek %): 559 (407 Greek, 73%) after wave 3 · Fetches: ~570 ok · Places: 0 · URLs/domains: lane sums only, dedup at merge
+- Register: raw finds 1,730 S / 9 K / 1,739 (before dedup) · Stops: · Walks: · Tours: · Day trips: · Plans:
 
 ## Coverage (theme × zone, filled at the end)
 Where the method found plenty, where it came up thin, and why (blocked sites, language, no catalogue).
@@ -31,3 +32,8 @@ Where the method found plenty, where it came up thin, and why (blocked sites, la
 - Wave 2 (Sonnet lanes, fixed 15 searches each to fit the cap): centre-2 15/10/88 · inner-2 15/14/55 · piraeus-2 15/13/35 ·
   west-2 15/13/28 · south-2 15/10/39 · east-2 15/13/27 · north-2 15/11/49 (1 K) · mountains-2 15/13/50 · attica-2 15/12/54 ·
   architects 15/12/48 · catalogues 15/8/50 · thinkers-lore 15/11/77. Lanes grepped earlier files to avoid duplicates.
+- Wave 3 (cross-zone catalogues + leads): remembrance 15/12/27 · cemeteries 15/9/17 · shelters-coldwar 15/11/12 ·
+  registers 15/13/50 · urbex 15/10/15 · industry 15/11/43 · churches 15/11/16 (5 K) · campuses-science 15/11/15 ·
+  film-song 15/11/43 · micro-history 15/10/38 · leads-inner 14/9/22 · leads-outer 15/13/19. New-find yield fell sharply
+  (lanes report most big names already present) — first sign of saturation for the broad themes. Dead ends recorded in
+  each file. Search tool often returned titles only, so most facts come from fetched pages.
