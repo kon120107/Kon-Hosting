@@ -1,0 +1,3824 @@
+{
+ "v": 1,
+ "note": "Painted from what people write about these streets: travel guides, Roman columns, news, studies and the KonMap Rome research. Edges are rough on purpose; read it as a heat map, not a border. Prices are 2025–26 figures and change.",
+ "lenses": [
+  {
+   "id": "walk",
+   "name": "Walk through",
+   "type": "level",
+   "color": "#e0702a",
+   "levels": [
+    "",
+    "Passable",
+    "Worth it",
+    "Go out of your way"
+   ],
+   "note": "How much the streets themselves are the attraction, for someone who likes housing types, industry and raw neighbourhoods as much as monuments. Darker = keep walking this way."
+  },
+  {
+   "id": "fabric",
+   "name": "Buildings",
+   "type": "cat",
+   "note": "What you walk past: the dominant building type. ? explains each.",
+   "info": "Rome's layers run outward like tree rings: the old city in the river bend, the 1870–1915 capital around it, the interwar garden quarters and public housing, then the postwar palazzine and the big estates of the 1970s–80s at the edge.",
+   "cats": [
+    {
+     "id": "old",
+     "name": "Old city (medieval to Baroque)",
+     "color": "#c9893a",
+     "info": "The dense city inside the Tiber bend, rebuilt on ancient ruins: medieval lanes, Renaissance palaces (1400s–1500s) and Baroque churches and squares (1600s). Street level often sits metres above the ancient one."
+    },
+    {
+     "id": "umbertino",
+     "name": "Umbertine blocks (1870–1915)",
+     "color": "#8c6bb1",
+     "info": "After Rome became Italy's capital in 1871 the new state laid out straight grids of 4–6 storey blocks with courtyards, in a sober Turin-like style: Esquilino, Via Nazionale, Prati, Ludovisi. Named after King Umberto I."
+    },
+    {
+     "id": "villini",
+     "name": "Villini & garden quarters (1900s–30s)",
+     "color": "#e3c04b",
+     "info": "Small villas and low blocks in gardens, often in Liberty (Art Nouveau) or eclectic dress: Coppedè's fantasy, Monteverde Vecchio, Città Giardino Aniene, early Parioli. A 'villino' is a villa for one or a few families."
+    },
+    {
+     "id": "icp",
+     "name": "Interwar public housing (ICP & borgate)",
+     "color": "#d0458f",
+     "info": "Built by the Istituto Case Popolari from 1903. In the 1920s it made picturesque courtyard 'lotti' in 'barocchetto' (a homely mini-Baroque) – Garbatella, Testaccio, San Saba. In the 1930s the regime moved people evicted by the demolitions in the centre to plain 'borgate ufficiali' at the edge – Primavalle, Trullo, Quarticciolo, Tufello, San Basilio."
+    },
+    {
+     "id": "low",
+     "name": "Self-built low houses (1920s–50s)",
+     "color": "#a6761d",
+     "info": "2–4 storey houses put up plot by plot, often without permits, by migrants from central and southern Italy, later legalised: Pigneto, Torpignattara, Centocelle, Quadraro. Narrow streets, outside stairs, roof terraces, workshops on the ground floor."
+    },
+    {
+     "id": "rational",
+     "name": "Rationalist & fascist-era monumental (1930s)",
+     "color": "#2f7fc1",
+     "info": "The regime's modern architecture: white and travertine, arcades, lettering, huge scale. EUR (planned for a 1942 world fair), Foro Italico, Città Universitaria, the post offices. Rationalism = clean modern volumes; the 'monumental' wing added columns and arches."
+    },
+    {
+     "id": "palazzine",
+     "name": "Postwar palazzine & 'intensivi' (1950s–70s)",
+     "color": "#8c96a3",
+     "info": "The palazzina is Rome's boom unit: a free-standing 5–8 storey block of flats, often brick-clad ('in cortina') with deep balconies, built in dense rows by speculative builders ('palazzinari'). A few are architects' gems (Moretti's Girasole, Ridolfi's), most are canyons: Appio, Tuscolano, Marconi, Balduina."
+    },
+    {
+     "id": "ina",
+     "name": "INA-Casa & postwar estates (1949–60s)",
+     "color": "#1f9e89",
+     "info": "State housing of the reconstruction (INA-Casa, 1949–63): deliberately village-like, with pitched roofs, outside stairs and courtyards, an Italian 'neorealism' in architecture – Tiburtino, Tuscolano, Valco San Paolo. Also the 1960 Olympic Village."
+    },
+    {
+     "id": "mega",
+     "name": "Megastructures & big estates (1970s–80s)",
+     "color": "#4d4d4d",
+     "info": "The 1960s–80s public plans (law 167, 'Piani di Zona') built whole towns as single objects: Corviale's kilometre-long slab, Laurentino 38's bridge-buildings, Tor Bella Monaca's towers, Spinaceto's spine. The shops and services planned inside them mostly never opened."
+    },
+    {
+     "id": "industrial",
+     "name": "Industrial & railway land",
+     "color": "#7a5236",
+     "info": "Rome had little heavy industry; what it had sits along the river and railways: the Ostiense gasworks and power station, Testaccio slaughterhouse, San Lorenzo's breweries and pasta mills, brick kilns of Valle Aurelia, Portonaccio's sidings."
+    },
+    {
+     "id": "ancient",
+     "name": "Ancient ground",
+     "color": "#c95b5b",
+     "info": "Places where the ancient city or countryside is the surface: the Forum and Palatine, Caracalla, the Appia Antica and the aqueduct fields to the south-east."
+    }
+   ]
+  },
+  {
+   "id": "scene",
+   "name": "Street life",
+   "type": "cat",
+   "note": "Who is on the street in the daytime.",
+   "cats": [
+    {
+     "id": "bohemian",
+     "name": "Alternative, student, political",
+     "color": "#d0458f"
+    },
+    {
+     "id": "multi",
+     "name": "Migrant quarters",
+     "color": "#e08a1e"
+    },
+    {
+     "id": "popolare",
+     "name": "Working-class Rome ('popolare')",
+     "color": "#b2182b",
+     "info": "'Popolare' is how Romans describe a working-class quarter: loud, local, proud, often left-wing historically, with its own dialect and markets. Many are the borgate and estates at the edge."
+    },
+    {
+     "id": "local",
+     "name": "Everyday residential",
+     "color": "#5b8fd1"
+    },
+    {
+     "id": "upscale",
+     "name": "Upscale",
+     "color": "#1f9e89"
+    },
+    {
+     "id": "touristy",
+     "name": "Touristy",
+     "color": "#e2c044"
+    },
+    {
+     "id": "empty",
+     "name": "Monuments or offices, few residents",
+     "color": "#9aa0a6"
+    }
+   ]
+  },
+  {
+   "id": "cost",
+   "name": "Cost",
+   "type": "cat",
+   "note": "Where buying food and coffee costs what. ? = typical prices; dots = markets and cheap supermarkets.",
+   "info": {
+    "t": "Typical prices in Rome (2025–26, they change)",
+    "x": "Sitting at a table costs more than standing at the counter, far more on a famous square. Centre minimarkets are a trap; markets and discount chains (Pewex, Todis, Lidl, Eurospin) are the cheap end. Roman kebab is mostly poor: the cheap Roman meal is pizza al taglio, supplì, a market stall or a tavola calda.",
+    "prices": [
+     [
+      "Espresso at the counter (al banco)",
+      "€1.10–1.30",
+      "Rome's average was under €1.20 in 2026"
+     ],
+     [
+      "Cappuccino",
+      "€1.50–1.70",
+      "national average"
+     ],
+     [
+      "Cornetto",
+      "€1.30–1.50",
+      "national average"
+     ],
+     [
+      "Pizza al taglio",
+      "€15–30 /kg",
+      "a slice €2–5; star bakers €30–40/kg"
+     ],
+     [
+      "Supplì",
+      "€1.50–2.50"
+     ],
+     [
+      "Trapizzino",
+      "€4–5"
+     ],
+     [
+      "Porchetta roll",
+      "€5–7"
+     ],
+     [
+      "Sit-down pizza + drink",
+      "≈ €11"
+     ],
+     [
+      "Kebab (a good one)",
+      "≈ €5"
+     ],
+     [
+      "Men's haircut",
+      "€13–20",
+      "cheapest barbers ≈ €10"
+     ],
+     [
+      "Bus/metro BIT (100 min)",
+      "€1.50",
+      "one metro ride; day €8.50, Tap&Go caps at €8.50"
+     ],
+     [
+      "Water from a nasone",
+      "free"
+     ]
+    ],
+    "u": [
+     [
+      "Altroconsumo coffee prices",
+      "https://www.altroconsumo.it/alimentazione/fare-la-spesa/news/aumento-costo-caffe"
+     ],
+     [
+      "Street food prices",
+      "https://thebettervacation.com/rome/rome-street-food/"
+     ]
+    ]
+   },
+   "cats": [
+    {
+     "id": "trap",
+     "name": "Tourist prices: buy elsewhere",
+     "color": "#d43b3b"
+    },
+    {
+     "id": "pricey",
+     "name": "Pricey but local",
+     "color": "#e08a1e"
+    },
+    {
+     "id": "normal",
+     "name": "Normal Roman prices",
+     "color": "#5b8fd1"
+    },
+    {
+     "id": "cheap",
+     "name": "Cheap: working-class & migrant shops",
+     "color": "#1a9850"
+    }
+   ],
+   "spots": [
+    {
+     "n": "Nuovo Mercato Esquilino",
+     "ll": [
+      41.8955,
+      12.5065
+     ],
+     "t": "Via Principe Amedeo 184. The cheapest big market in the centre: spices, rice, halal meat, Asian and African produce. Mon–Sat mornings (to about 14:00).",
+     "a": true,
+     "q": "Nuovo Mercato Esquilino Roma"
+    },
+    {
+     "n": "Mercato di Testaccio",
+     "ll": [
+      41.877,
+      12.4752
+     ],
+     "t": "Covered market with food stalls: pizza al taglio, sandwiches, fruit. Locals' prices, good lunch stop.",
+     "a": true,
+     "q": "Mercato di Testaccio Roma"
+    },
+    {
+     "n": "Mercato Trionfale",
+     "ll": [
+      41.9083,
+      12.4489
+     ],
+     "t": "Via Andrea Doria 41. Rome's biggest covered market, 270+ stalls. Mon–Sat 7–14, Tue and Fri to 19.",
+     "q": "Mercato Trionfale Roma"
+    },
+    {
+     "n": "Mercato di San Cosimato",
+     "ll": [
+      41.8875,
+      12.4692
+     ],
+     "t": "Trastevere's daily morning market, the one normal-priced corner of the tourist quarter.",
+     "a": true,
+     "q": "Mercato di San Cosimato Roma"
+    },
+    {
+     "n": "Porta Portese flea market",
+     "ll": [
+      41.8818,
+      12.4738
+     ],
+     "t": "Sunday mornings only: clothes, junk, tools, from Porta Portese down Via Portuense.",
+     "a": true,
+     "q": "Porta Portese flea market Roma"
+    },
+    {
+     "n": "Mercato Nomentano",
+     "ll": [
+      41.9125,
+      12.503
+     ],
+     "t": "Piazza Alessandria. 1928–29 market hall by Elena Luzzatto; Mon–Sat mornings.",
+     "a": true,
+     "q": "Mercato Nomentano Roma"
+    },
+    {
+     "n": "Via della Marranella ('Banglatown')",
+     "ll": [
+      41.876,
+      12.54
+     ],
+     "t": "Bengali groceries, cheap curry houses and barbers along Torpignattara's main shopping street.",
+     "a": true,
+     "q": "Via della Marranella ('Banglatown') Roma"
+    },
+    {
+     "n": "Pewex, Via Filippo Serafini 73",
+     "ll": [
+      41.8615,
+      12.574
+     ],
+     "t": "Top of Altroconsumo's 2025 list of Rome's cheapest supermarkets (branded goods). Tuscolano, near Metro A.",
+     "a": true,
+     "q": "Pewex Roma"
+    },
+    {
+     "n": "Todis, Viale Giotto 3",
+     "ll": [
+      41.8779,
+      12.4879
+     ],
+     "t": "Discount supermarket in San Saba, a walk from the Circus Maximus and Testaccio.",
+     "a": true,
+     "q": "Todis Roma"
+    },
+    {
+     "n": "Todis, Via Michele Carcani",
+     "ll": [
+      41.8829,
+      12.4713
+     ],
+     "t": "Discount supermarket on the quiet side of Trastevere.",
+     "a": true,
+     "q": "Todis Roma"
+    },
+    {
+     "n": "Todis, Via Oderisi da Gubbio",
+     "ll": [
+      41.8655,
+      12.4653
+     ],
+     "t": "Discount supermarket in Marconi.",
+     "a": true,
+     "q": "Todis Roma"
+    },
+    {
+     "n": "Lidl, Via Galla Placidia 27",
+     "ll": [
+      41.9042,
+      12.5428
+     ],
+     "t": "Discount supermarket between Casal Bertone and Portonaccio.",
+     "a": true,
+     "q": "Lidl Roma"
+    },
+    {
+     "n": "Campo de' Fiori market",
+     "ll": [
+      41.8957,
+      12.4722
+     ],
+     "t": "Mostly souvenirs, pasta gift packs and pricey fruit now: look, don't shop.",
+     "trap": true,
+     "q": "Campo de' Fiori market Roma"
+    }
+   ],
+   "spotsName": "Markets & cheap shops",
+   "spotColor": "#1a9850"
+  },
+  {
+   "id": "views",
+   "name": "Views",
+   "type": "level",
+   "color": "#2b8cbe",
+   "levels": [
+    "",
+    "Glimpses",
+    "Viewpoint nearby",
+    "Top viewpoint"
+   ],
+   "note": "Rome is low: the views come from its hills and a few terraces. Dots are the viewpoints, with what you look at; paid ones say so.",
+   "spots": [
+    {
+     "n": "Gianicolo terrace (Piazzale Garibaldi)",
+     "ll": [
+      41.8915,
+      12.4612
+     ],
+     "t": "The widest free view of the centre: domes from St Peter's to the Vittoriano, Alban Hills behind. Romans' sunset spot; noon cannon below.",
+     "q": "Gianicolo terrace (Piazzale Garibaldi) Roma"
+    },
+    {
+     "n": "Fontanone dell'Acqua Paola",
+     "ll": [
+      41.8883,
+      12.4636
+     ],
+     "t": "Free. Looks north-east over Trastevere and the centre from the fountain's terrace.",
+     "q": "Fontanone dell'Acqua Paola Roma"
+    },
+    {
+     "n": "Giardino degli Aranci",
+     "ll": [
+      41.8846,
+      12.4797
+     ],
+     "t": "Free. Over the river to Trastevere and St Peter's dome, from an orange garden on the Aventine.",
+     "q": "Giardino degli Aranci Roma"
+    },
+    {
+     "n": "Aventine keyhole",
+     "ll": [
+      41.8833,
+      12.4785
+     ],
+     "t": "Free, queue. St Peter's dome framed by a garden hedge through the Knights of Malta's door.",
+     "q": "Aventine keyhole Roma"
+    },
+    {
+     "n": "Pincio terrace",
+     "ll": [
+      41.9113,
+      12.4787
+     ],
+     "t": "Free. Down onto Piazza del Popolo and the three Tridente streets, St Peter's at sunset.",
+     "q": "Pincio terrace Roma"
+    },
+    {
+     "n": "Top of the Spanish Steps",
+     "ll": [
+      41.9061,
+      12.4836
+     ],
+     "t": "Free. Straight down Via Condotti over the rooftops.",
+     "q": "Top of the Spanish Steps Roma"
+    },
+    {
+     "n": "Capitoline: Forum overlook",
+     "ll": [
+      41.8927,
+      12.4843
+     ],
+     "t": "Free. Behind Palazzo Senatorio, the whole Forum with the Colosseum at the end.",
+     "a": true,
+     "q": "Capitoline: Forum overlook Roma"
+    },
+    {
+     "n": "Vittoriano, Terrazza delle Quadrighe",
+     "ll": [
+      41.8946,
+      12.4831
+     ],
+     "t": "Paid (VIVE ticket €18). 360° from the roof of the monument, by glass lift.",
+     "paid": true,
+     "q": "Vittoriano Roma"
+    },
+    {
+     "n": "Palatine belvedere",
+     "ll": [
+      41.8905,
+      12.487
+     ],
+     "t": "Paid (Forum/Palatine ticket). Over the Forum from the Farnese gardens.",
+     "paid": true,
+     "a": true,
+     "q": "Palatine belvedere Roma"
+    },
+    {
+     "n": "Colle Oppio over the Colosseum",
+     "ll": [
+      41.8915,
+      12.494
+     ],
+     "t": "Free. Look down on the Colosseum from the edge of the park above Via Nicola Salvi.",
+     "a": true,
+     "q": "Colle Oppio over the Colosseum Roma"
+    },
+    {
+     "n": "Piazza del Quirinale",
+     "ll": [
+      41.8996,
+      12.4866
+     ],
+     "t": "Free. From the balustrade west over the rooftops to St Peter's dome.",
+     "a": true,
+     "q": "Piazza del Quirinale Roma"
+    },
+    {
+     "n": "St Peter's dome",
+     "ll": [
+      41.9022,
+      12.4539
+     ],
+     "t": "Paid (€17 stairs, €22 lift). The highest view in Rome, down the Via della Conciliazione.",
+     "paid": true,
+     "q": "St Peter's dome Roma"
+    },
+    {
+     "n": "Castel Sant'Angelo terrace",
+     "ll": [
+      41.9031,
+      12.4663
+     ],
+     "t": "Paid (€18). Under the bronze angel: river, bridges, St Peter's straight ahead.",
+     "paid": true,
+     "q": "Castel Sant'Angelo terrace Roma"
+    },
+    {
+     "n": "Zodiaco, Monte Mario",
+     "ll": [
+      41.927,
+      12.454
+     ],
+     "t": "Free. Rome's highest belvedere: the whole city to the Alban Hills and Soratte. Restaurant closed, site run-down.",
+     "a": true,
+     "q": "Zodiaco Roma"
+    },
+    {
+     "n": "Monte Ciocci greenway",
+     "ll": [
+      41.908,
+      12.441
+     ],
+     "t": "Free. A hill of meadow facing St Peter's dome across Valle Aurelia, on the buried railway path.",
+     "a": true,
+     "q": "Monte Ciocci greenway Roma"
+    },
+    {
+     "n": "Monte Testaccio",
+     "ll": [
+      41.8766,
+      12.4757
+     ],
+     "t": "A hill of ancient broken amphorae, ~35 m over the street. Only on booked Sovrintendenza climbs (060608).",
+     "paid": true,
+     "q": "Monte Testaccio Roma"
+    }
+   ],
+   "spotsName": "Viewpoints",
+   "spotColor": "#2b8cbe"
+  },
+  {
+   "id": "caution",
+   "name": "Watch yourself",
+   "type": "level",
+   "color": "#d43b3b",
+   "levels": [
+    "",
+    "Keep your phone close",
+    "Careful at night",
+    "Skip at night"
+   ],
+   "note": "Where writers warn about theft, drug dealing or fights, mostly at night. By day nearly all of it is fine to walk; the estates at the edge ask for discretion with cameras."
+  }
+ ],
+ "areas": [
+  {
+   "id": "tridente",
+   "name": "Tridente & Spanish Steps",
+   "poly": [
+    [
+     41.90998,
+     12.47645
+    ],
+    [
+     41.90961,
+     12.47984
+    ],
+    [
+     41.90468,
+     12.4859
+    ],
+    [
+     41.90284,
+     12.48557
+    ],
+    [
+     41.90165,
+     12.48072
+    ],
+    [
+     41.90315,
+     12.47518
+    ],
+    [
+     41.90374,
+     12.47439
+    ],
+    [
+     41.90949,
+     12.47326
+    ]
+   ],
+   "v": {
+    "walk": 2,
+    "fabric": [
+     "old"
+    ],
+    "scene": "touristy",
+    "cost": "trap",
+    "views": 2,
+    "caution": 1
+   },
+   "text": "Three straight streets fan out from Piazza del Popolo: Via del Corso, Via del Babuino and Via di Ripetta, laid out by the popes as a grand entrance to the city. Via Condotti is luxury shops, the Spanish Steps are a crowd with a fountain at the bottom. Via Margutta (artists' studios, the Roman Holiday courtyard) and the lanes towards Ripetta are calmer.",
+   "next": "Up the ramps from Piazza del Popolo to the Pincio terrace, or west over Ponte Cavour into Prati.",
+   "src": [
+    [
+     "Rome & Vatican Pass (tourist traps)",
+     "https://romeandvaticanpass.com/en/blog/tourist-traps-in-rome"
+    ],
+    [
+     "Il Fatto Quotidiano on The Times' Rome traps (2026)",
+     "https://www.ilfattoquotidiano.it/2026/06/15/il-times-non-fa-sconti-a-roma-e-pubblica-un-pezzo-su-come-evitare-truffe-nella-capitale-ecco-quanto-devono-costare-gelato-e-caffe-occhio-a-taxi/8419599/"
+    ],
+    [
+     "KonMap Rome research",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "navona",
+   "name": "Navona, Pantheon & Coronari",
+   "poly": [
+    [
+     41.90315,
+     12.47518
+    ],
+    [
+     41.90165,
+     12.48072
+    ],
+    [
+     41.89669,
+     12.48204
+    ],
+    [
+     41.89765,
+     12.46938
+    ],
+    [
+     41.89966,
+     12.46658
+    ],
+    [
+     41.9012,
+     12.46621
+    ],
+    [
+     41.90151,
+     12.46921
+    ],
+    [
+     41.90374,
+     12.47439
+    ]
+   ],
+   "v": {
+    "walk": 3,
+    "fabric": [
+     "old"
+    ],
+    "scene": "touristy",
+    "cost": "trap",
+    "views": 0,
+    "caution": 1
+   },
+   "text": "The densest knot of the old city: Baroque squares, Sant'Ivo's spiral, Via dei Coronari's antique shops, lanes that bend because they follow ancient buildings (Piazza Navona is Domitian's stadium). Lovely to get lost in, terrible to eat in: picture menus round Navona and the Pantheon, and a 2026 bill of €44 for two gelatos in a street off Navona.",
+   "next": "West along Via dei Coronari to the river, or south over Corso Vittorio into Campo de' Fiori.",
+   "src": [
+    [
+     "La Sicilia (€44 gelato near Navona)",
+     "https://www.lasicilia.it/news/italia-mondo/3046503/gelato-dolce-e-un-po-salato-a-roma-turista-americana-posta-scontrino-da-44-euro.html"
+    ],
+    [
+     "Rome & Vatican Pass (tourist traps)",
+     "https://romeandvaticanpass.com/en/blog/tourist-traps-in-rome"
+    ],
+    [
+     "Romeing (what Rome costs)",
+     "https://www.romeing.it/it/quanto-costa-un-viaggio-a-roma-budget-realistico-per-ogni-tipo-di-viaggiatore/"
+    ]
+   ]
+  },
+  {
+   "id": "campo",
+   "name": "Campo de' Fiori, Via Giulia & Regola",
+   "poly": [
+    [
+     41.89966,
+     12.46658
+    ],
+    [
+     41.89765,
+     12.46938
+    ],
+    [
+     41.89176,
+     12.47464
+    ],
+    [
+     41.89218,
+     12.47207
+    ],
+    [
+     41.89693,
+     12.46598
+    ],
+    [
+     41.89979,
+     12.46425
+    ],
+    [
+     41.9012,
+     12.46621
+    ]
+   ],
+   "v": {
+    "walk": 3,
+    "fabric": [
+     "old"
+    ],
+    "scene": "touristy",
+    "cost": "trap",
+    "views": 0,
+    "caution": 1
+   },
+   "text": "Campo de' Fiori is a drinking square by night and a souvenir market by day. Step off it and the Regola rione is quieter: Via Giulia's straight Renaissance street, Palazzo Farnese, workshops on Via dei Cappellari and the skull church of the Orazione e Morte. Prices fall a street away from the square.",
+   "next": "South-east into the Ghetto, or over Ponte Sisto into Trastevere.",
+   "src": [
+    [
+     "Rome & Vatican Pass (tourist traps)",
+     "https://romeandvaticanpass.com/en/blog/tourist-traps-in-rome"
+    ],
+    [
+     "Turismo Roma (markets)",
+     "https://turismoroma.it/it/node/36086"
+    ],
+    [
+     "KonMap Rome research",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "ghetto",
+   "name": "Ghetto & Largo Argentina",
+   "poly": [
+    [
+     41.89765,
+     12.46938
+    ],
+    [
+     41.89669,
+     12.48204
+    ],
+    [
+     41.89241,
+     12.48051
+    ],
+    [
+     41.89001,
+     12.47993
+    ],
+    [
+     41.89164,
+     12.47794
+    ],
+    [
+     41.89176,
+     12.47464
+    ]
+   ],
+   "v": {
+    "walk": 3,
+    "fabric": [
+     "old",
+     "ancient"
+    ],
+    "scene": "touristy",
+    "cost": "pricey",
+    "views": 0,
+    "caution": 0
+   },
+   "text": "The old Jewish quarter: the Portico d'Ottavia's ancient columns built into later houses, the 1904 synagogue, stolpersteine in the pavement. Largo Argentina's four temples sit sunk below the traffic. Jewish-Roman restaurants (fried artichokes) are good and priced for visitors.",
+   "next": "Over Ponte Fabricio to the Tiber Island and Trastevere, or past the Theatre of Marcellus to the Capitoline.",
+   "src": [
+    [
+     "KonMap Rome research",
+     ""
+    ],
+    [
+     "Romeing neighbourhood guides",
+     "https://www.romeing.it/it/category/cosa-vedere-a-roma/quartieri-di-roma/"
+    ]
+   ]
+  },
+  {
+   "id": "trevi",
+   "name": "Trevi & Quirinale",
+   "poly": [
+    [
+     41.90165,
+     12.48072
+    ],
+    [
+     41.90284,
+     12.48557
+    ],
+    [
+     41.90343,
+     12.48816
+    ],
+    [
+     41.90197,
+     12.49074
+    ],
+    [
+     41.90064,
+     12.4931
+    ],
+    [
+     41.89666,
+     12.48702
+    ],
+    [
+     41.89669,
+     12.48204
+    ]
+   ],
+   "v": {
+    "walk": 2,
+    "fabric": [
+     "old"
+    ],
+    "scene": "touristy",
+    "cost": "trap",
+    "views": 1,
+    "caution": 1
+   },
+   "text": "Packed lanes around the fountain (since Feb 2026 non-residents pay €2 to go down to the basin), then the climb to the Quirinal Palace, whose square looks west to St Peter's dome. The Acqua Vergine runs underground here: the Vicus Caprarius shows it 8–9 m below the crowds. Restaurants with touts and menus in five languages: skip them.",
+   "next": "Up to the Quirinale and on to Monti, or north along Via del Tritone to Piazza Barberini.",
+   "src": [
+    [
+     "Romeing (what Rome costs)",
+     "https://www.romeing.it/it/quanto-costa-un-viaggio-a-roma-budget-realistico-per-ogni-tipo-di-viaggiatore/"
+    ],
+    [
+     "Eroica Fenice (tourist traps)",
+     "https://www.eroicafenice.com/viaggi/trappole-turistiche-di-roma-5-da-evitare/"
+    ],
+    [
+     "KonMap Rome research",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "veneto",
+   "name": "Via Veneto, Ludovisi & Repubblica",
+   "poly": [
+    [
+     41.90468,
+     12.4859
+    ],
+    [
+     41.91,
+     12.4885
+    ],
+    [
+     41.90915,
+     12.48854
+    ],
+    [
+     41.9093,
+     12.501
+    ],
+    [
+     41.90033,
+     12.50067
+    ],
+    [
+     41.90064,
+     12.4931
+    ],
+    [
+     41.90197,
+     12.49074
+    ],
+    [
+     41.90343,
+     12.48816
+    ],
+    [
+     41.90284,
+     12.48557
+    ]
+   ],
+   "v": {
+    "walk": 1,
+    "fabric": [
+     "umbertino"
+    ],
+    "scene": "upscale",
+    "cost": "pricey",
+    "views": 0,
+    "caution": 0
+   },
+   "text": "The post-1870 capital's grand quarter: hotels, embassies and ministries along curving Via Veneto, where La Dolce Vita's café life has become expensive and quiet. Piazza della Repubblica's arcades and the Baths of Diocletian at the south end. Walk it for the Capuchin bone crypt and Barberini, not for the street.",
+   "next": "South down Via delle Quattro Fontane to Monti, or out through Porta Pinciana into Villa Borghese.",
+   "src": [
+    [
+     "KonMap Rome research",
+     ""
+    ],
+    [
+     "Travel365 (where to stay)",
+     "https://www.travel365.it/roma-dove-dormire.htm"
+    ]
+   ]
+  },
+  {
+   "id": "monti",
+   "name": "Monti",
+   "poly": [
+    [
+     41.89666,
+     12.48702
+    ],
+    [
+     41.90064,
+     12.4931
+    ],
+    [
+     41.89817,
+     12.49688
+    ],
+    [
+     41.895,
+     12.50024
+    ],
+    [
+     41.88946,
+     12.50336
+    ],
+    [
+     41.89055,
+     12.49464
+    ],
+    [
+     41.89346,
+     12.4886
+    ]
+   ],
+   "v": {
+    "walk": 3,
+    "fabric": [
+     "old",
+     "umbertino"
+    ],
+    "scene": "bohemian",
+    "cost": "pricey",
+    "views": 0,
+    "caution": 0
+   },
+   "text": "Rome's oldest rione, once the poor Suburra under the imperial forums, now vintage shops, small bars and people sitting on the fountain steps in Piazza della Madonna dei Monti. Via Urbana, Via del Boschetto and Via dei Serpenti are the core; Via Panisperna has the Fermi boys' physics institute plaque.",
+   "next": "Down Via Cavour to the Colosseum, or east past Santa Maria Maggiore into the Esquilino.",
+   "src": [
+    [
+     "Romeing neighbourhood guides",
+     "https://www.romeing.it/it/category/cosa-vedere-a-roma/quartieri-di-roma/"
+    ],
+    [
+     "KonMap Rome research",
+     ""
+    ],
+    [
+     "Italy Segreta (areas locals love)",
+     "https://italysegreta.com/rome-neighborhood-guide/"
+    ]
+   ]
+  },
+  {
+   "id": "termini",
+   "name": "Termini & Castro Pretorio",
+   "poly": [
+    [
+     41.90064,
+     12.4931
+    ],
+    [
+     41.90033,
+     12.50067
+    ],
+    [
+     41.9093,
+     12.501
+    ],
+    [
+     41.906,
+     12.51
+    ],
+    [
+     41.8995,
+     12.513
+    ],
+    [
+     41.89428,
+     12.51083
+    ],
+    [
+     41.89817,
+     12.49688
+    ]
+   ],
+   "v": {
+    "walk": 1,
+    "fabric": [
+     "umbertino",
+     "industrial"
+    ],
+    "scene": "multi",
+    "cost": "cheap",
+    "views": 0,
+    "caution": 2
+   },
+   "text": "The station square with its 1950 'dinosaur' canopy and a stretch of the Servian Wall, then hostel streets either side: cheap kebab, Bangladeshi minimarkets, money transfer shops. It has been a 'red zone' with reinforced police powers since January 2025 (renewed in Aug 2026). Fine by day; at night stay on lit main streets and watch your bag.",
+   "next": "South-east on Via Principe Amedeo into the Esquilino, or north to Porta Pia.",
+   "src": [
+    [
+     "Fanpage (red-zone streets)",
+     "https://www.fanpage.it/roma/zone-rosse-a-roma-firmata-lordinanza-lelenco-delle-strade-interdette-decise-dal-prefetto/"
+    ],
+    [
+     "Italianismo (red zones extended, Aug 2026)",
+     "https://italianismo.com.br/coliseu-zona-vermelha-roma-seguranca/"
+    ],
+    [
+     "Travel365 (where to stay)",
+     "https://www.travel365.it/roma-dove-dormire.htm"
+    ]
+   ]
+  },
+  {
+   "id": "esquilino",
+   "name": "Esquilino & Piazza Vittorio",
+   "poly": [
+    [
+     41.89817,
+     12.49688
+    ],
+    [
+     41.89428,
+     12.51083
+    ],
+    [
+     41.8995,
+     12.513
+    ],
+    [
+     41.89187,
+     12.51404
+    ],
+    [
+     41.89037,
+     12.50671
+    ],
+    [
+     41.88946,
+     12.50336
+    ],
+    [
+     41.895,
+     12.50024
+    ]
+   ],
+   "v": {
+    "walk": 2,
+    "fabric": [
+     "umbertino"
+    ],
+    "scene": "multi",
+    "cost": "cheap",
+    "views": 0,
+    "caution": 2
+   },
+   "text": "Rome's largest square, ringed by porticoes, in the city's most mixed quarter: Chinese wholesale, Bengali, Senegalese and Filipino shops, the Nuovo Mercato Esquilino in an old barracks (the cheapest food shopping in the centre, mornings Mon–Sat). Grand Umbertine blocks gone shabby. Part of the red zone; evenings around the square and Via Giolitti are rough.",
+   "next": "East to Porta Maggiore's aqueduct arches and on to the Pigneto, or south down Via Merulana to San Giovanni.",
+   "src": [
+    [
+     "Rolling Stone Italia (Esquilino)",
+     "https://www.rollingstone.it/?p=440264"
+    ],
+    [
+     "Time Out (Mercato Esquilino)",
+     "https://www.timeout.com/rome/shopping/nuovo-mercato-esquilino"
+    ],
+    [
+     "Dissapore (Esquilino market)",
+     "https://www.dissapore.com/mangiare-fuori/il-nuovo-esquilino-la-gran-fiera-magnara/"
+    ],
+    [
+     "Spotted by Locals (Mercato Esquilino)",
+     "https://www.spottedbylocals.com/rome/?p=3170"
+    ],
+    [
+     "Fanpage (red-zone streets)",
+     "https://www.fanpage.it/roma/zone-rosse-a-roma-firmata-lordinanza-lelenco-delle-strade-interdette-decise-dal-prefetto/"
+    ]
+   ]
+  },
+  {
+   "id": "archeo",
+   "name": "Forum, Palatine & Colosseum",
+   "poly": [
+    [
+     41.89669,
+     12.48204
+    ],
+    [
+     41.89666,
+     12.48702
+    ],
+    [
+     41.89346,
+     12.4886
+    ],
+    [
+     41.89055,
+     12.49464
+    ],
+    [
+     41.889,
+     12.4945
+    ],
+    [
+     41.88526,
+     12.48943
+    ],
+    [
+     41.88358,
+     12.4879
+    ],
+    [
+     41.88742,
+     12.48195
+    ],
+    [
+     41.88775,
+     12.48037
+    ],
+    [
+     41.89001,
+     12.47993
+    ],
+    [
+     41.89241,
+     12.48051
+    ]
+   ],
+   "v": {
+    "walk": 2,
+    "fabric": [
+     "ancient"
+    ],
+    "scene": "touristy",
+    "cost": "trap",
+    "views": 3,
+    "caution": 1
+   },
+   "text": "The ancient centre, mostly ticketed: the Forum, the Palatine, the Colosseum. Free views from the Capitoline behind the town hall and from Colle Oppio. Fake centurions and street sellers; since 24 Aug 2026 a 'red zone' covers the Colosseum, the Imperial Fora and Colle Oppio. No real food here.",
+   "next": "Along Via di San Gregorio to the Celio, or up the Capitoline steps to the overlook.",
+   "src": [
+    [
+     "Il Post (Colosseum red zone, Aug 2026)",
+     "https://www.ilpost.it/2026/08/28/roma-colosseo-zona-rossa-sicurezza/"
+    ],
+    [
+     "KonMap Rome research",
+     ""
+    ],
+    [
+     "Turismo Roma (viewpoints)",
+     "https://www.turismoroma.it/it/itinerari/i-punti-panoramici"
+    ]
+   ]
+  },
+  {
+   "id": "celio",
+   "name": "Celio & Laterano",
+   "poly": [
+    [
+     41.89055,
+     12.49464
+    ],
+    [
+     41.88946,
+     12.50336
+    ],
+    [
+     41.89037,
+     12.50671
+    ],
+    [
+     41.8885,
+     12.5085
+    ],
+    [
+     41.8848,
+     12.5085
+    ],
+    [
+     41.88,
+     12.4995
+    ],
+    [
+     41.884,
+     12.495
+    ],
+    [
+     41.88526,
+     12.48943
+    ],
+    [
+     41.889,
+     12.4945
+    ]
+   ],
+   "v": {
+    "walk": 2,
+    "fabric": [
+     "old",
+     "ancient"
+    ],
+    "scene": "local",
+    "cost": "normal",
+    "views": 0,
+    "caution": 0
+   },
+   "text": "A green, half-empty hill behind the Colosseum: walled convents, Santo Stefano Rotondo, Santi Quattro Coronati's fortress, San Clemente's three layers. It drops to the Lateran basilica and the ordinary Via Merulana–San Giovanni quarter, where prices return to normal.",
+   "next": "South-east through Porta San Giovanni into Appio Latino, or along the walls to Porta Metronia's helical market.",
+   "src": [
+    [
+     "KonMap Rome research",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "aventino",
+   "name": "Aventine & San Saba",
+   "poly": [
+    [
+     41.88742,
+     12.48195
+    ],
+    [
+     41.88358,
+     12.4879
+    ],
+    [
+     41.88,
+     12.493
+    ],
+    [
+     41.8773,
+     12.48133
+    ],
+    [
+     41.8826,
+     12.47615
+    ],
+    [
+     41.88334,
+     12.47641
+    ],
+    [
+     41.88775,
+     12.48037
+    ]
+   ],
+   "v": {
+    "walk": 2,
+    "fabric": [
+     "villini",
+     "icp",
+     "old"
+    ],
+    "scene": "upscale",
+    "cost": "normal",
+    "views": 3,
+    "caution": 0
+   },
+   "text": "The quietest hill in the centre: villas, early churches, the orange garden and the keyhole. Over Viale Aventino, San Saba is ICP's early-1900s 'little town' of low cottages and gardens. Almost no shops; there is a discount Todis on Viale Giotto.",
+   "next": "Down to Testaccio by Via Marmorata, or across the Circus Maximus to the Palatine.",
+   "src": [
+    [
+     "Turismo Roma (viewpoints)",
+     "https://www.turismoroma.it/it/itinerari/i-punti-panoramici"
+    ],
+    [
+     "KonMap Rome research",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "caracalla",
+   "name": "Caracalla & Porta San Sebastiano",
+   "poly": [
+    [
+     41.88358,
+     12.4879
+    ],
+    [
+     41.88526,
+     12.48943
+    ],
+    [
+     41.884,
+     12.495
+    ],
+    [
+     41.88,
+     12.4995
+    ],
+    [
+     41.8735,
+     12.5015
+    ],
+    [
+     41.876,
+     12.494
+    ],
+    [
+     41.88,
+     12.493
+    ]
+   ],
+   "v": {
+    "walk": 2,
+    "fabric": [
+     "ancient"
+    ],
+    "scene": "empty",
+    "views": 0,
+    "caution": 1
+   },
+   "text": "Traffic avenues round the Baths of Caracalla, then Via di Porta San Sebastiano: a lane between garden walls to the city gate and its wall museum, where the Appia Antica begins. Empty and dark at night.",
+   "next": "Out through Porta San Sebastiano onto the Appia Antica.",
+   "src": [
+    [
+     "KonMap Rome research",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "testaccio",
+   "name": "Testaccio",
+   "poly": [
+    [
+     41.88334,
+     12.47641
+    ],
+    [
+     41.8826,
+     12.47615
+    ],
+    [
+     41.8773,
+     12.48133
+    ],
+    [
+     41.8745,
+     12.4775
+    ],
+    [
+     41.87678,
+     12.47089
+    ],
+    [
+     41.879,
+     12.4705
+    ]
+   ],
+   "v": {
+    "walk": 3,
+    "fabric": [
+     "icp",
+     "industrial"
+    ],
+    "scene": "local",
+    "cost": "normal",
+    "views": 1,
+    "caution": 0
+   },
+   "text": "A working-class grid laid out from the 1880s between the river, the Aurelian wall and the slaughterhouse, with big courtyard blocks of early public housing. The covered market has cheap lunch stalls; the ex Mattatoio's sheds and meat rails are now art spaces and Roma Tre. Monte Testaccio, a hill of ancient amphorae, rises at the end (booked climbs only).",
+   "next": "South past the Pyramid into Ostiense, or along the river to Ponte Testaccio and Trastevere's station side.",
+   "src": [
+    [
+     "Italy Segreta (areas locals love)",
+     "https://italysegreta.com/rome-neighborhood-guide/"
+    ],
+    [
+     "KonMap Rome research",
+     ""
+    ],
+    [
+     "Turismo Roma (markets)",
+     "https://turismoroma.it/it/node/36086"
+    ]
+   ]
+  },
+  {
+   "id": "trastevere",
+   "name": "Trastevere (west of Viale Trastevere)",
+   "poly": [
+    [
+     41.89218,
+     12.47207
+    ],
+    [
+     41.88854,
+     12.47364
+    ],
+    [
+     41.8865,
+     12.472
+    ],
+    [
+     41.8862,
+     12.4655
+    ],
+    [
+     41.89032,
+     12.46613
+    ],
+    [
+     41.892,
+     12.468
+    ]
+   ],
+   "v": {
+    "walk": 3,
+    "fabric": [
+     "old"
+    ],
+    "scene": "touristy",
+    "cost": "trap",
+    "views": 1,
+    "caution": 2
+   },
+   "text": "Medieval lanes, ivy, Santa Maria's golden mosaics: the picture-postcard quarter, now mostly restaurants and bars. San Cosimato's morning market and the old Bar San Calisto are the local exceptions. At night Piazza Trilussa and Ponte Sisto fill with drinkers; police report dealing and theft there.",
+   "next": "Up Via Garibaldi to the Gianicolo, or east over Viale Trastevere to the quieter half.",
+   "src": [
+    [
+     "Rome & Vatican Pass (tourist traps)",
+     "https://romeandvaticanpass.com/en/blog/tourist-traps-in-rome"
+    ],
+    [
+     "Blitz (San Lorenzo dealing)",
+     "https://archivio.blitzquotidiano.it/cronaca-italia/roma-guerra-ai-pusher-nelle-zone-della-movida-solo-a-ponte-sisto-da-giugno-ne-hanno-arrestati-72-120721"
+    ],
+    [
+     "Turismo Roma (Piano Roma Notte)",
+     "https://turismoroma.it/it/node/174070"
+    ],
+    [
+     "Turismo Roma (markets)",
+     "https://turismoroma.it/it/node/36086"
+    ]
+   ]
+  },
+  {
+   "id": "trastevere_e",
+   "name": "Trastevere east, Ripa & Porta Portese",
+   "poly": [
+    [
+     41.89218,
+     12.47207
+    ],
+    [
+     41.89164,
+     12.47794
+    ],
+    [
+     41.888,
+     12.4795
+    ],
+    [
+     41.8818,
+     12.4738
+    ],
+    [
+     41.88147,
+     12.46774
+    ],
+    [
+     41.8865,
+     12.472
+    ],
+    [
+     41.88854,
+     12.47364
+    ]
+   ],
+   "v": {
+    "walk": 3,
+    "fabric": [
+     "old"
+    ],
+    "scene": "local",
+    "cost": "normal",
+    "views": 0,
+    "caution": 1
+   },
+   "text": "The calmer half: Santa Cecilia, San Francesco a Ripa (Bernini's Ludovica), the old river port, long streets where Romans still live. Porta Portese's flea market takes over on Sunday mornings. A discount Todis on Via Carcani.",
+   "next": "South to Porta Portese and over Ponte Sublicio to Testaccio.",
+   "src": [
+    [
+     "Turismo Roma (markets)",
+     "https://turismoroma.it/it/node/36086"
+    ],
+    [
+     "KonMap Rome research",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "borgo",
+   "name": "Borgo & St Peter's",
+   "poly": [
+    [
+     41.9012,
+     12.46621
+    ],
+    [
+     41.9035,
+     12.4655
+    ],
+    [
+     41.9065,
+     12.4615
+    ],
+    [
+     41.904,
+     12.458
+    ],
+    [
+     41.9008,
+     12.4555
+    ],
+    [
+     41.8998,
+     12.46
+    ],
+    [
+     41.89979,
+     12.46425
+    ]
+   ],
+   "v": {
+    "walk": 2,
+    "fabric": [
+     "old",
+     "rational"
+    ],
+    "scene": "touristy",
+    "cost": "trap",
+    "views": 3,
+    "caution": 1
+   },
+   "text": "Via della Conciliazione was cut through the old Borgo in 1936–50; the surviving lanes of Borgo Pio sit to its north with pilgrim shops and set menus. St Peter's dome and Castel Sant'Angelo's terrace are the two best paid views in Rome.",
+   "next": "North into Prati for normal prices, or along the Passetto wall to the Vatican Museums.",
+   "src": [
+    [
+     "Rome & Vatican Pass (tourist traps)",
+     "https://romeandvaticanpass.com/en/blog/tourist-traps-in-rome"
+    ],
+    [
+     "KonMap Rome research",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "prati",
+   "name": "Prati",
+   "poly": [
+    [
+     41.912,
+     12.4742
+    ],
+    [
+     41.90949,
+     12.47326
+    ],
+    [
+     41.90374,
+     12.47439
+    ],
+    [
+     41.90151,
+     12.46921
+    ],
+    [
+     41.9035,
+     12.4655
+    ],
+    [
+     41.9065,
+     12.4615
+    ],
+    [
+     41.90646,
+     12.45839
+    ],
+    [
+     41.90936,
+     12.45798
+    ],
+    [
+     41.9125,
+     12.46
+    ],
+    [
+     41.9125,
+     12.47
+    ]
+   ],
+   "v": {
+    "walk": 2,
+    "fabric": [
+     "umbertino"
+    ],
+    "scene": "local",
+    "cost": "normal",
+    "views": 0,
+    "caution": 0
+   },
+   "text": "A planned 1870s–80s grid for the new middle class, deliberately secular: streets named after Republican Romans, no church on its main squares, the giant Palazzo di Giustizia ('Palazzaccio'). Via Cola di Rienzo is a long shopping street; prices drop sharply once you are a few blocks from the Vatican.",
+   "next": "West to the Mercato Trionfale, or north past Piazza Mazzini into Della Vittoria.",
+   "src": [
+    [
+     "KonMap Rome research",
+     ""
+    ],
+    [
+     "Romeing neighbourhood guides",
+     "https://www.romeing.it/it/category/cosa-vedere-a-roma/quartieri-di-roma/"
+    ]
+   ]
+  },
+  {
+   "id": "trionfale",
+   "name": "Trionfale & the Vatican walls",
+   "poly": [
+    [
+     41.9112,
+     12.458
+    ],
+    [
+     41.9175,
+     12.456
+    ],
+    [
+     41.915,
+     12.448
+    ],
+    [
+     41.9085,
+     12.444
+    ],
+    [
+     41.905,
+     12.45
+    ],
+    [
+     41.9065,
+     12.456
+    ],
+    [
+     41.9093,
+     12.4583
+    ]
+   ],
+   "v": {
+    "walk": 1,
+    "fabric": [
+     "umbertino",
+     "palazzine"
+    ],
+    "scene": "local",
+    "cost": "cheap",
+    "views": 0,
+    "caution": 0
+   },
+   "text": "Ordinary blocks under the Vatican walls, where the Museum queues end. Its reason to come is the Mercato Trionfale, Rome's biggest covered market (270+ stalls, colour-coded by trade), and cheap bars round Via Andrea Doria away from the museum entrance.",
+   "next": "Up Via Trionfale to the old Antico Falcone inn and Monte Mario, or back east into Prati.",
+   "src": [
+    [
+     "Turismo Roma (markets)",
+     "https://turismoroma.it/it/node/36086"
+    ],
+    [
+     "KonMap Rome research",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "della_vittoria",
+   "name": "Della Vittoria, Mazzini & Foro Italico",
+   "poly": [
+    [
+     41.9125,
+     12.47
+    ],
+    [
+     41.919,
+     12.472
+    ],
+    [
+     41.93,
+     12.4655
+    ],
+    [
+     41.9345,
+     12.46
+    ],
+    [
+     41.932,
+     12.456
+    ],
+    [
+     41.925,
+     12.458
+    ],
+    [
+     41.9175,
+     12.456
+    ],
+    [
+     41.9112,
+     12.458
+    ]
+   ],
+   "v": {
+    "walk": 2,
+    "fabric": [
+     "villini",
+     "icp",
+     "rational"
+    ],
+    "scene": "local",
+    "cost": "normal",
+    "views": 0,
+    "caution": 0
+   },
+   "text": "Early-1900s plan round Piazza Mazzini: ICP blocks, villini and the 'between villa and block' houses that became a Roman type; the RAI headquarters. North along the river, the Foro Italico: Mussolini's sports forum with the DUX obelisk and the ring of marble athletes.",
+   "next": "Over Ponte Duca d'Aosta to the Flaminio, or up the slope to Monte Mario.",
+   "src": [
+    [
+     "KonMap Rome research",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "flaminio",
+   "name": "Flaminio, Olympic Village & Ponte Milvio",
+   "poly": [
+    [
+     41.9112,
+     12.4775
+    ],
+    [
+     41.915,
+     12.481
+    ],
+    [
+     41.925,
+     12.48
+    ],
+    [
+     41.933,
+     12.48
+    ],
+    [
+     41.937,
+     12.472
+    ],
+    [
+     41.933,
+     12.466
+    ],
+    [
+     41.927,
+     12.465
+    ],
+    [
+     41.919,
+     12.472
+    ],
+    [
+     41.913,
+     12.474
+    ]
+   ],
+   "v": {
+    "walk": 3,
+    "fabric": [
+     "ina",
+     "industrial",
+     "rational"
+    ],
+    "scene": "local",
+    "cost": "pricey",
+    "views": 0,
+    "caution": 1
+   },
+   "text": "Rome's best concrete walk: Nervi's Palazzetto and the closed Flaminio stadium, the 1960 Olympic Village (Libera, Moretti) raised on pilotis under the Corso Francia viaduct, Zaha Hadid's MAXXI, Piano's Auditorium. Ponte Milvio at the north end is a pricey aperitivo scene; at night, and on Olimpico match days, it gets rowdy.",
+   "next": "Across Ponte Milvio and up Via Flaminia, or over the river to the Foro Italico.",
+   "src": [
+    [
+     "KonMap Rome research",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "parioli",
+   "name": "Parioli",
+   "poly": [
+    [
+     41.91,
+     12.4885
+    ],
+    [
+     41.915,
+     12.481
+    ],
+    [
+     41.925,
+     12.48
+    ],
+    [
+     41.933,
+     12.488
+    ],
+    [
+     41.93,
+     12.496
+    ],
+    [
+     41.925,
+     12.5
+    ],
+    [
+     41.918,
+     12.493
+    ],
+    [
+     41.91,
+     12.497
+    ]
+   ],
+   "v": {
+    "walk": 2,
+    "fabric": [
+     "villini",
+     "palazzine"
+    ],
+    "scene": "upscale",
+    "cost": "pricey",
+    "views": 0,
+    "caution": 0
+   },
+   "text": "Rome's wealthy quarter, leafy and quiet with little street life, but the best place to see the palazzina as architecture: Moretti's Girasole on Viale Bruno Buozzi, Ponti and Luccichenti on Piazzale delle Muse. Bars and bakeries charge Roma Nord prices.",
+   "next": "East to Trieste and Coppedè, or down Viale delle Belle Arti to the Flaminio.",
+   "src": [
+    [
+     "KonMap Rome research",
+     ""
+    ],
+    [
+     "Affaritaliani (pizza prices by area)",
+     "https://www.affaritaliani.it/roma/due-citta-una-passione-il-trionfo-della-pizza.html"
+    ]
+   ]
+  },
+  {
+   "id": "trieste",
+   "name": "Trieste, Salario & Coppedè",
+   "poly": [
+    [
+     41.91,
+     12.497
+    ],
+    [
+     41.918,
+     12.493
+    ],
+    [
+     41.925,
+     12.5
+    ],
+    [
+     41.927,
+     12.511
+    ],
+    [
+     41.923,
+     12.519
+    ],
+    [
+     41.915,
+     12.506
+    ],
+    [
+     41.9093,
+     12.501
+    ]
+   ],
+   "v": {
+    "walk": 2,
+    "fabric": [
+     "villini",
+     "umbertino"
+    ],
+    "scene": "local",
+    "cost": "normal",
+    "views": 0,
+    "caution": 0
+   },
+   "text": "A solid middle-class quarter of 1910s–30s blocks and villini, with the fantasy of the Coppedè quarter at Piazza Mincio (spider palace, frog fountain, the arch's chandelier). The Mercato Nomentano at Piazza Alessandria is a 1920s hall with normal prices.",
+   "next": "North into Villa Ada, or east along Via Nomentana to Villa Torlonia.",
+   "src": [
+    [
+     "SiViaggia (alternative Rome)",
+     "https://siviaggia.it/idee-di-viaggio/itinerari-alternativi-roma/608574/"
+    ],
+    [
+     "The Wom Travel (Rome quarters)",
+     "https://travel.thewom.it/italia/lazio/roma/quartieri-di-roma.html"
+    ],
+    [
+     "KonMap Rome research",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "nomentano",
+   "name": "Nomentano, Villa Torlonia & Piazza Bologna",
+   "poly": [
+    [
+     41.9093,
+     12.501
+    ],
+    [
+     41.915,
+     12.506
+    ],
+    [
+     41.923,
+     12.519
+    ],
+    [
+     41.915,
+     12.526
+    ],
+    [
+     41.906,
+     12.525
+    ],
+    [
+     41.9025,
+     12.5165
+    ],
+    [
+     41.901,
+     12.51
+    ],
+    [
+     41.906,
+     12.51
+    ]
+   ],
+   "v": {
+    "walk": 2,
+    "fabric": [
+     "villini",
+     "rational",
+     "palazzine"
+    ],
+    "scene": "local",
+    "cost": "normal",
+    "views": 0,
+    "caution": 0
+   },
+   "text": "Villas along Via Nomentana, Mussolini's residence and bunkers in Villa Torlonia, Ridolfi's post office on Piazza Bologna, Sant'Agnese and Santa Costanza. To the south it meets the Città Universitaria, Piacentini's 1930s campus.",
+   "next": "South through the university into San Lorenzo, or north to Città Giardino along Via Nomentana.",
+   "src": [
+    [
+     "KonMap Rome research",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "san_lorenzo",
+   "name": "San Lorenzo",
+   "poly": [
+    [
+     41.901,
+     12.51
+    ],
+    [
+     41.9025,
+     12.5165
+    ],
+    [
+     41.901,
+     12.5225
+    ],
+    [
+     41.896,
+     12.5225
+    ],
+    [
+     41.893,
+     12.518
+    ],
+    [
+     41.8935,
+     12.5115
+    ],
+    [
+     41.8995,
+     12.513
+    ]
+   ],
+   "v": {
+    "walk": 3,
+    "fabric": [
+     "umbertino",
+     "industrial"
+    ],
+    "scene": "bohemian",
+    "cost": "cheap",
+    "views": 0,
+    "caution": 2
+   },
+   "text": "The 1880s workers' quarter by the railway, bombed on 19 July 1943, now the student and political quarter next to La Sapienza: murals, the Pastificio Cerere artists' mill, cheap trattorie and bars. Piazza dell'Immacolata is an open dealing spot and has seen stabbings; the area was added to the red zone in Aug 2026. By day it is one of the best walks.",
+   "next": "East past the Verano cemetery to Casal Bertone, or south under the railway to the Pigneto.",
+   "src": [
+    [
+     "HousingAnywhere (areas to avoid)",
+     "https://housinganywhere.com/blog/neighborhoods/areas-to-avoid-in-rome"
+    ],
+    [
+     "Affaritaliani (San Lorenzo stabbing)",
+     "https://www.affaritaliani.it/roma/san-lorenzo-ennesima-notte-di-violenza-branco-armato-di-coltelli-ferisce-due-ventenni.html"
+    ],
+    [
+     "Blitz (San Lorenzo dealing)",
+     "https://archivio.blitzquotidiano.it/cronaca-italia/roma-guerra-ai-pusher-nelle-zone-della-movida-solo-a-ponte-sisto-da-giugno-ne-hanno-arrestati-72-120721"
+    ],
+    [
+     "Italianismo (red zones extended, Aug 2026)",
+     "https://italianismo.com.br/coliseu-zona-vermelha-roma-seguranca/"
+    ],
+    [
+     "KonMap Rome research",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "casal_bertone",
+   "name": "Casal Bertone & Portonaccio",
+   "poly": [
+    [
+     41.901,
+     12.5225
+    ],
+    [
+     41.9045,
+     12.53
+    ],
+    [
+     41.905,
+     12.542
+    ],
+    [
+     41.9,
+     12.544
+    ],
+    [
+     41.9,
+     12.532
+    ],
+    [
+     41.8935,
+     12.526
+    ],
+    [
+     41.896,
+     12.5225
+    ]
+   ],
+   "v": {
+    "walk": 1,
+    "fabric": [
+     "icp",
+     "industrial"
+    ],
+    "scene": "popolare",
+    "cost": "cheap",
+    "views": 0,
+    "caution": 1
+   },
+   "text": "A pocket of railway workers' housing (the Palazzo dei Ferrovieri of Mamma Roma) between the Tiburtina sidings and the Verano, with warehouses and car-repair yards along Via di Portonaccio. A discount Lidl on Via Galla Placidia.",
+   "next": "South over the tracks to the ex SNIA lake, or west to San Lorenzo.",
+   "src": [
+    [
+     "KonMap Rome research",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "pigneto",
+   "name": "Pigneto",
+   "poly": [
+    [
+     41.8916,
+     12.518
+    ],
+    [
+     41.8935,
+     12.526
+    ],
+    [
+     41.8925,
+     12.5345
+    ],
+    [
+     41.887,
+     12.5345
+    ],
+    [
+     41.8855,
+     12.526
+    ],
+    [
+     41.888,
+     12.519
+    ]
+   ],
+   "v": {
+    "walk": 3,
+    "fabric": [
+     "low",
+     "palazzine"
+    ],
+    "scene": "bohemian",
+    "cost": "normal",
+    "views": 0,
+    "caution": 2
+   },
+   "text": "Low 1920s houses and workshops between the railway lines, Pasolini's Accattone set, now Rome's alternative bar strip on the pedestrian Via del Pigneto with a morning street market. Residents have marched against open-air dealing and bag-snatching in the side streets; evenings are lively but keep your guard up.",
+   "next": "South over Via Casilina into Torpignattara, or east along Via Prenestina to the Torrione and ex SNIA.",
+   "src": [
+    [
+     "Gambero Rosso (Pigneto)",
+     "https://www.gamberorosso.it/ristoranti/pigneto-isola-pedonale/"
+    ],
+    [
+     "Zero (Pigneto)",
+     "https://zero.eu/news/benvenuti-al-pigneto/"
+    ],
+    [
+     "La Notizia (Pigneto residents march)",
+     "https://www.lanotiziagiornale.it/il-pigneto-da-la-sveglia-al-sindaco-di-roma-gualtieri"
+    ],
+    [
+     "KonMap Rome research",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "prenestino",
+   "name": "Prenestino, ex SNIA & Villa Gordiani",
+   "poly": [
+    [
+     41.8935,
+     12.526
+    ],
+    [
+     41.9,
+     12.532
+    ],
+    [
+     41.8985,
+     12.544
+    ],
+    [
+     41.892,
+     12.548
+    ],
+    [
+     41.884,
+     12.547
+    ],
+    [
+     41.887,
+     12.5345
+    ],
+    [
+     41.8925,
+     12.5345
+    ]
+   ],
+   "v": {
+    "walk": 2,
+    "fabric": [
+     "palazzine",
+     "industrial"
+    ],
+    "scene": "popolare",
+    "cost": "cheap",
+    "views": 0,
+    "caution": 1
+   },
+   "text": "Dense 1950s blocks along Via Prenestina, interrupted by the strangest landscape in the east: the ex SNIA rayon works, where a 1992 dig punctured the aquifer and made a lake now protected as a natural monument. Further east, Villa Gordiani's Roman mausoleum and Quaroni's Casilino 23 slabs.",
+   "next": "South into Centocelle, or west back to the Pigneto.",
+   "src": [
+    [
+     "KonMap Rome research",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "torpignattara",
+   "name": "Torpignattara",
+   "poly": [
+    [
+     41.8855,
+     12.53
+    ],
+    [
+     41.887,
+     12.5345
+    ],
+    [
+     41.884,
+     12.544
+    ],
+    [
+     41.876,
+     12.547
+    ],
+    [
+     41.872,
+     12.541
+    ],
+    [
+     41.876,
+     12.532
+    ],
+    [
+     41.882,
+     12.53
+    ]
+   ],
+   "v": {
+    "walk": 2,
+    "fabric": [
+     "low",
+     "palazzine"
+    ],
+    "scene": "multi",
+    "cost": "cheap",
+    "views": 0,
+    "caution": 1
+   },
+   "text": "Rome's most multicultural quarter: 'Banglatown' along Via della Marranella, garage mosques, murals, the first museum of urban art on migration. Low self-built houses and 1950s blocks; the cheapest South Asian food and barbers in Rome. Police have broken up dealing piazzas around Via Rovetti.",
+   "next": "East to Centocelle, or south through Parco Sangalli's aqueduct arches to the Quadraro.",
+   "src": [
+    [
+     "Italy Segreta (Tor Pignattara)",
+     "https://italysegreta.com/locals-guide-to-tor-pignattara/"
+    ],
+    [
+     "Gambero Rosso (Torpignattara)",
+     "https://www.gamberorosso.it/notizie/torpignattara-roma-cucina/"
+    ],
+    [
+     "KonMap Rome research",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "centocelle",
+   "name": "Centocelle",
+   "poly": [
+    [
+     41.892,
+     12.548
+    ],
+    [
+     41.8905,
+     12.565
+    ],
+    [
+     41.877,
+     12.565
+    ],
+    [
+     41.8765,
+     12.552
+    ],
+    [
+     41.884,
+     12.547
+    ]
+   ],
+   "v": {
+    "walk": 2,
+    "fabric": [
+     "low",
+     "palazzine"
+    ],
+    "scene": "popolare",
+    "cost": "cheap",
+    "views": 0,
+    "caution": 1
+   },
+   "text": "A big 'quartierone popolare' of 3–4 storey houses on streets named after flowers and trees, built from the 1920s next to Italy's first airfield (Wright flew here in 1909). Via dei Castani is the shopping 'corso'; since the metro came a wave of good cheap bistros opened round Piazza dei Mirti. Night-time street races on Via dei Castani and dealing in a park have made the news.",
+   "next": "Into the new Parco di Centocelle on the old runway, or north-east to the Quarticciolo.",
+   "src": [
+    [
+     "Zero (Centocelle)",
+     "https://zero.eu/news/benvenuti-a-centocelle/"
+    ],
+    [
+     "AGI (Centocelle)",
+     "https://www.agi.it/cronaca/centocelle_roghi-6518492/news/2019-11-09/"
+    ],
+    [
+     "Affaritaliani (Via dei Castani races)",
+     "https://www.affaritaliani.it/roma/sembra-la-pista-di-monza-ma-siamo-a-centocelle-tornano-le-corse-clandestine-senza-box-e-senza-vergogna.html"
+    ],
+    [
+     "KonMap Rome research",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "quarticciolo",
+   "name": "Quarticciolo",
+   "poly": [
+    [
+     41.885,
+     12.565
+    ],
+    [
+     41.884,
+     12.572
+    ],
+    [
+     41.878,
+     12.572
+    ],
+    [
+     41.877,
+     12.565
+    ]
+   ],
+   "v": {
+    "walk": 2,
+    "fabric": [
+     "icp"
+    ],
+    "scene": "popolare",
+    "cost": "cheap",
+    "views": 0,
+    "caution": 2
+   },
+   "text": "A 1939–43 borgata laid out like a Roman army camp, with a Casa del Fascio tower, home of the wartime partisan 'Gobbo'. Today one of the city's best-known dealing piazzas; a government decree put it among six vulnerable suburbs for the 'Caivano model' of policing and renewal. Interesting and fine by day if you are discreet.",
+   "next": "Back west over Viale Togliatti to Centocelle.",
+   "src": [
+    [
+     "Panorama (Quarticciolo and the periphery)",
+     "https://www.panorama.it/attualita/roma-periferie-dimenticate-quarticciolo"
+    ],
+    [
+     "Dire (narcotics raid 2025)",
+     "https://www.dire.it/18-03-2025/1133423-maxi-retata-contro-i-narcos-romani-26-arresti-nella-capitale/"
+    ],
+    [
+     "KonMap Rome research",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "appio",
+   "name": "Appio Latino & Re di Roma",
+   "poly": [
+    [
+     41.8848,
+     12.5085
+    ],
+    [
+     41.8885,
+     12.5085
+    ],
+    [
+     41.8916,
+     12.515
+    ],
+    [
+     41.885,
+     12.523
+    ],
+    [
+     41.876,
+     12.53
+    ],
+    [
+     41.87,
+     12.527
+    ],
+    [
+     41.8735,
+     12.518
+    ],
+    [
+     41.8735,
+     12.5015
+    ],
+    [
+     41.88,
+     12.4995
+    ]
+   ],
+   "v": {
+    "walk": 1,
+    "fabric": [
+     "palazzine"
+    ],
+    "scene": "local",
+    "cost": "normal",
+    "views": 0,
+    "caution": 0
+   },
+   "text": "The 1950s Rome of brick-clad palazzine in dense rows along Via Appia Nuova, with a few architect-made ones (Ridolfi's Mancioli palazzine on Via Lusitania and Via Vulci). Busy, ordinary, normal prices; the Tuscolana station area at its edge has a red zone.",
+   "next": "South-east down Via Tuscolana through Porta Furba, or west into the Caffarella valley.",
+   "src": [
+    [
+     "Il Foglio (Rome's palazzine)",
+     "https://ilfoglio.it/roma-capoccia/2019/04/11/news/caro-e-bellissimo-cemento--181828"
+    ],
+    [
+     "KonMap Rome research",
+     ""
+    ],
+    [
+     "Fanpage (red-zone streets)",
+     "https://www.fanpage.it/roma/zone-rosse-a-roma-firmata-lordinanza-lelenco-delle-strade-interdette-decise-dal-prefetto/"
+    ]
+   ]
+  },
+  {
+   "id": "caffarella",
+   "name": "Caffarella & Appia Antica",
+   "poly": [
+    [
+     41.8735,
+     12.5015
+    ],
+    [
+     41.8735,
+     12.518
+    ],
+    [
+     41.87,
+     12.527
+    ],
+    [
+     41.86,
+     12.533
+    ],
+    [
+     41.848,
+     12.53
+    ],
+    [
+     41.845,
+     12.518
+    ],
+    [
+     41.856,
+     12.508
+    ],
+    [
+     41.865,
+     12.504
+    ]
+   ],
+   "v": {
+    "walk": 3,
+    "fabric": [
+     "ancient"
+    ],
+    "scene": "empty",
+    "views": 1,
+    "caution": 1
+   },
+   "text": "Countryside inside the city: the Caffarella valley with a working sheep farm, Egeria's nymphaeum and a fizzy spring you can bottle, and the Appia Antica's basalt road between tombs. Wonderful by day, isolated after dark.",
+   "next": "South along the Appia to Cecilia Metella, or east to the aqueduct park.",
+   "src": [
+    [
+     "KonMap Rome research",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "tuscolano",
+   "name": "Tuscolano, Quadraro & Don Bosco",
+   "poly": [
+    [
+     41.87,
+     12.527
+    ],
+    [
+     41.876,
+     12.53
+    ],
+    [
+     41.874,
+     12.54
+    ],
+    [
+     41.866,
+     12.552
+    ],
+    [
+     41.86,
+     12.564
+    ],
+    [
+     41.852,
+     12.57
+    ],
+    [
+     41.847,
+     12.572
+    ],
+    [
+     41.853,
+     12.552
+    ],
+    [
+     41.86,
+     12.54
+    ]
+   ],
+   "v": {
+    "walk": 3,
+    "fabric": [
+     "ina",
+     "low",
+     "palazzine"
+    ],
+    "scene": "popolare",
+    "cost": "cheap",
+    "views": 0,
+    "caution": 1
+   },
+   "text": "Along Via Tuscolana: the old Quadraro with its M.U.Ro murals and the memorial to the 1944 Nazi round-up, INA-Casa's Tuscolano estate (Mamma Roma), Libera's walled 'horizontal unit', the huge Don Bosco church, Cinecittà at the end. Pewex on Via Serafini is Rome's cheapest supermarket. Police raids name Quadraro and Cinecittà among dealing areas.",
+   "next": "South-west into the Parco degli Acquedotti, or north to Torpignattara.",
+   "src": [
+    [
+     "MightyTravels (Quadraro, Monteverde)",
+     "https://www.mightytravels.com/2025/02/7-hidden-roman-neighborhoods-to-explore-during-the-2025-jubilee-year-a-locals-guide-to-crowd-free-rome/"
+    ],
+    [
+     "Dire (narcotics raid 2025)",
+     "https://www.dire.it/18-03-2025/1133423-maxi-retata-contro-i-narcos-romani-26-arresti-nella-capitale/"
+    ],
+    [
+     "KonMap Rome research",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "acquedotti",
+   "name": "Parco degli Acquedotti & Tor Fiscale",
+   "poly": [
+    [
+     41.86,
+     12.533
+    ],
+    [
+     41.87,
+     12.527
+    ],
+    [
+     41.86,
+     12.54
+    ],
+    [
+     41.853,
+     12.552
+    ],
+    [
+     41.847,
+     12.572
+    ],
+    [
+     41.838,
+     12.564
+    ],
+    [
+     41.846,
+     12.545
+    ],
+    [
+     41.853,
+     12.537
+    ]
+   ],
+   "v": {
+    "walk": 3,
+    "fabric": [
+     "ancient"
+    ],
+    "scene": "empty",
+    "views": 1,
+    "caution": 1
+   },
+   "text": "Open fields crossed by the arches of the Claudia and Felice aqueducts, the opening shot of La Dolce Vita; at Tor Fiscale two aqueducts cross twice beside a 13th-century tower. Flat, big-sky walking; empty after dark.",
+   "next": "North into the Tuscolano estates, or west to the Appia Antica.",
+   "src": [
+    [
+     "KonMap Rome research",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "ostiense",
+   "name": "Ostiense",
+   "poly": [
+    [
+     41.8763,
+     12.4809
+    ],
+    [
+     41.8745,
+     12.4775
+    ],
+    [
+     41.8705,
+     12.4725
+    ],
+    [
+     41.865,
+     12.4735
+    ],
+    [
+     41.86,
+     12.4725
+    ],
+    [
+     41.8565,
+     12.476
+    ],
+    [
+     41.8585,
+     12.48
+    ],
+    [
+     41.865,
+     12.481
+    ],
+    [
+     41.87,
+     12.483
+    ],
+    [
+     41.874,
+     12.485
+    ]
+   ],
+   "v": {
+    "walk": 3,
+    "fabric": [
+     "industrial",
+     "rational"
+    ],
+    "scene": "bohemian",
+    "cost": "normal",
+    "views": 0,
+    "caution": 1
+   },
+   "text": "Rome's industrial strip: the Gazometro's frame, the Montemartini power station full of statues, the ex general markets, Roma Tre in old factories, big murals, Libera's post office by the Pyramid. Clubs and bars on Via Libetta and Via del Porto Fluviale at night; quiet and fine by day.",
+   "next": "East up the steps into Garbatella, or south to San Paolo fuori le Mura.",
+   "src": [
+    [
+     "Romeing neighbourhood guides",
+     "https://www.romeing.it/it/category/cosa-vedere-a-roma/quartieri-di-roma/"
+    ],
+    [
+     "KonMap Rome research",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "garbatella",
+   "name": "Garbatella",
+   "poly": [
+    [
+     41.87,
+     12.483
+    ],
+    [
+     41.865,
+     12.481
+    ],
+    [
+     41.8585,
+     12.48
+    ],
+    [
+     41.8565,
+     12.488
+    ],
+    [
+     41.858,
+     12.495
+    ],
+    [
+     41.864,
+     12.495
+    ],
+    [
+     41.869,
+     12.49
+    ]
+   ],
+   "v": {
+    "walk": 3,
+    "fabric": [
+     "icp"
+    ],
+    "scene": "local",
+    "cost": "normal",
+    "views": 0,
+    "caution": 0
+   },
+   "text": "A 1920s garden city of public housing: courtyard 'lotti' in homely barocchetto, stairs, washhouses, the Albergo Rosso with its stopped clock. Romans' favourite example of 'real Rome', with cheap trattorie and a film-set feel (I Cesaroni).",
+   "next": "Down to Ostiense, or south-east over Via Cristoforo Colombo to Tor Marancia.",
+   "src": [
+    [
+     "Lonely Planet (best neighbourhoods)",
+     "https://www.lonelyplanet.com/articles/best-neighborhoods-in-rome"
+    ],
+    [
+     "Italy Segreta (areas locals love)",
+     "https://italysegreta.com/rome-neighborhood-guide/"
+    ],
+    [
+     "KonMap Rome research",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "tor_marancia",
+   "name": "Tor Marancia & Montagnola",
+   "poly": [
+    [
+     41.858,
+     12.495
+    ],
+    [
+     41.8565,
+     12.488
+    ],
+    [
+     41.85,
+     12.486
+    ],
+    [
+     41.843,
+     12.488
+    ],
+    [
+     41.843,
+     12.498
+    ],
+    [
+     41.85,
+     12.504
+    ],
+    [
+     41.856,
+     12.501
+    ]
+   ],
+   "v": {
+    "walk": 2,
+    "fabric": [
+     "ina",
+     "palazzine"
+    ],
+    "scene": "popolare",
+    "cost": "cheap",
+    "views": 0,
+    "caution": 0
+   },
+   "text": "Postwar blocks ('Shanghai') turned into an open-air gallery in 2015: 22 murals on the courtyard walls of Viale di Tor Marancia 63, where people live. To the south, the Montagnola memorial to the 10 Sep 1943 fight against the Germans.",
+   "next": "West back to Garbatella, or south to EUR.",
+   "src": [
+    [
+     "SiViaggia (alternative Rome)",
+     "https://siviaggia.it/idee-di-viaggio/itinerari-alternativi-roma/608574/"
+    ],
+    [
+     "KonMap Rome research",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "eur",
+   "name": "EUR",
+   "poly": [
+    [
+     41.843,
+     12.488
+    ],
+    [
+     41.838,
+     12.479
+    ],
+    [
+     41.84,
+     12.46
+    ],
+    [
+     41.833,
+     12.454
+    ],
+    [
+     41.825,
+     12.458
+    ],
+    [
+     41.824,
+     12.472
+    ],
+    [
+     41.828,
+     12.484
+    ],
+    [
+     41.836,
+     12.49
+    ]
+   ],
+   "v": {
+    "walk": 3,
+    "fabric": [
+     "rational"
+    ],
+    "scene": "empty",
+    "cost": "pricey",
+    "views": 0,
+    "caution": 0
+   },
+   "text": "The fascist regime's planned city for a 1942 world fair, finished after the war: travertine boulevards, the 'square Colosseum', Palazzo degli Uffici, the Fungo water tower, Nervi's Palazzo dello Sport over an artificial lake. Offices by day, empty at weekends; bars priced for office workers.",
+   "next": "South to Laurentino 38's bridges, or north to Tor Marancia.",
+   "src": [
+    [
+     "Italy Segreta (areas locals love)",
+     "https://italysegreta.com/rome-neighborhood-guide/"
+    ],
+    [
+     "KonMap Rome research",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "marconi",
+   "name": "Marconi & San Paolo river bend",
+   "poly": [
+    [
+     41.87,
+     12.464
+    ],
+    [
+     41.8705,
+     12.469
+    ],
+    [
+     41.86,
+     12.4706
+    ],
+    [
+     41.853,
+     12.466
+    ],
+    [
+     41.847,
+     12.459
+    ],
+    [
+     41.853,
+     12.455
+    ],
+    [
+     41.86,
+     12.456
+    ],
+    [
+     41.8655,
+     12.456
+    ]
+   ],
+   "v": {
+    "walk": 1,
+    "fabric": [
+     "palazzine"
+    ],
+    "scene": "local",
+    "cost": "cheap",
+    "views": 0,
+    "caution": 0
+   },
+   "text": "Dense 1950s–60s 'cortina' blocks eight storeys high on former factory land, Viale Marconi as a long commercial spine, Roma Tre's engineering campus in a 1929 ship-model tank. Little to see, but a cheap, busy, real neighbourhood with markets and discount supermarkets.",
+   "next": "Over Ponte Marconi to Ostiense, or west along Via della Magliana.",
+   "src": [
+    [
+     "Toscano (Marconi–San Paolo)",
+     "https://en.toscano.it/comune/zona-marconi-san-paolo"
+    ],
+    [
+     "KonMap Rome research",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "magliana",
+   "name": "Magliana",
+   "poly": [
+    [
+     41.853,
+     12.455
+    ],
+    [
+     41.847,
+     12.459
+    ],
+    [
+     41.842,
+     12.456
+    ],
+    [
+     41.8395,
+     12.448
+    ],
+    [
+     41.842,
+     12.44
+    ],
+    [
+     41.848,
+     12.44
+    ],
+    [
+     41.853,
+     12.447
+    ]
+   ],
+   "v": {
+    "walk": 2,
+    "fabric": [
+     "palazzine"
+    ],
+    "scene": "popolare",
+    "cost": "cheap",
+    "views": 0,
+    "caution": 1
+   },
+   "text": "A 1960s speculation built about 6.5 m below the river embankment, with pumping stations to keep it dry: tall blocks shoulder to shoulder, the setting of 1970s housing struggles and later of the Magliana gang's legend. Santo Volto, a 2006 church with contemporary art, and Nervi's first ferrocement warehouse are along Via della Magliana.",
+   "next": "West to the Trullo's poets' walls, or back east to Marconi.",
+   "src": [
+    [
+     "KonMap Rome research",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "monteverde_v",
+   "name": "Monteverde Vecchio",
+   "poly": [
+    [
+     41.8862,
+     12.462
+    ],
+    [
+     41.8862,
+     12.4655
+    ],
+    [
+     41.8835,
+     12.468
+    ],
+    [
+     41.879,
+     12.469
+    ],
+    [
+     41.8745,
+     12.466
+    ],
+    [
+     41.873,
+     12.46
+    ],
+    [
+     41.8775,
+     12.456
+    ],
+    [
+     41.883,
+     12.456
+    ]
+   ],
+   "v": {
+    "walk": 2,
+    "fabric": [
+     "villini"
+    ],
+    "scene": "local",
+    "cost": "normal",
+    "views": 1,
+    "caution": 0
+   },
+   "text": "A 1909 quarter of villini, turrets and linking stairways above Trastevere, where Pasolini lived on Via Carini; Villa Sciarra's statues and aviary. Calm, green, local bars.",
+   "next": "Up to the Gianicolo and Villa Pamphilj, or down to Donna Olimpia.",
+   "src": [
+    [
+     "MightyTravels (Quadraro, Monteverde)",
+     "https://www.mightytravels.com/2025/02/7-hidden-roman-neighborhoods-to-explore-during-the-2025-jubilee-year-a-locals-guide-to-crowd-free-rome/"
+    ],
+    [
+     "Idealista (hidden neighbourhoods)",
+     "https://www.idealista.it/en/news/lifestyle-in-italy/2025/09/11/268506-hidden-neighbourhoods-in-rome-leafy-lanes-street-art-local-life"
+    ],
+    [
+     "KonMap Rome research",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "monteverde_n",
+   "name": "Monteverde Nuovo & Donna Olimpia",
+   "poly": [
+    [
+     41.8745,
+     12.466
+    ],
+    [
+     41.87,
+     12.464
+    ],
+    [
+     41.8655,
+     12.456
+    ],
+    [
+     41.864,
+     12.444
+    ],
+    [
+     41.87,
+     12.44
+    ],
+    [
+     41.877,
+     12.443
+    ],
+    [
+     41.8775,
+     12.456
+    ],
+    [
+     41.873,
+     12.46
+    ]
+   ],
+   "v": {
+    "walk": 2,
+    "fabric": [
+     "palazzine",
+     "icp"
+    ],
+    "scene": "local",
+    "cost": "normal",
+    "views": 0,
+    "caution": 0
+   },
+   "text": "Postwar palazzine on the slope, with one big story: the 1930s 'Grattacieli' of Donna Olimpia, up to nine storeys of IFACP housing where Pasolini set Ragazzi di vita. San Camillo hospital's pavilions and La Salette's tent-roofed church nearby.",
+   "next": "North into Villa Pamphilj, or east down to Marconi.",
+   "src": [
+    [
+     "KonMap Rome research",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "gianicolo",
+   "name": "Gianicolo",
+   "poly": [
+    [
+     41.899,
+     12.462
+    ],
+    [
+     41.8955,
+     12.464
+    ],
+    [
+     41.892,
+     12.466
+    ],
+    [
+     41.889,
+     12.4655
+    ],
+    [
+     41.8862,
+     12.462
+    ],
+    [
+     41.888,
+     12.459
+    ],
+    [
+     41.893,
+     12.4598
+    ],
+    [
+     41.8975,
+     12.459
+    ]
+   ],
+   "v": {
+    "walk": 3,
+    "fabric": [
+     "villini",
+     "old"
+    ],
+    "scene": "touristy",
+    "views": 3,
+    "caution": 1
+   },
+   "text": "The hill above Trastevere: the terrace walk with the busts of 1849's Garibaldini, the noon cannon, the Fontanone, the gate where the French cannonballs are still in the rockwork. The view over the whole centre is free. Lonely after dark.",
+   "next": "Down the steps of Via Garibaldi into Trastevere, or west into Villa Pamphilj.",
+   "src": [
+    [
+     "Turismo Roma (viewpoints)",
+     "https://www.turismoroma.it/it/itinerari/i-punti-panoramici"
+    ],
+    [
+     "KonMap Rome research",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "monte_mario",
+   "name": "Monte Mario & Balduina",
+   "poly": [
+    [
+     41.925,
+     12.458
+    ],
+    [
+     41.933,
+     12.456
+    ],
+    [
+     41.93,
+     12.445
+    ],
+    [
+     41.922,
+     12.44
+    ],
+    [
+     41.915,
+     12.442
+    ],
+    [
+     41.915,
+     12.448
+    ],
+    [
+     41.9175,
+     12.456
+    ]
+   ],
+   "v": {
+    "walk": 1,
+    "fabric": [
+     "palazzine"
+    ],
+    "scene": "upscale",
+    "cost": "pricey",
+    "views": 3,
+    "caution": 0
+   },
+   "text": "Rome's highest hill: the Zodiaco belvedere (run-down but free), the observatory with the old Italian prime meridian, the Cavalieri hotel. Below, Balduina's 1950s–60s palazzine for professionals.",
+   "next": "Down the reserve paths to the Foro Italico, or west to Monte Ciocci.",
+   "src": [
+    [
+     "KonMap Rome research",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "valle_aurelia",
+   "name": "Valle Aurelia & Monte Ciocci",
+   "poly": [
+    [
+     41.9085,
+     12.444
+    ],
+    [
+     41.915,
+     12.442
+    ],
+    [
+     41.91,
+     12.434
+    ],
+    [
+     41.901,
+     12.434
+    ],
+    [
+     41.899,
+     12.443
+    ],
+    [
+     41.905,
+     12.45
+    ]
+   ],
+   "v": {
+    "walk": 2,
+    "fabric": [
+     "industrial",
+     "mega"
+    ],
+    "scene": "popolare",
+    "cost": "cheap",
+    "views": 2,
+    "caution": 1
+   },
+   "text": "The 'Valle dell'Inferno', once 17–18 brick kilns and a workers' shanty town cleared in 1981, now IACP towers and a shopping mall that swallowed the last kiln (Fornace Veschi). Monte Ciocci's greenway runs on the buried railway with St Peter's dome in front.",
+   "next": "Along the greenway towards Balduina, or back east under the Vatican railway viaduct.",
+   "src": [
+    [
+     "KonMap Rome research",
+     ""
+    ],
+    [
+     "Italianismo (red zones extended, Aug 2026)",
+     "https://italianismo.com.br/coliseu-zona-vermelha-roma-seguranca/"
+    ]
+   ]
+  },
+  {
+   "id": "citta_giardino",
+   "name": "Città Giardino & Montesacro",
+   "poly": [
+    [
+     41.944,
+     12.524
+    ],
+    [
+     41.945,
+     12.533
+    ],
+    [
+     41.94,
+     12.538
+    ],
+    [
+     41.9355,
+     12.534
+    ],
+    [
+     41.936,
+     12.526
+    ],
+    [
+     41.94,
+     12.5225
+    ]
+   ],
+   "v": {
+    "walk": 2,
+    "fabric": [
+     "villini",
+     "icp"
+    ],
+    "scene": "local",
+    "cost": "normal",
+    "views": 0,
+    "caution": 0
+   },
+   "text": "A 1920s garden city across the Aniene: villini with stair towers, Sabbatini's arcaded blocks on Piazza Sempione, the Roman Ponte Nomentano with its medieval towers, the Monte Sacro of the plebs' secession.",
+   "next": "North into the Tufello's comb blocks.",
+   "src": [
+    [
+     "KonMap Rome research",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "tufello",
+   "name": "Tufello & Val Melaina",
+   "poly": [
+    [
+     41.956,
+     12.522
+    ],
+    [
+     41.956,
+     12.534
+    ],
+    [
+     41.949,
+     12.536
+    ],
+    [
+     41.946,
+     12.53
+    ],
+    [
+     41.947,
+     12.522
+    ]
+   ],
+   "v": {
+    "walk": 2,
+    "fabric": [
+     "icp"
+    ],
+    "scene": "popolare",
+    "cost": "cheap",
+    "views": 0,
+    "caution": 1
+   },
+   "text": "One of the 1930s borgate ufficiali: 'comb' blocks round Piazza degli Euganei, taller intensivi on Via di Valle Melaina for families evicted from Borgo, antifascist plaques, a Ladri di biciclette film-strip mural. Listed among the city's dealing areas.",
+   "next": "South back to Città Giardino.",
+   "src": [
+    [
+     "Il Fatto Quotidiano (dealing piazzas)",
+     "https://www.ilfattoquotidiano.it/2022/11/26/sostegno-legale-prestiti-facili-stipendi-da-tremila-euro-e-telecamere-anti-polizia-ecco-il-welfare-criminale-delle-narcomafie-a-roma/6885339/"
+    ],
+    [
+     "KonMap Rome research",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "pietralata",
+   "name": "Pietralata, Tiburtino & Tiburtino III",
+   "poly": [
+    [
+     41.923,
+     12.54
+    ],
+    [
+     41.924,
+     12.552
+    ],
+    [
+     41.918,
+     12.57
+    ],
+    [
+     41.911,
+     12.57
+    ],
+    [
+     41.912,
+     12.556
+    ],
+    [
+     41.916,
+     12.542
+    ]
+   ],
+   "v": {
+    "walk": 2,
+    "fabric": [
+     "icp",
+     "ina"
+    ],
+    "scene": "popolare",
+    "cost": "cheap",
+    "views": 0,
+    "caution": 1
+   },
+   "text": "The INA-Casa Tiburtino village (Quaroni and Ridolfi, 1950–54), the manifesto of architectural neorealism, beside older borgate and Busiri Vici's raw-concrete church on Via dei Crispolti. Pietralata's hill is the site of AS Roma's future stadium.",
+   "next": "West to the Rebibbia mammoth mural and Casa Pasolini, or south to Casal Bertone.",
+   "src": [
+    [
+     "KonMap Rome research",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "san_basilio",
+   "name": "San Basilio",
+   "poly": [
+    [
+     41.942,
+     12.583
+    ],
+    [
+     41.942,
+     12.596
+    ],
+    [
+     41.934,
+     12.596
+    ],
+    [
+     41.934,
+     12.584
+    ]
+   ],
+   "v": {
+    "walk": 2,
+    "fabric": [
+     "icp"
+    ],
+    "scene": "popolare",
+    "cost": "cheap",
+    "views": 0,
+    "caution": 3
+   },
+   "text": "A 1940 borgata for large families rebuilt in the 1950s, scene of the 1974 housing revolt, with big murals from the SanBa project. Investigators describe Via Corinaldo and Via Gigliotti as dealing piazzas linked to organised crime. Go by day, keep the camera low, and leave before dark.",
+   "next": "Bus back to Metro B Rebibbia.",
+   "src": [
+    [
+     "Avvenire (dealing piazzas)",
+     "https://www.avvenire.it/attualita/pagine/droga-capitale-viaggio-nelle-piazze-dello-spaccio"
+    ],
+    [
+     "Agenzia Nova (TBM, San Basilio)",
+     "https://www.agenzianova.com/news/roma-controlli-da-tor-bella-monaca-a-san-basilio-cinque-spacciatori-arrestati/"
+    ],
+    [
+     "KonMap Rome research",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "tor_sapienza",
+   "name": "Tor Sapienza (Viale Morandi)",
+   "poly": [
+    [
+     41.901,
+     12.579
+    ],
+    [
+     41.901,
+     12.59
+    ],
+    [
+     41.894,
+     12.59
+    ],
+    [
+     41.893,
+     12.578
+    ]
+   ],
+   "v": {
+    "walk": 1,
+    "fabric": [
+     "mega"
+    ],
+    "scene": "popolare",
+    "cost": "cheap",
+    "views": 0,
+    "caution": 2
+   },
+   "text": "A 1970s IACP 'Viennese Hof' of 504 flats round a central court, in a ring road loop, with the 'Morandi a Colori' painted façades. A socially tense estate; police found crack dens in an occupied building nearby in 2026. Daytime only.",
+   "next": "Back to the FL2 Tor Sapienza station.",
+   "src": [
+    [
+     "Agenzia Nova (TBM, San Basilio)",
+     "https://www.agenzianova.com/news/roma-controlli-da-tor-bella-monaca-a-san-basilio-cinque-spacciatori-arrestati/"
+    ],
+    [
+     "KonMap Rome research",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "tor_bella_monaca",
+   "name": "Tor Bella Monaca",
+   "poly": [
+    [
+     41.868,
+     12.615
+    ],
+    [
+     41.869,
+     12.63
+    ],
+    [
+     41.86,
+     12.633
+    ],
+    [
+     41.856,
+     12.62
+    ],
+    [
+     41.86,
+     12.612
+    ]
+   ],
+   "v": {
+    "walk": 2,
+    "fabric": [
+     "mega"
+    ],
+    "scene": "popolare",
+    "cost": "cheap",
+    "views": 0,
+    "caution": 3
+   },
+   "text": "The 1980s eastern new town: the 'Serpentone', four towers and Spadolini and Morandi's concrete church. Also the city's densest dealing area, with lookouts and cameras on Via dell'Archeologia. Fascinating for its scale; go in daylight, keep to the main streets and don't photograph people.",
+   "next": "Metro C back towards the centre.",
+   "src": [
+    [
+     "Avvenire (dealing piazzas)",
+     "https://www.avvenire.it/attualita/pagine/droga-capitale-viaggio-nelle-piazze-dello-spaccio"
+    ],
+    [
+     "Panorama (map of dealing)",
+     "https://www.panorama.it/attualita/mappa-spaccio-droga-roma-traffico"
+    ],
+    [
+     "Agenzia Nova (TBM, San Basilio)",
+     "https://www.agenzianova.com/news/roma-controlli-da-tor-bella-monaca-a-san-basilio-cinque-spacciatori-arrestati/"
+    ],
+    [
+     "KonMap Rome research",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "corviale",
+   "name": "Corviale",
+   "poly": [
+    [
+     41.8545,
+     12.412
+    ],
+    [
+     41.8545,
+     12.424
+    ],
+    [
+     41.848,
+     12.425
+    ],
+    [
+     41.8475,
+     12.413
+    ]
+   ],
+   "v": {
+    "walk": 2,
+    "fabric": [
+     "mega"
+    ],
+    "scene": "popolare",
+    "cost": "cheap",
+    "views": 0,
+    "caution": 2
+   },
+   "text": "Mario Fiorentino's kilometre-long slab of the 1970s–80s, Rome's Falowiec. The 4th-floor 'free plan' meant for shops was squatted and is being rebuilt as flats (the Chilometro Verde); PNRR money redid squares, the library and parks by mid-2026. Lived-in: walk the public spaces, be discreet with cameras.",
+   "next": "East to the Trullo, or by bus back to Trastevere station.",
+   "src": [
+    [
+     "ArchDaily (Chilometro Verde)",
+     "https://www.archdaily.com/960563/chilometro-verde-five-women-architects-revitalizing-the-corviale-a-giant-public-housing-project-in-rome"
+    ],
+    [
+     "Artribune (Corviale)",
+     "https://www.artribune.com/?p=1063983"
+    ],
+    [
+     "KonMap Rome research",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "trullo",
+   "name": "Trullo",
+   "poly": [
+    [
+     41.845,
+     12.425
+    ],
+    [
+     41.845,
+     12.436
+    ],
+    [
+     41.838,
+     12.437
+    ],
+    [
+     41.837,
+     12.426
+    ]
+   ],
+   "v": {
+    "walk": 2,
+    "fabric": [
+     "icp"
+    ],
+    "scene": "popolare",
+    "cost": "cheap",
+    "views": 0,
+    "caution": 1
+   },
+   "text": "A 1939–40 borgata for repatriated Italians and families evicted from Monti, now known for the 'Poeti der Trullo' who write verses on its walls and the murals of the Pittori Anonimi.",
+   "next": "West to Corviale, or down to the Magliana.",
+   "src": [
+    [
+     "KonMap Rome research",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "laurentino",
+   "name": "Laurentino 38",
+   "poly": [
+    [
+     41.821,
+     12.476
+    ],
+    [
+     41.821,
+     12.49
+    ],
+    [
+     41.811,
+     12.492
+    ],
+    [
+     41.809,
+     12.479
+    ],
+    [
+     41.814,
+     12.473
+    ]
+   ],
+   "v": {
+    "walk": 2,
+    "fabric": [
+     "mega"
+    ],
+    "scene": "popolare",
+    "cost": "cheap",
+    "views": 0,
+    "caution": 2
+   },
+   "text": "Rome's biggest public estate (1970s), a 4 km ring road crossed by brutalist 'bridge' buildings meant for shops and services; they were squatted instead and three were demolished in 2006. The rest are being rebuilt. Public streets; walk the ring by day.",
+   "next": "North to EUR.",
+   "src": [
+    [
+     "Rome the Second Time (Laurentino 38)",
+     "https://www.romethesecondtime.com/2019/07/laurentina-38-controversial-public.html"
+    ],
+    [
+     "Wanted in Rome (L38 bridges)",
+     "https://wantedinrome.com/news/laurentino-38-bridge-demolished.html"
+    ],
+    [
+     "KonMap Rome research",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "primavalle",
+   "name": "Primavalle",
+   "poly": [
+    [
+     41.928,
+     12.408
+    ],
+    [
+     41.928,
+     12.42
+    ],
+    [
+     41.919,
+     12.421
+    ],
+    [
+     41.918,
+     12.41
+    ]
+   ],
+   "v": {
+    "walk": 2,
+    "fabric": [
+     "icp"
+    ],
+    "scene": "popolare",
+    "cost": "cheap",
+    "views": 0,
+    "caution": 2
+   },
+   "text": "The 1930s borgata ufficiale for families evicted when the Spina di Borgo was demolished: comb-plan gallery blocks, a covered market by Elena Luzzatto, the Rogo di Primavalle building. Listed among Rome's active dealing areas.",
+   "next": "Metro A Battistini back to the centre, or east to Torrevecchia's towers.",
+   "src": [
+    [
+     "Panorama (map of dealing)",
+     "https://www.panorama.it/attualita/mappa-spaccio-droga-roma-traffico"
+    ],
+    [
+     "KonMap Rome research",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "spinaceto",
+   "name": "Spinaceto",
+   "poly": [
+    [
+     41.79,
+     12.438
+    ],
+    [
+     41.789,
+     12.452
+    ],
+    [
+     41.779,
+     12.452
+    ],
+    [
+     41.778,
+     12.439
+    ]
+   ],
+   "v": {
+    "walk": 1,
+    "fabric": [
+     "mega"
+    ],
+    "scene": "local",
+    "cost": "cheap",
+    "views": 0,
+    "caution": 0
+   },
+   "text": "A planned 1960s–70s satellite town on a single spine road, with Chiarini's 'omnibus' blocks and a church of intersecting concrete cylinders. Far out (Moretti's verdict: 'I thought it would be worse').",
+   "next": "Bus back to EUR.",
+   "src": [
+    [
+     "KonMap Rome research",
+     ""
+    ]
+   ]
+  }
+ ]
+}

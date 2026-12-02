@@ -25,7 +25,7 @@ if lang:
     eng = head.replace('<html lang="en"', f'<html lang="{lang}"') + '<body' + rest
     if miss: print('not found:', miss)
 files = {f'cities/{cid}/city.json': f'{tdir}/city.json', 'shared/glyphs.json': f'{B}/shared/glyphs.json'}
-for k in ('baseFile', 'reportsFile'):
+for k in ('baseFile', 'reportsFile', 'areasFile'):
     f = city['cfg'].get(k)
     if f: files[f'cities/{cid}/{f}'] = f'{tdir}/{f}' if os.path.exists(f'{tdir}/{f}') else f'{cdir}/{f}'
 data = {p: json.load(open(f)) for p, f in files.items()}
