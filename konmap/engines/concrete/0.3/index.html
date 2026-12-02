@@ -962,6 +962,11 @@ details.box>.inner{padding:0 10px 12px;display:flex;flex-direction:column;gap:10
 .leaflet-gl-layer{pointer-events:none}
 .hide-city .lbl.city{display:none}
 .medot{width:18px;height:18px;border-radius:50%;background:var(--me);border:3px solid #fff;box-shadow:0 0 0 1px rgba(0,0,0,.25),0 1px 4px rgba(0,0,0,.4)}
+.mehead{position:absolute;left:-51px;top:-51px;width:120px;height:120px;pointer-events:none;overflow:visible}
+.mehead svg{width:120px;height:120px;display:block;overflow:visible}
+.mehead path{fill:var(--me);fill-opacity:.38}
+.mehead.weak path{fill-opacity:.2}
+.medot{position:relative}
 .meacc{fill:var(--me);fill-opacity:.12;stroke:var(--me);stroke-opacity:.4;stroke-width:1}
 #meBtn.wait{opacity:.6}
 #meBtn[aria-pressed="true"]{background:var(--me);border-color:var(--me);color:#fff}
@@ -1545,30 +1550,82 @@ function startGL(){
 function baseNote(){ var el=$('baseNote'); if(!el) return; el.textContent = GL.state==='on' ? (CC.baseOn||'') : GL.state==='failed' ? ('WebGL map unavailable here: '+GL.why+' Showing the same base map drawn as SVG.') : (GL.why||''); }
 
 // ---------- live location ("you are here") ----------
-var ME={watch:null, mk:null, acc:null, last:null, follow:false};
+var ME={watch:null, mk:null, acc:null, last:null, follow:false, hd:null, hw:60, hist:[], seen:0};
 function toast(msg,ms){ var t=$('toast'); if(!t) return; t.textContent=msg; t.hidden=false; clearTimeout(t._h); t._h=setTimeout(function(){ t.hidden=true; },ms||4200); }
-function meOn(){
-  var b=$('meBtn');
+// ---- facing direction (compass). The cone shows where you look; it narrows when the compass is steady and
+// widens when it is unsure. Android gives no accuracy value, so unsteadiness (jitter) stands in for it.
+function angDiff(a,b){ var d=(a-b+540)%360-180; return d; }
+function coneSvg(hw){ var r=60,c=60,a1=(-hw-90)*Math.PI/180,a2=(hw-90)*Math.PI/180;
+  return '<svg viewBox="0 0 120 120" aria-hidden="true"><path d="M60 60L'+(c+r*Math.cos(a1)).toFixed(1)+' '+(c+r*Math.sin(a1)).toFixed(1)+'A60 60 0 0 1 '+(c+r*Math.cos(a2)).toFixed(1)+' '+(c+r*Math.sin(a2)).toFixed(1)+'Z"/></svg>'; }
+var HEAD={on:false, raf:0, acc:-1, sm:null};
+function headingFrom(e){
+  var h=null, acc=-1;
+  if(typeof e.webkitCompassHeading==='number' && !isNaN(e.webkitCompassHeading)){ h=e.webkitCompassHeading; if(typeof e.webkitCompassAccuracy==='number') acc=e.webkitCompassAccuracy; }
+  else if(e.alpha!=null && e.beta!=null && e.gamma!=null && (e.absolute || e.type==='deviceorientationabsolute')){
+    // world direction of the phone's top edge (held flat) or of its back (held upright), from the rotation matrix
+    var d=Math.PI/180, z=e.alpha*d, x=e.beta*d, y=e.gamma*d, cX=Math.cos(x), sX=Math.sin(x), cY=Math.cos(y), sY=Math.sin(y), cZ=Math.cos(z), sZ=Math.sin(z);
+    var vx, vy;
+    if(Math.abs(cX*cY)>0.7){ vx=-sZ*cX; vy=cZ*cX; }                      // flat-ish: top edge
+    else { vx=-(cZ*sY+sZ*sX*cY); vy=-(sZ*sY-cZ*sX*cY); }                 // upright: back of the phone
+    h=Math.atan2(vx,vy)/d; if(h<0) h+=360;
+    var ang=(screen.orientation&&screen.orientation.angle)||0; h=(h+ang)%360;
+  }
+  return h==null?null:{h:h,acc:acc};
+}
+function onHead(e){
+  var r=headingFrom(e); if(!r) return;
+  // circular smoothing
+  if(HEAD.sm==null) HEAD.sm=r.h; else HEAD.sm=(HEAD.sm+angDiff(r.h,HEAD.sm)*0.22+360)%360;
+  ME.hist.push(Math.abs(angDiff(r.h,HEAD.sm))); if(ME.hist.length>14) ME.hist.shift();
+  var jit=ME.hist.reduce(function(a,b){return a+b;},0)/ME.hist.length;
+  var hw=18+3*jit; if(r.acc>0) hw=Math.max(hw,r.acc);
+  ME.hd=HEAD.sm; ME.hw=Math.max(18,Math.min(70,hw)); ME.seen=Date.now();
+  if(!HEAD.raf) HEAD.raf=requestAnimationFrame(drawHead);
+}
+function drawHead(){
+  HEAD.raf=0; if(!ME.mk) return;
+  var el=ME.mk.getElement(); if(!el) return; var box=el.querySelector('.mehead'); if(!box) return;
+  if(ME.hd==null){ box.style.display='none'; return; }
+  box.style.display=''; box.style.transform='rotate('+ME.hd.toFixed(1)+'deg)'; box.classList.toggle('weak',ME.hw>45);
+  var hw=Math.round(ME.hw/3)*3; if(box._hw!==hw){ box._hw=hw; box.innerHTML=coneSvg(hw); }
+}
+function headStart(){
+  if(HEAD.on) return; HEAD.on=true; HEAD.sm=null; ME.hist=[]; ME.hd=null;
+  var go=function(){ window.addEventListener('deviceorientationabsolute',onHead,true); window.addEventListener('deviceorientation',onHead,true); };
+  go(); // listeners first: Android needs no permission; iOS only starts firing once it is granted
+  try{ if(typeof DeviceOrientationEvent!=='undefined' && typeof DeviceOrientationEvent.requestPermission==='function') DeviceOrientationEvent.requestPermission().catch(function(){}); }catch(e){}
+}
+function headStop(){
+  if(!HEAD.on) return; HEAD.on=false; window.removeEventListener('deviceorientationabsolute',onHead,true); window.removeEventListener('deviceorientation',onHead,true); ME.hd=null;
+}
+setInterval(function(){ if(ME.hd!=null && Date.now()-ME.seen>2500){ ME.hd=null; drawHead(); } },1500);
+function meHtml(){ return '<div class="mehead" style="display:none"></div><div class="medot"></div>'; }
+function meOn(resume){
+  var b=$('meBtn'); resume=(resume===true);
   if(!navigator.geolocation){ toast('This browser cannot share your location. Tap the map where you are instead (Explore → From a point I pick).'); return; }
   if(ME.watch!=null){ // second tap: centre, third tap: stop
     if(ME.last && !ME.follow){ ME.follow=true; flyCenter(ME.last,Math.max(map.getZoom(),16),{duration:.5}); b.setAttribute('aria-pressed','true'); return; }
-    navigator.geolocation.clearWatch(ME.watch); ME.watch=null; ME.follow=false;
+    navigator.geolocation.clearWatch(ME.watch); ME.watch=null; ME.follow=false; headStop(); sset(SK+'meon',false);
     if(ME.mk) map.removeLayer(ME.mk); if(ME.acc) map.removeLayer(ME.acc); ME.mk=ME.acc=null; ME.last=null;
     b.setAttribute('aria-pressed','false'); b.classList.remove('live'); return;
   }
   b.classList.add('wait');
-  ME.follow=true;
+  ME.follow=!resume; sset(SK+'meon',true);
+  headStart();
   ME.watch=navigator.geolocation.watchPosition(function(p){
     var ll=[p.coords.latitude,p.coords.longitude]; ME.last=ll;
-    b.classList.remove('wait'); b.classList.add('live'); b.setAttribute('aria-pressed','true');
+    b.classList.remove('wait'); b.classList.add('live'); if(!ME.mk) b.setAttribute('aria-pressed',resume?'false':'true');
     if(!ME.mk){
       ME.acc=L.circle(ll,{pane:'me',radius:p.coords.accuracy||30,className:'meacc',interactive:false}).addTo(map);
-      ME.mk=L.marker(ll,{pane:'me',interactive:false,keyboard:false,icon:L.divIcon({className:'pinwrap',iconSize:[18,18],iconAnchor:[9,9],html:'<div class="medot"></div>'})}).addTo(map);
+      ME.mk=L.marker(ll,{pane:'me',interactive:false,keyboard:false,icon:L.divIcon({className:'pinwrap',iconSize:[18,18],iconAnchor:[9,9],html:meHtml()})}).addTo(map);
+      drawHead();
     } else { ME.mk.setLatLng(ll); ME.acc.setLatLng(ll).setRadius(p.coords.accuracy||30); }
     if(ME.follow){ flyCenter(ll,Math.max(map.getZoom(),16),{duration:.5}); ME.follow=false; }
     if(typeof onMeMoved==='function') onMeMoved(ll);
   },function(err){
-    b.classList.remove('wait'); navigator.geolocation.clearWatch(ME.watch); ME.watch=null;
+    b.classList.remove('wait'); navigator.geolocation.clearWatch(ME.watch); ME.watch=null; headStop();
+    if(resume) return;
+    sset(SK+'meon',false);
     toast(err && err.code===1 ? 'Location is blocked here. Inside Claude a page cannot ask for it; the GitHub-hosted copy can. For now, tap “Fit” or find yourself on the street map.' : 'Could not get your location. Try again outdoors.',7000);
   },{enableHighAccuracy:true,maximumAge:15000,timeout:20000});
 }
@@ -3203,16 +3260,27 @@ var _drawRoutesT=drawRoutes; drawRoutes=function(){
 };
 
 // ---------- boot ----------
-window.CCM={map:map,GL:GL,setMode:function(m){setMode(m);},S:S,R:R,setFocus:function(f){setFocus(f);},openGuide:function(id){openGuide(S[id],{});},refresh:function(){refresh();}};
+window.CCM={map:map,GL:GL,ME:ME,HEAD:HEAD,setMode:function(m){setMode(m);},S:S,R:R,setFocus:function(f){setFocus(f);},openGuide:function(id){openGuide(S[id],{});},refresh:function(){refresh();}};
 $('storewarn').hidden=STORE_OK;
 (function(){ var o=sget(SK+'mf',null); if(o){ MF.vis=o.vis||'fade'; MF.hideFaded=!!o.hideFaded; } $('mfFaded').checked=MF.hideFaded; })();
 moveMarkFilter(); panelLabel();
 $('hint').textContent=HINT.routes;
 map.on('zoomend',setBase);
-map.fitBounds(window.innerWidth<820?CITY:CORE,{padding:[6,6]});
+(function(){ // reopen where you left off (position + zoom), per city; falls back to the whole-city view
+  var v=sget(SK+'view',null), ok=false;
+  if(v && v.c && isFinite(v.c[0]) && isFinite(v.c[1]) && isFinite(v.z) && CITY.pad(0.6).contains(L.latLng(v.c[0],v.c[1]))){
+    map.setView([v.c[0],v.c[1]],Math.max(map.getMinZoom(),Math.min(map.getMaxZoom(),v.z)),{animate:false}); ok=true;
+  }
+  if(!ok) map.fitBounds(window.innerWidth<820?CITY:CORE,{padding:[6,6]});
+  var th=0; map.on('moveend zoomend',function(){ clearTimeout(th); th=setTimeout(function(){ var c=map.getCenter(); sset(SK+'view',{c:[+c.lat.toFixed(6),+c.lng.toFixed(6)],z:map.getZoom()}); },400); });
+})();
 setBase();
 initGL();
-if($('meBtn')) $('meBtn').addEventListener('click',meOn);
+if($('meBtn')) $('meBtn').addEventListener('click',function(){ meOn(); });
+// if the dot was on when you closed the app and location is already allowed, bring it back (no jump, no prompt)
+if(sget(SK+'meon',false) && navigator.permissions && navigator.permissions.query){
+  navigator.permissions.query({name:'geolocation'}).then(function(r){ if(r.state==='granted') meOn(true); }).catch(function(){});
+}
 // ---- module layout (29 Oct 2026) ----
 // Routes has three kinds: By area (planned walks, no Show slider), Curated (hand-made tours) and Custom
 // (the old Explore: filters + make walks on the spot). Explore and Study leave the tab bar; Study and

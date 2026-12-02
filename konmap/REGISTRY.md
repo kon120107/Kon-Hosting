@@ -98,4 +98,4 @@ Plovdiv 1.0 (replaced by cities/plovdiv) · Apps (HTML holder prototype). Old Gi
   `destination_place_id`; a city with `cfg.mapsLink:'pin'` (Plovdiv) links places without a pid to the pin's
   coordinates instead of a text search. Other cities unchanged (no pid, no mapsLink). Register:
   project doc claude/plovdiv/plovdiv-pin-check-2026-11-26.md.
-
+- 2026-12-02 — concrete/0.3 fixed in place: the map reopens where you left it (centre + zoom, per city, kept on the device) instead of the whole-city view; the "you are here" dot is brought back on opening if it was on and location is already allowed (no jump: tap Locate to centre); the dot shows a facing cone from the phone's compass that narrows when the compass is steady and widens when it is unsure (iOS gives an accuracy value, Android does not, so jitter stands in). Engine-only: reaches the app from `main` without a new APK.
