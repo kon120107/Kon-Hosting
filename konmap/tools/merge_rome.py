@@ -36,8 +36,8 @@ manual={}
 for wn,rn in MANUAL:
     w=[s for s in SB if s['name'].startswith(wn)]; r=[s for s in SA if s['name'].startswith(rn)]
     assert len(w)==1 and len(r)==1,(wn,rn,len(w),len(r)); manual[w[0]['id']]=r[0]['id']
-# map-2 places that look like a match but are a different thing (hand-checked): they stay separate
-NEVER={'galleria-sciarra','popolo','divus-julius','pincio-clock'}
+# map-2 places that look like a match but are a different thing (hand-checked), or Kon wants both pins kept apart (piazza-brin, 580 m: to see which is right): they stay separate
+NEVER={'galleria-sciarra','popolo','divus-julius','pincio-clock','piazza-brin'}
 pair={}; taken=set(); how={}
 def take(b,a,why):
     if a['id'] in taken or b['id'] in pair: return
@@ -81,10 +81,10 @@ def mapstops(stops):
     return out
 routes2=[]
 for r in B['routes']:
-    r=dict(r); r['id']='w'+r['id']; r['name']='2 · '+r['name']; r['stops']=mapstops(r['stops']); routes2.append(r)
+    r=dict(r); r['id']='w'+r['id']; r['stops']=mapstops(r['stops']); routes2.append(r)
 tours2=[]
 for t in B['tours']:
-    t=dict(t); t['id']='w-'+t['id']; t['name']='2 · '+t['name']; t['stops']=mapstops(t.get('stops',[])); 
+    t=dict(t); t['id']='w-'+t['id']; t['set']='2'; t['stops']=mapstops(t.get('stops',[])); 
     if t.get('off'): t['off']=mapstops(t['off'])
     tours2.append(t)
 
@@ -95,7 +95,7 @@ C['cc']['slug']='rome-merged'; C['cc']['name']='Rome'
 C['data']['sights']=sights; C['guide']=guide
 C['routes']=A['routes']                        # the area walks stay map 1's; map 2's walks are a plan below
 C['tours']=A['tours']+tours2
-C['plans']=A['plans']+[{'id':'w2','name':'Map 2 walks','short':'Map 2','note':'The ten walks from the web-search map (map 2), with every place they pass.','routes':routes2}]
+C['plans']=A['plans']+[{'id':'w2','set':'2','name':'Research 2 walks','short':'Research 2','note':'The ten walks from the web-search research, with every place they pass.','routes':routes2}]
 os.makedirs(OUT,exist_ok=True)
 json.dump(C,open(os.path.join(OUT,'city.json'),'w',encoding='utf-8'),ensure_ascii=False,separators=(',',':'))
 
