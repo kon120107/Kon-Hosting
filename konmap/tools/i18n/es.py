@@ -447,4 +447,9 @@ T = {
 "' of '+sights.length+' places')": "' de '+sights.length+' lugares')",
 '<dt>What to show</dt><dd>“Show” keeps the top places only (Top 10, Top 50 … Everything). “Rank by” decides what “top” means: Famous, To see, Story; tap several to combine them. “By kind” fine-tunes how many of each kind.</dd>': '<dt>Qué mostrar</dt><dd>“Mostrar” deja solo los mejores lugares (Los 10, Los 50… Todo). “Ordenar por” decide qué significa “mejores”: Famosos, Para ver, Historia; toca varios para combinarlos. “Por tipo” ajusta cuántos de cada tipo.</dd>',
 '<dt>Visit length</dt><dd>Where a city has them, the first Routes button shows a visit length (“3–5 days”, “1 day”, “All walks”). Tap it again to switch; the shorter ones keep only the best stops.</dd>': '<dt>Duración de la visita</dt><dd>Si la ciudad las tiene, el primer botón de Rutas muestra una duración (“3–5 días”, “1 día”, “Todos los paseos”). Tócalo otra vez para cambiar; las cortas solo guardan las mejores paradas.</dd>',
+"Cemeteries, toilets, supermarkets": "Cementerios, baños, supermercados",
+"Only these are shown. Tap again for every place.": "Solo se muestran estos. Toca otra vez para ver todos los lugares.",
+"' cemeteries, toilets and places to buy food'": "' cementerios, baños y lugares para comprar comida'",
+"'cemeteries, toilets, supermarkets'": "'cementerios, baños, supermercados'",
+'<dt>Cemeteries, toilets, supermarkets</dt><dd>At the bottom of “What to show” in Sites. Tap it to see only cemeteries, public toilets and supermarkets or markets, on the map and in the list, with a note on which supermarkets locals use. Tap it again for every place.</dd>': '<dt>Cementerios, baños, supermercados</dt><dd>Al final de “Qué mostrar” en Sitios. Tócalo para ver solo cementerios, baños públicos y supermercados o mercados, en el mapa y en la lista, con una nota sobre los supermercados que usa la gente del lugar. Tócalo otra vez para ver todos los lugares.</dd>',
 }

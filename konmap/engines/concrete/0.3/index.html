@@ -4299,6 +4299,123 @@ if(CFG.areasFile){ (function(){
     else if(mode==='areas') { refresh(); fitMode(); }
   }).catch(function(e){ console.error(e); tb.hidden=true; });
 })(); }
+// ---- module basics (2 Dec 2026): cemeteries, public toilets and supermarkets ----
+// Only for a city whose city.json cfg has basicsFile. Adds one button at the bottom of "What to show" (Sites only).
+// When on, Sites shows just these places (map and list), plus an info note on the supermarkets locals use.
+// The places live in their own file and never join the city's places, walks, ranking or marks; an item with
+// "ref" points at an existing place (its pin and card are used). Off again = Sites exactly as before.
+if(CFG.basicsFile){ (function(){
+  var BX={on:false, d:null};
+  var bxLG=L.layerGroup(), dRen=L.canvas({pane:'lines',padding:.3});
+  var CAT={cem:{n:'Cemeteries',one:'Cemetery',col:'#5b6b4f',g:'<path d="M6.5 21V10.5a5.5 5.5 0 0 1 11 0V21z" fill="#fff"/><path d="M12 9.2v6.6M9.4 11.6h5.2" stroke="#5b6b4f" stroke-width="1.9" stroke-linecap="round"/>'},
+           wc:{n:'Toilets',one:'Toilet',col:'#0277bd',g:'<text x="12" y="16" text-anchor="middle" font-size="9.5" font-weight="700" font-family="system-ui,sans-serif" fill="#fff">WC</text>'},
+           shop:{n:'Supermarkets and markets',one:'Supermarket or market',col:'#e06a00',g:'<path d="M3.5 5h2.2l2 9.5h9.6l2-6.5H6.8" fill="none" stroke="#fff" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/><circle cx="9.3" cy="18.6" r="1.6" fill="#fff"/><circle cx="15.8" cy="18.6" r="1.6" fill="#fff"/>'}};
+  var CK=['cem','wc','shop'];
+  function cat(it){ return CAT[it.c]||CAT.shop; }
+  function ico(it,big){ var c=cat(it), z=big?30:24;
+    return L.divIcon({className:'bxwrap',iconSize:[z,z],iconAnchor:[z/2,z/2],html:'<div class="bxpin'+(it.a?' ap':'')+'" style="background:'+c.col+';width:'+z+'px;height:'+z+'px"><svg viewBox="0 0 24 24" aria-hidden="true">'+c.g+'</svg></div>'}); }
+  function ref(it){ return it.ref?S[it.ref]:null; }
+  function nm(it){ var s=ref(it); return it.n||(s&&s.name)||''; }
+  function ll(it){ var s=ref(it); return s?{lat:s.lat,lon:s.lon}:{lat:it.ll[0],lon:it.ll[1]}; }
+  function items(){ return (BX.d&&BX.d.items)||[]; }
+  // dots: plain points (all mapped public toilets, supermarkets) with no guide: {wc:[[lat,lon,note]], shop:[[lat,lon,name,note]]}
+  function dots(k){ return (BX.d&&BX.d.dots&&BX.d.dots[k])||[]; }
+  function dName(k,x){ return k==='wc'?'Public toilet':(x[2]||'Supermarket'); }
+  function dNote(k,x){ return k==='wc'?(x[2]||''):(x[3]||''); }
+  function dPass(k,x){ if(SP.q && (dName(k,x)+' '+dNote(k,x)+' '+CAT[k].n).toLowerCase().indexOf(SP.q)<0) return false; if(SP.pt && km(SP.pt,{lat:x[0],lon:x[1]})>SP.r) return false; return true; }
+  function dOpen(k,x){ var c=CAT[k];
+    dlgOpen('<h3>'+esc(dName(k,x))+'</h3><div class="bxchips"><span style="background:'+c.col+'">'+esc(c.one)+'</span></div>'+(dNote(k,x)?'<p>'+esc(dNote(k,x))+'</p>':'')+'<p class="note">'+esc(BX.d.dotsNote||'')+'</p>'+
+      '<div class="btnrow"><a class="ghost-a" href="https://www.google.com/maps/search/?api=1&query='+x[0]+'%2C'+x[1]+'" target="_blank" rel="noopener">Google Maps</a><a class="ghost-a" href="https://www.google.com/maps/dir/?api=1&travelmode=walking&destination='+x[0]+','+x[1]+'" target="_blank" rel="noopener">Walk there</a></div>',{cls:'bxdlg'}); }
+  function txt(it){ return (nm(it)+' '+(it.t||'')+' '+(it.q||'')+' '+cat(it).n).toLowerCase(); }
+  function pass(it){ if(SP.q && txt(it).indexOf(SP.q)<0) return false; if(SP.pt && km(SP.pt,ll(it))>SP.r) return false; return true; }
+  function gm(it){ var p=ll(it); if(it.pid) return 'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(nm(it))+'&query_place_id='+encodeURIComponent(it.pid); return 'https://www.google.com/maps/search/?api=1&query='+p.lat+'%2C'+p.lon; }
+  function walk(it){ var p=ll(it); return 'https://www.google.com/maps/dir/?api=1&travelmode=walking&destination='+p.lat+','+p.lon; }
+  function open(it){
+    var s=ref(it);
+    if(s && !it.p){ openPopup(s); return; }
+    var c=cat(it), p=ll(it);
+    dlgOpen('<h3>'+esc(nm(it))+'</h3><div class="bxchips"><span style="background:'+c.col+'">'+esc(c.one)+'</span>'+(it.w?'<span>'+esc(it.w)+'</span>':'')+'</div>'+
+      (it.p||[it.t||'']).map(function(x){ return '<p>'+mdi(x)+'</p>'; }).join('')+
+      (it.a?'<p class="note">Map pin approximate.</p>':'')+(it.q?'<p class="note">'+esc(it.q)+'</p>':'')+(it.s?'<p class="note">Sources: '+esc(it.s)+'</p>':'')+
+      '<div class="btnrow"><a class="ghost-a" href="'+gm(it)+'" target="_blank" rel="noopener">Google Maps</a><a class="ghost-a" href="'+walk(it)+'" target="_blank" rel="noopener">Walk there</a>'+
+      (s?'<button type="button" class="ghost sm" data-bxg="'+esc(s.id)+'">Place card</button>':'')+'</div>',{cls:'bxdlg'});
+  }
+  function info(i){ var f=(BX.d.info||[])[i]; if(!f) return; dlgOpen('<h3>'+esc(f.title)+'</h3>'+f.md.split(/\n\s*\n/).map(function(x){ return /^- /.test(x)?'<ul>'+x.split(/\n/).map(function(l){ return '<li>'+mdi(l.replace(/^- /,''))+'</li>'; }).join('')+'</ul>':'<p>'+mdi(x)+'</p>'; }).join('')+(f.s?'<p class="note">Sources: '+esc(f.s)+'</p>':''),{cls:'bxdlg'}); }
+
+  // the button, at the bottom of "What to show"
+  var wrap=document.createElement('div'); wrap.id='bxBox'; wrap.className='bxbox';
+  wrap.innerHTML='<button type="button" class="ghost bxbtn" id="bxBtn" aria-pressed="false"><span class="bxic">'+CK.map(function(k){ return '<i style="background:'+CAT[k].col+'"><svg viewBox="0 0 24 24">'+CAT[k].g+'</svg></i>'; }).join('')+'</span><span id="bxLbl">Cemeteries, toilets, supermarkets</span></button><p class="note" id="bxNote" hidden>Only these are shown. Tap again for every place.</p>';
+  var inner=window._showBox&&window._showBox.querySelector('.inner'); if(inner) inner.appendChild(wrap);
+  var st=document.createElement('style');
+  st.textContent='.bxbox{margin:10px 0 2px;border-top:1px solid var(--line);padding-top:10px}.bxbtn{width:100%;display:flex;align-items:center;gap:8px;justify-content:flex-start;padding:8px 10px;font-size:13px}'+
+    '.bxbtn[aria-pressed="true"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}.bxic{display:inline-flex;gap:3px}.bxic i{width:18px;height:18px;border-radius:50%;display:inline-flex}.bxic svg{width:18px;height:18px}'+
+    '.bxwrap{background:none;border:0}.bxpin{border-radius:50%;border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.45);display:flex;align-items:center;justify-content:center;box-sizing:border-box}.bxpin.ap{border-style:dashed}.bxpin svg{width:78%;height:78%}'+
+    '.bxinfo{display:flex;align-items:center;gap:8px;width:100%;margin:0 0 8px;padding:9px 10px;font-size:13px;text-align:left}.bxinfo b{flex:none;width:20px;height:20px;border-radius:50%;background:var(--fg);color:var(--bg);font:700 13px/20px system-ui;text-align:center}'+
+    '.bxdlg .bxchips{display:flex;flex-wrap:wrap;gap:4px;margin:0 0 8px}.bxdlg .bxchips span{font-size:11.5px;padding:2px 8px;border-radius:10px;background:var(--chip)}.bxdlg .bxchips span[style]{color:#fff}.bxdlg p{margin:0 0 8px}.bxdlg ul{margin:0 0 8px;padding-left:18px}.bxdlg li{margin:0 0 4px}.bxdlg .btnrow{display:flex;flex-wrap:wrap;gap:6px}#sList .bxmore{padding:6px 2px 10px;font-size:12px}';
+  document.head.appendChild(st);
+  function sync(){ var b=$('bxBtn'); b.setAttribute('aria-pressed',BX.on); $('bxNote').hidden=!BX.on; wrap.hidden=mode!=='sites'||!BX.d; }
+  $('bxBtn').addEventListener('click',function(){ BX.on=!BX.on; sync(); refresh(); if(BX.on) fitAll(); });
+  function fitAll(){ var l=items().filter(function(it){ return pass(it)&&(it.m||SP.pt); }); if(!l.length) l=items().filter(pass); if(!l.length) return; var b=L.latLngBounds(l.map(function(it){ var p=ll(it); return [p.lat,p.lon]; })); flyBounds(b.pad(.05),{padding:[20,20],maxZoom:15,duration:.5}); }
+
+  function draw(){
+    pinLG.clearLayers(); lineLG.clearLayers(); walkLG.clearLayers(); spLG.clearLayers(); bxLG.clearLayers();
+    if(map.hasLayer(evLG)) map.removeLayer(evLG);
+    ['wc','shop'].forEach(function(k){ var c=CAT[k].col; dots(k).forEach(function(x){ if(!dPass(k,x)) return;
+      var m=L.circleMarker([x[0],x[1]],{renderer:dRen,pane:'lines',radius:SP.pt?6:4.5,color:'#fff',weight:1.5,fillColor:c,fillOpacity:.9,bubblingMouseEvents:false});
+      m.on('click',function(){ dOpen(k,x); }); bxLG.addLayer(m); }); });
+    items().forEach(function(it){ if(!pass(it)) return; var p=ll(it);
+      var m=L.marker([p.lat,p.lon],{pane:'dots',icon:ico(it,!!SP.pt),title:nm(it),keyboard:true,zIndexOffset:500});
+      m.on('click',function(){ open(it); }); bxLG.addLayer(m); });
+    if(!map.hasLayer(bxLG)) bxLG.addTo(map);
+    if(SP.pt){
+      spLG.addLayer(L.circle([SP.pt.lat,SP.pt.lon],{pane:'lines',radius:SP.r*1000,color:tok('--fg'),weight:1.5,dashArray:'5 6',fillOpacity:.05,interactive:false}));
+      spLG.addLayer(L.marker([SP.pt.lat,SP.pt.lon],{pane:'dots',keyboard:false,interactive:false,zIndexOffset:2000,icon:L.divIcon({className:'pinwrap',iconSize:[22,22],iconAnchor:[11,11],html:'<div class="startpin"></div>'})}));
+    }
+  }
+  function list(){
+    var l=items().map(function(it,i){ return {it:it,i:i}; }).filter(function(x){ return pass(x.it); });
+    if(SP.pt) l.forEach(function(x){ x.d=km(SP.pt,ll(x.it)); });
+    var h=(BX.d.info||[]).map(function(f,i){ return '<li><button type="button" class="ghost bxinfo" data-bxi="'+i+'"><b>i</b><span>'+esc(f.title)+'</span></button></li>'; }).join('');
+    CK.forEach(function(k){
+      var g=l.filter(function(x){ return (x.it.c||'shop')===k; }); if(!g.length && !dots(k).some(function(x){ return dPass(k,x); })) return;
+      g.sort(SP.pt?function(a,b){ return a.d-b.d; }:function(a,b){ return (b.it.m?1:0)-(a.it.m?1:0)||nm(a.it).localeCompare(nm(b.it)); });
+      h+='<li class="sec">'+esc(CAT[k].n)+'</li>'+g.map(function(x){ var it=x.it, c=cat(it);
+        return '<li><button class="stop'+(it.m?' main':'')+'" type="button" data-bx="'+x.i+'"><span class="n">·</span><span class="kg" style="background:'+c.col+'"><svg viewBox="0 0 24 24" aria-hidden="true">'+c.g+'</svg></span><span class="t">'+esc(nm(it))+'<small>'+esc(it.t||'')+'</small></span><span class="tags">'+(x.d!=null?(x.d<1?Math.round(x.d*100)*10+' m':x.d.toFixed(1)+' km'):'')+'</span></button></li>'; }).join('');
+      var D=dots(k).map(function(x,j){ return {x:x,j:j}; }).filter(function(o){ return dPass(k,o.x); });
+      if(!D.length) return;
+      if(SP.pt){ D.forEach(function(o){ o.d=km(SP.pt,{lat:o.x[0],lon:o.x[1]}); }); D.sort(function(a,b){ return a.d-b.d; });
+        h+=D.slice(0,8).map(function(o){ return '<li><button class="stop" type="button" data-bxd="'+k+':'+o.j+'"><span class="n">·</span><span class="kg" style="background:'+CAT[k].col+';transform:scale(.6)"></span><span class="t">'+esc(dName(k,o.x))+'<small>'+esc(dNote(k,o.x))+'</small></span><span class="tags">'+(o.d<1?Math.round(o.d*100)*10+' m':o.d.toFixed(1)+' km')+'</span></button></li>'; }).join(''); }
+      h+='<li class="note bxmore">'+(SP.pt?(D.length>8?'+ '+(D.length-8)+' more':''):'+ '+D.length)+(SP.pt&&D.length<=8?'':' '+(k==='wc'?'other public toilets':'other supermarkets and markets')+' as small dots on the map')+(SP.pt?'':' (Near a point lists the nearest)')+'.</li>';
+    });
+    $('sCount').textContent=SP.pt?('Within '+SP.r+' km of '+(SP.ptName||'your point')+', nearest first.'):(l.length+' cemeteries, toilets and places to buy food'+(SP.q?' match.':'.')+' Small dots: every other public toilet and supermarket mapped.');
+    $('sList').innerHTML=h;
+    $('sClr').hidden=!SP.pt; $('sRadL').hidden=!SP.pt;
+  }
+  $('sList').addEventListener('click',function(e){
+    if(!(BX.on&&mode==='sites')) return;
+    var f=e.target.closest('[data-bxi]'); if(f){ e.stopImmediatePropagation(); info(+f.getAttribute('data-bxi')); return; }
+    var dd=e.target.closest('[data-bxd]'); if(dd){ e.stopImmediatePropagation(); var kk=dd.getAttribute('data-bxd').split(':'), xx=dots(kk[0])[+kk[1]]; if(xx){ flyCenter([xx[0],xx[1]],Math.max(map.getZoom(),16),{duration:.5}); setTimeout(function(){ dOpen(kk[0],xx); },450); } return; }
+    var x=e.target.closest('[data-bx]'); if(!x) return; e.stopImmediatePropagation();
+    var it=items()[+x.getAttribute('data-bx')]; if(!it) return; var p=ll(it);
+    flyCenter([p.lat,p.lon],Math.max(map.getZoom(),15),{duration:.5}); setTimeout(function(){ open(it); },450);
+  },true);
+  document.addEventListener('click',function(e){ var g=e.target.closest('[data-bxg]'); if(!g) return; var s=S[g.getAttribute('data-bxg')]; if(!s) return; dlgClose(); openPopup(s); });
+
+  var _refreshB=refresh;
+  refresh=function(){
+    if(!(BX.on && BX.d && mode==='sites')){ if(map.hasLayer(bxLG)){ map.removeLayer(bxLG); bxLG.clearLayers(); } var r=_refreshB(); sync(); return r; }
+    if(typeof rkSync==='function') rkSync();
+    if($('deck')) $('deck').hidden=true;
+    draw(); list(); counts(); panelLabel();
+    if(typeof stopLabels==='function') stopLabels();
+    var sn=$('showN'); if(sn) sn.textContent='cemeteries, toilets, supermarkets';
+    sync();
+  };
+  var hl=document.querySelector('#help dl');
+  if(hl) hl.insertAdjacentHTML('beforeend','<dt>Cemeteries, toilets, supermarkets</dt><dd>At the bottom of “What to show” in Sites. Tap it to see only cemeteries, public toilets and supermarkets or markets, on the map and in the list, with a note on which supermarkets locals use. Tap it again for every place.</dd>');
+  fetch(CFG.basicsFile).then(function(r){ if(!r.ok) throw new Error('basics '+r.status); return r.json(); }).then(function(d){ BX.d=d; if(d.label) $('bxLbl').textContent=d.label; sync(); if(BX.on) refresh(); }).catch(function(e){ console.error(e); wrap.hidden=true; });
+  sync();
+})(); }
 var startMode=sget(SK+'mode','routes');
 refresh();
 if(startMode==='explore'||startMode==='events') setMode(startMode);
@@ -4328,6 +4445,7 @@ try{ var mq=window.matchMedia('(prefers-color-scheme: dark)'); var th=function()
     if(cfg.baseFile) cfg.baseFile=dir+cfg.baseFile;
     if(cfg.reportsFile) cfg.reportsFile=dir+cfg.reportsFile;
     if(cfg.areasFile) cfg.areasFile=dir+cfg.areasFile;
+    if(cfg.basicsFile) cfg.basicsFile=dir+cfg.basicsFile;
     cfg.glyphFile=ROOT+'shared/glyphs.json';
     var cc=d.cc; cc.tours=d.tours||[]; cc.plans=d.plans||[];
     document.title=d.meta.name+' · KonMap';

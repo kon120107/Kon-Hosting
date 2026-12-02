@@ -103,3 +103,7 @@ Small **?** buttons open a note with a term's meaning or approximate prices. No 
 - **Community:** places, reviews, comments and photos added by invited people. These will live in the artifact's
   database (not in Git), each row with author id and date, and the engine shows them labelled as such.
   Sign-in covers Kon and people he invites.
+
+
+## Basics file (cemeteries, toilets, supermarkets)
+`cfg.basicsFile` → `{label, info:[{title, md, s}], items:[{c:'cem'|'wc'|'shop', n, ll:[lat,lon], ref (existing place id, instead of n/ll), m (main), a (approximate pin), t (one line), w (hours/price), q (address), p:[paragraphs], s (sources), pid}], dots:{wc:[[lat,lon,note]], shop:[[lat,lon,name,note]]}, dotsNote}`. Shown only in Sites, behind the button at the bottom of What to show.
