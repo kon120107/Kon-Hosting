@@ -981,6 +981,7 @@ details.box>.inner{padding:0 10px 12px;display:flex;flex-direction:column;gap:10
 #gbody .nm2{font-size:14px;margin:-8px 0 12px}
 #gbody .gtag{font-family:var(--font-mono);font-size:10.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:18px 0 8px;padding-top:12px;border-top:1px solid var(--line)}
 #gbody .gtag.first{border-top:0;margin-top:4px;padding-top:0}
+#meBtn{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;touch-action:manipulation}
 .nbox{margin:12px 0 0;padding:10px 0 0;border-top:1px solid var(--line)}
 .nbox .nh{font-family:var(--font-mono);font-size:10.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0 0 6px}
 .nbox textarea{width:100%;box-sizing:border-box;min-height:64px;font-family:var(--font-body);font-size:13px}
@@ -1251,7 +1252,7 @@ details.tstory[open]>summary::before{content:"\25BE  "}
     <div class="top">
       <div class="tline">
         <h1><span id="cityName">KonMap</span></h1>
-        <span class="tbtns"><button type="button" class="ghost sm" id="citiesBtn" title="Choose another city">Cities</button><button type="button" class="ghost sm" id="closePanel">Close panel</button><button type="button" class="helpbtn" id="helpbtn" aria-label="How this map works" title="How this map works">?</button></span>
+        <span class="tbtns"><button type="button" class="ghost sm" id="citiesBtn" title="Choose another city">Cities</button><button type="button" class="ghost sm" id="closePanel">Minimize</button><button type="button" class="helpbtn" id="helpbtn" aria-label="How this map works" title="How this map works">?</button></span>
       </div>
       <div class="counts" id="counts"></div>
     </div>
@@ -1341,7 +1342,7 @@ details.tstory[open]>summary::before{content:"\25BE  "}
     <div class="btnrow"><button type="button" class="ghost sm" id="unfadeAll" hidden>Unfade all</button><button type="button" class="ghost sm" id="unstarAll" hidden>Unstar all</button></div>
   </div>
   <div id="mapwrap">
-    <div class="mapbtns"><button type="button" id="panelBtn" aria-controls="side" aria-expanded="true">Full map</button><button type="button" id="fitBtn" hidden>Fit</button><button type="button" id="guidesBtn" aria-haspopup="dialog">Guides</button><button type="button" id="meBtn" aria-pressed="false" title="Show where I am">Locate</button></div>
+    <div class="mapbtns"><button type="button" id="fitBtn" hidden>Fit</button><button type="button" id="guidesBtn" aria-haspopup="dialog">Guides</button><button type="button" id="meBtn" aria-pressed="false" title="Show where I am">Locate</button></div>
     <div id="toast" role="status" hidden></div>
     <div id="map" role="application" aria-label="Map"></div>
     <div id="pickbar" hidden><span>Tap the map where you are</span><button type="button" id="pickCancel">Cancel</button></div>
@@ -1358,7 +1359,7 @@ details.tstory[open]>summary::before{content:"\25BE  "}
   <div class="hcard">
     <h2 id="helpT">How this map works</h2>
     <dl>
-      <dt>Panel</dt><dd>“Close panel” gives the whole screen to the map; “Show panel” (or “Show stops”) on the map brings it back.</dd>
+      <dt>Panel</dt><dd>“Minimize” (or dragging the handle down) shrinks the panel to a strip at the bottom; tap the strip or drag it up to bring it back.</dd>
       <dt>Routes</dt><dd>Planned walks in visit order. Tap a route to see its stops, then tap a stop for details. Lines are straight, not the street path; “Walk it in Google Maps” gives directions.</dd>
       <dt>Visit length</dt><dd>Where a city has them, the first Routes button shows a visit length (“3–5 days”, “1 day”, “All walks”). Tap it again to switch; the shorter ones keep only the best stops.</dd>
       <dt>Routes › Custom</dt><dd>Every place, coloured by kind, with no routes. Narrow them with the filters, then “Make walks” chains what is left into walks within your limits. “From a point I pick” builds one walk around where you tap.</dd>
@@ -1373,7 +1374,7 @@ details.tstory[open]>summary::before{content:"\25BE  "}
       <div class="btnrow"><button type="button" class="ghost sm" id="mImport">Load</button><span class="note" id="mMsg"></span></div>
     </div></details>
     <details class="box" id="notesBox"><summary>My notes and pins <span id="nCount"></span></summary><div class="inner">
-      <p class="note">Notes from each place’s guide and the pins you drop with “＋ Pin”. Kept on this device (photos too). Copy or share them to bring the corrections back to the map.</p>
+      <p class="note">Notes from each place’s guide and the pins you drop by holding Locate. Kept on this device (photos too). Copy or share them to bring the corrections back to the map.</p>
       <div class="btnrow"><button type="button" class="ghost sm" id="nCopy">Copy as text</button><button type="button" class="ghost sm" id="nShare">Share…</button><button type="button" class="ghost sm del" id="nClear">Delete all</button></div>
       <p class="note" id="nMsg"></p>
     </div></details>
@@ -2459,15 +2460,17 @@ $('eQ').addEventListener('input',function(e){ E.q=e.target.value.trim().toLowerC
 
 // panel + fit buttons
 function autoClose(){}
-$('closePanel').addEventListener('click',function(){ setPanel(false); });
-function panelLabel(){ var open=!$('app').classList.contains('full'); $('panelBtn').textContent=open?'Hide panel':(focus&&mode!=='events'?'Show stops':'Show panel'); }
+$('closePanel').addEventListener('click',function(){ if(isPhone()) setSheet('mini'); });
+function minSync(){ $('closePanel').hidden=!isPhone(); }
+window.addEventListener('resize',minSync); minSync();
+function panelLabel(){ if(!$('panelBtn')) return; var open=!$('app').classList.contains('full'); $('panelBtn').textContent=open?'Hide panel':(focus&&mode!=='events'?'Show stops':'Show panel'); }
 function setPanel(open){
   $('app').classList.toggle('full',!open);
   panelLabel();
-  $('panelBtn').setAttribute('aria-expanded',open);
+  if($('panelBtn')) $('panelBtn').setAttribute('aria-expanded',open);
   setTimeout(function(){ map.invalidateSize(); },30);
 }
-$('panelBtn').addEventListener('click',function(){ setPanel($('app').classList.contains('full')); });
+if($('panelBtn')) $('panelBtn').addEventListener('click',function(){ setPanel($('app').classList.contains('full')); });
 $('fitBtn').addEventListener('click',fitMode);
 
 // help + marks transfer
@@ -3493,10 +3496,16 @@ function pinSheet(edit){
   });
 }
 function closePinSheet(){ var e=$('pinSheet'); if(e) e.remove(); PS=null; }
+// long-press Locate to pin something you saw (no extra button on the map)
 (function(){
-  var mb=document.querySelector('.mapbtns'); if(!mb) return;
-  var b=document.createElement('button'); b.type='button'; b.id='pinBtn'; b.textContent='＋ Pin'; b.title='Pin something I saw, here'; b.setAttribute('aria-label','Pin something I saw');
-  var q=$('helpMap'); mb.insertBefore(b,q||null); b.addEventListener('click',function(){ pinSheet(); });
+  var b=$('meBtn'); if(!b) return; var t=null, fired=false, sx=0, sy=0;
+  function cancel(){ clearTimeout(t); t=null; }
+  b.addEventListener('pointerdown',function(e){ fired=false; sx=e.clientX; sy=e.clientY; cancel(); t=setTimeout(function(){ t=null; fired=true; try{ if(navigator.vibrate) navigator.vibrate(25); }catch(x){} pinSheet(); },550); });
+  ['pointerup','pointercancel','pointerleave'].forEach(function(ev){ b.addEventListener(ev,cancel); });
+  b.addEventListener('pointermove',function(e){ if(t && Math.hypot(e.clientX-sx,e.clientY-sy)>12) cancel(); });
+  b.addEventListener('click',function(e){ if(fired){ e.stopImmediatePropagation(); e.preventDefault(); fired=false; } },true);
+  b.addEventListener('contextmenu',function(e){ e.preventDefault(); });
+  b.title='Show where I am (hold to pin something I saw)';
 })();
 
 // export: text for reading / copying, files for sharing
@@ -3919,7 +3928,7 @@ function goRoute(id){
   try{ rsApply(); }catch(e){}
   if(focus&&focus.type==='route'&&String(focus.id)===String(r.id)){ refresh(); fitList(focusList()); }
   else setFocus({type:'route',id:r.id});
-  var ap=$('app'); if(ap&&ap.classList.contains('sheet')&&ap.classList.contains('sh-mini')){ var pb=$('panelBtn'); if(pb) pb.click(); }
+  var ap=$('app'); if(ap&&ap.classList.contains('sheet')&&ap.classList.contains('sh-mini')){ setSheet('half'); }
 }
 var _routeLineJ=routeLine; routeLine=function(r,on,dim){
   var ls=_routeLineJ(r,on,dim);
