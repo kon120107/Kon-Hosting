@@ -3442,7 +3442,7 @@ popupHtml=function(x){ var h=_popupHtmlS(x); var ns=nameStack(x); return ns?h.re
 (function(){
   if(!HASSRC) return;
   var dl=document.querySelector('#help dl'); if(!dl) return;
-  dl.insertAdjacentHTML('beforeend','<dt>Marks on pins</dt><dd>This map joins two researches. No mark: only Research 1 has the place. <b>'+SRCM+'</b>: both have it. <b>'+SRCM+'!</b>: only Research 2 has it. Where the two put the pin in different spots, both pins show, joined by a dashed line, and they act as one place, with both names and both guides in its card (the Research 2 pin is the lighter one). “Research 1 | Research 2” under the tabs swaps the walks and tours. <label class="tgl"><input type="checkbox" id="srcbChk"> Show the marks</label></dd>');
+  dl.insertAdjacentHTML('beforeend','<dt>Marks on pins</dt><dd>This map joins two researches. No mark: only Research 1 has the place. <b>'+SRCM+'</b>: both have it. <b>'+SRCM+'!</b>: only Research 2 has it. Where the two put the pin in different spots, both pins show, joined by a dashed line, and they act as one place, with both names and both guides in its card (the Research 2 pin is the lighter one). Tap Routes again (it reads “Routes 1” or “Routes 2”) to swap the walks and tours between the two researches. <label class="tgl"><input type="checkbox" id="srcbChk"> Show the marks</label></dd>');
   var c=document.getElementById('srcbChk'); c.checked=SRCB;
   c.addEventListener('change',function(){ SRCB=c.checked; sset(SK+'srcb',SRCB); refresh(); });
 })();
@@ -3677,22 +3677,19 @@ rsApply();
   },true);
   var _rr=renderRoutes; renderRoutes=function(){ _rr(); var eb=$('extrasBox'); if(eb) eb.hidden=RHIDE||!extras.length; };
   lab();
-  if(HASSET2){ // Research 1 | Research 2, under the tabs
-    var w=document.createElement('div'); w.className='seg sub'; w.id='rsetSeg'; w.style.gridTemplateColumns='repeat(2,1fr)'; w.setAttribute('role','group'); w.setAttribute('aria-label','Research');
-    w.innerHTML='<button type="button" data-rs="1">Research 1</button><button type="button" data-rs="2">Research 2</button>';
-    $('rSub').parentNode.insertBefore(w,$('rSub'));
-    var paint=function(){ each(w.querySelectorAll('button'),function(x){ x.setAttribute('aria-pressed',x.getAttribute('data-rs')===RSET); }); w.hidden=$('rSub').hidden; };
-    new MutationObserver(paint).observe($('rSub'),{attributes:true,attributeFilter:['hidden']}); paint();
-    w.addEventListener('click',function(e){
-      var x=e.target.closest('[data-rs]'); if(!x||x.getAttribute('data-rs')===RSET) return;
-      RSET=x.getAttribute('data-rs'); sset(SK+'rset',RSET);
+  if(HASSET2){ // two researches: tap Routes again to cycle "Routes 1" <-> "Routes 2" (no extra row of buttons)
+    var tb=$('tRoutes'), paint=function(){ tb.textContent='Routes '+RSET; };
+    paint();
+    function cycleSet(){
+      RSET=RSET==='1'?'2':'1'; sset(SK+'rset',RSET);
       PLANS=PLANS_ALL.filter(function(p){ return setOf(p)===RSET; });
       var pid=sget(SK+(RSET==='2'?'plan2':'plan'),null); PLAN=PLANS.filter(function(p){ return p.id===pid; })[0]||PLANS[0];
       TOURS.length=0; TOURS_ALL.forEach(function(t){ if(setOf(t)===RSET) TOURS.push(t); });
       try{ if(TR.on) trEnd(); }catch(x2){}
       useRoutes(PLAN); focus=null; try{ if(MET&&MET.on) metApply(); }catch(x3){}
-      paint(); lab(); refresh(); fitMode();
-    });
+      paint(); lab(); refresh(); fitMode(); toast('Routes '+RSET+(RSET==='2'?' · Research 2':' · Research 1'),1800);
+    }
+    document.addEventListener('click',function(e){ var t=e.target.closest&&e.target.closest('#tRoutes'); if(t && mode==='routes') cycleSet(); },true);
   }
 })();
 
