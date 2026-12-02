@@ -967,6 +967,26 @@ details.box>.inner{padding:0 10px 12px;display:flex;flex-direction:column;gap:10
 .mehead path{fill:var(--me);fill-opacity:.38}
 .mehead.weak path{fill-opacity:.2}
 .medot{position:relative}
+/* field notes + own pins */
+.nbox{margin:12px 0 0;padding:10px 0 0;border-top:1px solid var(--line)}
+.nbox .nh{font-family:var(--font-mono);font-size:10.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0 0 6px}
+.nbox textarea{width:100%;box-sizing:border-box;min-height:64px;font-family:var(--font-body);font-size:13px}
+.nbox .nchips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.nbox .nchips button{font-size:11.5px;padding:3px 9px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--fg);cursor:pointer}
+.nbox .nchips button[aria-pressed="true"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.nbox .nsv{font-size:10.5px;color:var(--muted);margin-top:3px;min-height:13px}
+.upin{width:22px;height:22px;box-sizing:border-box;background:#8e24aa;border:2px solid #fff;border-radius:4px;transform:rotate(45deg);box-shadow:0 1px 4px rgba(0,0,0,.45)}
+.upin.ph::after{content:"";position:absolute;left:7px;top:7px;width:4px;height:4px;border-radius:50%;background:#fff}
+.upin.nt{background:#ab47bc}
+#pinSheet{position:absolute;z-index:1100;left:8px;right:8px;bottom:8px;max-width:460px;margin:0 auto;background:var(--panel);color:var(--fg);border:1px solid var(--line);border-radius:8px;box-shadow:0 4px 18px rgba(0,0,0,.35);padding:12px}
+#pinSheet h3{margin:0 0 6px;font-size:14px}
+#pinSheet .where{font-size:12px;color:var(--muted);margin:0 0 8px}
+#pinSheet textarea{width:100%;box-sizing:border-box;min-height:70px;font-family:var(--font-body);font-size:14px}
+#pinSheet .prev{display:block;max-width:100%;max-height:150px;border-radius:4px;margin:8px 0 0}
+#pinSheet .btnrow{margin-top:8px}
+.upop img{display:block;max-width:100%;max-height:170px;border-radius:4px;margin:6px 0}
+.upop p{margin:4px 0;white-space:pre-wrap}
+.upop .when{color:var(--muted);font-size:11.5px}
 .meacc{fill:var(--me);fill-opacity:.12;stroke:var(--me);stroke-opacity:.4;stroke-width:1}
 #meBtn.wait{opacity:.6}
 #meBtn[aria-pressed="true"]{background:var(--me);border-color:var(--me);color:#fff}
@@ -1338,6 +1358,11 @@ details.tstory[open]>summary::before{content:"\25BE  "}
       <div class="btnrow"><button type="button" class="ghost sm" id="mExport">Copy my marks</button><button type="button" class="ghost sm del" id="mClear">Clear all marks</button></div>
       <textarea id="mText" aria-label="Marks code" placeholder="Paste a marks code here"></textarea>
       <div class="btnrow"><button type="button" class="ghost sm" id="mImport">Load</button><span class="note" id="mMsg"></span></div>
+    </div></details>
+    <details class="box" id="notesBox"><summary>My notes and pins <span id="nCount"></span></summary><div class="inner">
+      <p class="note">Notes from each place’s guide and the pins you drop with “＋ Pin”. Kept on this device (photos too). Copy or share them to bring the corrections back to the map.</p>
+      <div class="btnrow"><button type="button" class="ghost sm" id="nCopy">Copy as text</button><button type="button" class="ghost sm" id="nShare">Share…</button><button type="button" class="ghost sm del" id="nClear">Delete all</button></div>
+      <p class="note" id="nMsg"></p>
     </div></details>
     <p class="note" id="baseNote"></p>
     <p class="note" id="cityNote"></p>
@@ -3258,6 +3283,134 @@ var _drawRoutesT=drawRoutes; drawRoutes=function(){
   if(ll.length>1){ lineLG.addLayer(L.polyline(ll,{pane:'lines',color:tok('--panel'),weight:8,opacity:.85,interactive:false,lineCap:'round',lineJoin:'round'})); lineLG.addLayer(L.polyline(ll,{pane:'lines',color:t.color,weight:4.5,opacity:.95,interactive:false,lineCap:'round',lineJoin:'round'})); }
   t.list.forEach(function(s,i){ if(!pinLG.hasLayer(s._m)) return; setPin(s._m,{id:s.id,color:t.color,size:s.main?28:24,glyph:s.k,cls:closedOn(s,RD.day)?' dim':'',num:i+1,top:true}); });
 };
+
+
+// ---------- field notes (per place) and own pins ----------
+var NK=SK+'notes', PK=SK+'pins', NT=sget(NK,{})||{}, PINS=sget(PK,[])||[];
+var NFLAGS=[['wrong','Pin is wrong'],['nothing','Nothing to see'],['better','Better than expected'],['closed','Closed / changed']];
+function nSave(){ sset(NK,NT); nCount(); }
+function pSave(){ sset(PK,PINS); nCount(); }
+function nCount(){ var n=Object.keys(NT).length, c=$('nCount'); if(c) c.textContent=(n||PINS.length)?'('+n+' notes, '+PINS.length+' pins)':''; }
+function sName(id){ var x=S[id]||EVID[id]; return x?(x.name||x.n||id):id; }
+function noteBox(id){
+  var n=NT[id]||{}, f=n.f||[];
+  return '<div class="nbox" data-nid="'+esc(id)+'"><div class="nh">My note</div><div class="nchips">'+NFLAGS.map(function(x){ return '<button type="button" data-nf="'+x[0]+'" aria-pressed="'+(f.indexOf(x[0])>=0)+'">'+x[1]+'</button>'; }).join('')+'</div>'+
+    '<textarea placeholder="What you saw, what was missing, what to change on the map…" aria-label="My note">'+esc(n.t||'')+'</textarea><div class="nsv">'+(n.u?'Saved '+new Date(n.u).toLocaleString():'')+'</div></div>';
+}
+function nPut(id,patch){
+  var n=NT[id]||{}, k; for(k in patch) n[k]=patch[k];
+  if(!(n.t||'').trim() && !(n.f&&n.f.length)) delete NT[id]; else { n.u=Date.now(); NT[id]=n; }
+  nSave(); return NT[id];
+}
+var _openGuideN=openGuide;
+openGuide=function(s,opts){
+  _openGuideN(s,opts); if(!s||!s.id) return;
+  var box=gBody.querySelector('.gprac'); if(box) box.insertAdjacentHTML('beforeend',noteBox(s.id));
+};
+var nT=null;
+gBody.addEventListener('input',function(e){
+  var t=e.target; if(t.tagName!=='TEXTAREA') return; var b=t.closest('.nbox'); if(!b) return; var id=b.getAttribute('data-nid');
+  clearTimeout(nT); nT=setTimeout(function(){ var n=nPut(id,{t:t.value}); b.querySelector('.nsv').textContent=n?'Saved '+new Date(n.u).toLocaleTimeString():''; },450);
+});
+gBody.addEventListener('click',function(e){
+  var c=e.target.closest('[data-nf]'); if(!c) return; var b=c.closest('.nbox'), id=b.getAttribute('data-nid'), k=c.getAttribute('data-nf');
+  var f=((NT[id]||{}).f||[]).slice(), i=f.indexOf(k); if(i>=0) f.splice(i,1); else f.push(k);
+  nPut(id,{f:f}); c.setAttribute('aria-pressed',i<0); b.querySelector('.nsv').textContent='Saved '+new Date().toLocaleTimeString();
+});
+
+// photos live in IndexedDB (too big for localStorage); pins keep only a flag
+var PDB=null;
+function pdb(){ return PDB||(PDB=new Promise(function(res,rej){ var r=indexedDB.open('konmap-photos',1); r.onupgradeneeded=function(){ r.result.createObjectStore('p'); }; r.onsuccess=function(){ res(r.result); }; r.onerror=function(){ rej(r.error); }; })); }
+function pPutPhoto(id,blob){ return pdb().then(function(d){ return new Promise(function(res,rej){ var t=d.transaction('p','readwrite'); if(blob) t.objectStore('p').put(blob,id); else t.objectStore('p').delete(id); t.oncomplete=res; t.onerror=function(){ rej(t.error); }; }); }); }
+function pGetPhoto(id){ return pdb().then(function(d){ return new Promise(function(res,rej){ var r=d.transaction('p').objectStore('p').get(id); r.onsuccess=function(){ res(r.result||null); }; r.onerror=function(){ rej(r.error); }; }); }); }
+function shrink(file,max){ return new Promise(function(res,rej){
+  var u=URL.createObjectURL(file), im=new Image();
+  im.onload=function(){ var k=Math.min(1,max/Math.max(im.width,im.height)), c=document.createElement('canvas'); c.width=Math.round(im.width*k); c.height=Math.round(im.height*k); c.getContext('2d').drawImage(im,0,0,c.width,c.height); URL.revokeObjectURL(u); c.toBlob(function(b){ b?res(b):rej(new Error('photo')); },'image/jpeg',0.8); };
+  im.onerror=function(){ URL.revokeObjectURL(u); rej(new Error('photo')); }; im.src=u; }); }
+
+var pinLayer=L.layerGroup().addTo(map), PS=null;
+function pinIcon(p){ return L.divIcon({className:'pinwrap',iconSize:[22,22],iconAnchor:[11,11],html:'<div class="upin'+(p.ph?' ph':'')+(p.x?'':' nt')+'"></div>'}); }
+function drawPins(){
+  pinLayer.clearLayers();
+  PINS.forEach(function(p){
+    var m=L.marker([p.lat,p.lon],{pane:'dots',icon:pinIcon(p),keyboard:true,title:p.x||'My pin'}); m.on('click',function(){ openPinPop(p,m); }); pinLayer.addLayer(m);
+  });
+}
+function pinById(id){ return PINS.filter(function(p){ return p.id===id; })[0]; }
+function openPinPop(p,m){
+  var h='<div class="pop upop"><h2>My pin</h2>'+(p.x?'<p>'+esc(p.x)+'</p>':'<p class="when">(no text)</p>')+'<div class="ph"></div><p class="when">'+esc(new Date(p.u).toLocaleString())+(p.acc?' · ±'+Math.round(p.acc)+' m':'')+'</p>'+
+    '<div class="btnrow"><button type="button" class="ghost sm" data-pe="'+p.id+'">Edit</button><button type="button" class="ghost sm del" data-pd="'+p.id+'">Delete</button><a class="ghost sm" style="text-decoration:none" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query='+p.lat+'%2C'+p.lon+'">Google Maps</a></div></div>';
+  m.bindPopup(h).openPopup();
+  if(p.ph) pGetPhoto(p.id).then(function(b){ var el=m.getPopup()&&m.getPopup().getElement(); var d=el&&el.querySelector('.ph'); if(b&&d){ var im=new Image(); im.src=URL.createObjectURL(b); d.appendChild(im); } }).catch(function(){});
+}
+document.addEventListener('click',function(e){
+  var ed=e.target.closest('[data-pe]'), dl=e.target.closest('[data-pd]');
+  if(ed){ map.closePopup(); pinSheet(pinById(ed.getAttribute('data-pe'))); }
+  if(dl){ var b=dl; if(!b.classList.contains('arm')){ b.classList.add('arm'); b.textContent='Tap again to delete'; return; }
+    var id=dl.getAttribute('data-pd'); PINS=PINS.filter(function(p){ return p.id!==id; }); pSave(); pPutPhoto(id,null).catch(function(){}); map.closePopup(); drawPins(); toast('Pin deleted.'); }
+});
+
+function pinSheet(edit){
+  closePinSheet();
+  var el=document.createElement('div'); el.id='pinSheet'; el.setAttribute('role','dialog'); el.setAttribute('aria-label','New pin');
+  el.innerHTML='<h3>'+(edit?'Edit pin':'Pin something I saw')+'</h3><p class="where" id="psWhere"></p><textarea id="psTxt" placeholder="What is it? Why interesting?" aria-label="Pin note"></textarea><img class="prev" id="psImg" hidden alt="">'+
+    '<input type="file" id="psFile" accept="image/*" hidden><div class="btnrow"><button type="button" class="ghost sm" id="psPhoto">Add photo</button><button type="button" class="ghost sm" id="psCtr">Use map centre</button><span style="flex:1"></span><button type="button" class="ghost sm" id="psCancel">Cancel</button><button type="button" class="primary sm" id="psSave">Save</button></div>';
+  $('mapwrap').appendChild(el);
+  PS={edit:edit||null,lat:null,lon:null,acc:null,blob:null,photoChanged:false,hadPhoto:!!(edit&&edit.ph),centre:false};
+  $('psTxt').value=edit?edit.x||'':'';
+  var where=function(){ var w=$('psWhere'); if(!w||!PS) return; w.textContent=PS.centre?'At the map centre. Move the map to put the pin exactly.':PS.lat==null?'Finding your location…':'At your location'+(PS.acc?' (±'+Math.round(PS.acc)+' m)':'')+'.'; };
+  var useCentre=function(){ PS.centre=true; $('psCtr').hidden=true; where(); };
+  if(edit){ PS.lat=edit.lat; PS.lon=edit.lon; PS.acc=edit.acc; $('psWhere').textContent='Location stays where it was. Delete and re-add to move it.'; $('psCtr').hidden=true;
+    if(edit.ph) pGetPhoto(edit.id).then(function(b){ if(b&&$('psImg')){ PS.blob=b; $('psImg').src=URL.createObjectURL(b); $('psImg').hidden=false; } }).catch(function(){}); }
+  else if(ME.last){ PS.lat=ME.last[0]; PS.lon=ME.last[1]; where();
+    navigator.geolocation.getCurrentPosition(function(p){ if(PS&&!PS.centre&&!PS.edit){ PS.lat=p.coords.latitude; PS.lon=p.coords.longitude; PS.acc=p.coords.accuracy; where(); } },function(){},{enableHighAccuracy:true,timeout:8000,maximumAge:5000}); }
+  else if(navigator.geolocation){ where();
+    navigator.geolocation.getCurrentPosition(function(p){ if(PS&&!PS.centre){ PS.lat=p.coords.latitude; PS.lon=p.coords.longitude; PS.acc=p.coords.accuracy; where(); } },function(){ if(PS&&PS.lat==null) useCentre(); },{enableHighAccuracy:true,timeout:10000,maximumAge:5000}); }
+  else useCentre();
+  $('psCtr').addEventListener('click',useCentre);
+  $('psPhoto').addEventListener('click',function(){ $('psFile').click(); });
+  $('psFile').addEventListener('change',function(){ var f=this.files&&this.files[0]; if(!f) return;
+    shrink(f,1600).then(function(b){ if(!PS) return; PS.blob=b; PS.photoChanged=true; $('psImg').src=URL.createObjectURL(b); $('psImg').hidden=false; }).catch(function(){ toast('That photo could not be read.'); }); });
+  $('psCancel').addEventListener('click',closePinSheet);
+  $('psSave').addEventListener('click',function(){
+    if(!PS) return; var txt=$('psTxt').value.trim(), lat=PS.lat, lon=PS.lon, acc=PS.acc;
+    if(PS.centre||lat==null){ var c=map.getCenter(); lat=c.lat; lon=c.lng; acc=null; }
+    if(!txt && !PS.blob){ toast('Add a note or a photo first.'); return; }
+    var p=PS.edit||{id:'u-'+Date.now().toString(36),u:Date.now()}; p.lat=+lat.toFixed(6); p.lon=+lon.toFixed(6); p.acc=acc?Math.round(acc):null; p.x=txt; p.ph=!!PS.blob;
+    if(!PS.edit) PINS.push(p); else p.e=Date.now();
+    var done=function(){ pSave(); drawPins(); closePinSheet(); toast('Pin saved.'); };
+    if(PS.photoChanged||(!PS.edit&&PS.blob)) pPutPhoto(p.id,PS.blob).then(done).catch(function(){ p.ph=false; toast('Pin saved, but the photo could not be stored.'); done(); });
+    else done();
+  });
+}
+function closePinSheet(){ var e=$('pinSheet'); if(e) e.remove(); PS=null; }
+(function(){
+  var mb=document.querySelector('.mapbtns'); if(!mb) return;
+  var b=document.createElement('button'); b.type='button'; b.id='pinBtn'; b.textContent='＋ Pin'; b.title='Pin something I saw, here'; b.setAttribute('aria-label','Pin something I saw');
+  var q=$('helpMap'); mb.insertBefore(b,q||null); b.addEventListener('click',function(){ pinSheet(); });
+})();
+
+// export: text for reading / copying, files for sharing
+function notesText(){
+  var out=[]; Object.keys(NT).forEach(function(id){ var n=NT[id]; out.push(sName(id)+' ['+id+']'+(n.f&&n.f.length?'\n  flags: '+n.f.join(', '):'')+(n.t?'\n  '+n.t.replace(/\n/g,'\n  '):'')+'\n  ('+new Date(n.u).toLocaleString()+')'); });
+  PINS.forEach(function(p){ out.push('PIN '+p.id+' @ '+p.lat+', '+p.lon+(p.acc?' ±'+p.acc+' m':'')+(p.ph?' [photo]':'')+'\n  '+(p.x||'(no text)').replace(/\n/g,'\n  ')+'\n  ('+new Date(p.u).toLocaleString()+')'); });
+  return (CC.slug||'city')+' field notes\n\n'+(out.join('\n\n')||'(nothing yet)');
+}
+function nMsg(t){ var m=$('nMsg'); if(m) m.textContent=t; }
+$('nCopy').addEventListener('click',function(){ copyText(notesText(),$('nCopy')); });
+$('nShare').addEventListener('click',function(){
+  var txt=notesText(), pend=PINS.filter(function(p){ return p.ph; });
+  Promise.all(pend.map(function(p){ return pGetPhoto(p.id).then(function(b){ return b?new File([b],p.id+'.jpg',{type:'image/jpeg'}):null; }).catch(function(){ return null; }); })).then(function(fs){
+    fs=fs.filter(Boolean); var data={title:'Field notes',text:txt};
+    if(fs.length && navigator.canShare && navigator.canShare({files:fs})) data.files=fs;
+    if(navigator.share) return navigator.share(data);
+    copyText(txt,$('nShare')); nMsg('Sharing is not available here; the text was copied instead.');
+  }).catch(function(err){ if(err&&err.name!=='AbortError'){ copyText(txt,$('nShare')); nMsg('Sharing failed; the text was copied instead.'); } });
+});
+$('nClear').addEventListener('click',function(){ var b=$('nClear');
+  if(!b.classList.contains('arm')){ b.classList.add('arm'); b.textContent='Tap again to delete all'; setTimeout(function(){ b.classList.remove('arm'); b.textContent='Delete all'; },3000); return; }
+  b.classList.remove('arm'); b.textContent='Delete all'; NT={}; var old=PINS; PINS=[]; nSave(); pSave(); old.forEach(function(p){ pPutPhoto(p.id,null).catch(function(){}); }); drawPins(); nMsg('Deleted.'); });
+nCount(); drawPins();
 
 // ---------- boot ----------
 window.CCM={map:map,GL:GL,ME:ME,HEAD:HEAD,setMode:function(m){setMode(m);},S:S,R:R,setFocus:function(f){setFocus(f);},openGuide:function(id){openGuide(S[id],{});},refresh:function(){refresh();}};
