@@ -974,6 +974,12 @@ details.box>.inner{padding:0 10px 12px;display:flex;flex-direction:column;gap:10
 #gbody .gmorebtn,#gbody .glinks{margin:10px 0 0}
 #gbody .glinks a.ghost{text-decoration:none;display:inline-block}
 #gbody .gback{margin:0 0 10px}
+.srcb{position:absolute;right:-6px;top:-7px;min-width:13px;height:13px;padding:0 2px;box-sizing:border-box;border-radius:7px;background:#fff;color:#111;border:1px solid #111;font:700 9px/11px var(--font-mono);text-align:center;pointer-events:none}
+.srcn{display:inline-block;min-width:14px;height:14px;box-sizing:border-box;padding:0 3px;margin-right:5px;border-radius:7px;background:var(--fg);color:var(--bg);font:700 10px/14px var(--font-mono);text-align:center;vertical-align:1px}
+.nm2{font-size:12.5px;color:var(--muted);margin:-2px 0 8px}
+#gbody .nm2{font-size:14px;margin:-8px 0 12px}
+#gbody .gtag{font-family:var(--font-mono);font-size:10.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:18px 0 8px;padding-top:12px;border-top:1px solid var(--line)}
+#gbody .gtag.first{border-top:0;margin-top:4px;padding-top:0}
 .nbox{margin:12px 0 0;padding:10px 0 0;border-top:1px solid var(--line)}
 .nbox .nh{font-family:var(--font-mono);font-size:10.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0 0 6px}
 .nbox textarea{width:100%;box-sizing:border-box;min-height:64px;font-family:var(--font-body);font-size:13px}
@@ -2309,13 +2315,17 @@ function openGuide(s,opts){
   var ctx=guideContext(s); gList=ctx.list; gLabel=ctx.label;
   var r=s.route;
   $('gchip').innerHTML='<i style="background:'+(r?r.color:'#8a8f98')+'"></i><span>'+esc(r?'Route '+r.id+' · '+r.name:'Not on a route')+'</span>';
-  var h='<h2>'+esc(G.t)+'</h2>';
+  var h='<h2>'+esc(G.t)+'</h2>'+nameStack(s); h+='<div class="gtag first"><span class="srcn">1</span>Guide 1</div>';
   G.p.forEach(function(p,i){ h+='<p'+(i===0?' class="gintro"':'')+'>'+mdi(p)+'</p>'; });
   if(G.x&&G.x.length) h+='<div class="gmore" hidden>'+G.x.map(function(p){ return '<p>'+mdi(p)+'</p>'; }).join('')+'</div><div class="btnrow gmorebtn"><button type="button" class="ghost sm" data-gmore aria-expanded="false">Read more ▾</button></div>';
+  if(G.g2){ var G2=G.g2; h+='<div class="gtag"><span class="srcn">2</span>Guide 2'+(G2.t&&G2.t!==G.t?' · '+esc(G2.t):'')+'</div>'; (G2.p||[]).forEach(function(p,i){ h+='<p'+(i===0?' class="gintro"':'')+'>'+mdi(p)+'</p>'; });
+    if(G2.x&&G2.x.length) h+=G2.x.map(function(p){ return '<p>'+mdi(p)+'</p>'; }).join('');
+    if(G2.s) h+='<p class="gsrc">Sources (2): '+esc(G2.s)+'</p>';
+    if(G2.u&&G2.u.length) h+='<div class="btnrow glinks">'+G2.u.map(function(x){ return '<a class="ghost sm" href="'+esc(x[1])+'" target="_blank" rel="noopener">'+esc(x[0])+' ↗</a>'; }).join('')+'</div>'; }
   var prac=(s.when?'<p>'+esc(s.when)+'</p>':'')+(daysTxt(s)?'<p>'+esc(daysTxt(s))+'</p>':'')+(s.nv?'<p>Not re-verified in 2026. Check before a special trip.</p>':'')+apxTxt(s,'');
   h+='<div class="gprac">'+prac+'<div class="btnrow" style="margin-top:8px"><button type="button" class="ghost sm" data-copy="'+attr(s.name)+'">Copy name</button>'+(s.q?'<button type="button" class="ghost sm" data-copy="'+attr(s.q)+'">Copy address</button>':'')+'</div>'+'<div class="links"><a href="'+gmPlace(s)+'" target="_blank" rel="noopener">Google Maps</a>'+(s.lat!=null?'<a href="'+gmTransit(s)+'" target="_blank" rel="noopener">Transit</a><a href="'+cmap(s)+'" target="_blank" rel="noopener">Citymapper</a>':'')+'<a href="'+gimg(s.name,s.q)+'" target="_blank" rel="noopener">Photos</a></div>'+toolsRow(s.id)+marksRow(s.id)+'</div>';
   if(typeof gExtra==='function') h=h.replace('<div class="gprac">',gExtra(s)+'<div class="gprac">');
-  if(G.s) h+='<p class="gsrc">Sources: '+esc(G.s)+'</p>';
+  if(G.s) h+='<p class="gsrc">Sources'+(G.g2?' (1)':'')+': '+esc(G.s)+'</p>';
   if(G.u&&G.u.length) h+='<div class="btnrow glinks">'+G.u.map(function(x){ return '<a class="ghost sm" href="'+esc(x[1])+'" target="_blank" rel="noopener">'+esc(x[0])+' ↗</a>'; }).join('')+'</div>';
   gBody.innerHTML=h; gBody.scrollTop=0;
   syncNav(gList.indexOf(s),gList.length,gLabel);
@@ -3331,6 +3341,51 @@ document.addEventListener('click',function(e){
   var m=e.target.closest&&e.target.closest('[data-gmore]'); if(m){ var box=gBody.querySelector('.gmore'); if(!box) return; var open=box.hidden; box.hidden=!open; m.setAttribute('aria-expanded',open); m.textContent=open?'Show less ▴':'Read more ▾'; return; }
   var bk=e.target.closest&&e.target.closest('[data-gback]'); if(bk){ var prev=gHist.pop(); if(prev){ viaLink=gHist.length>0; openGuide(prev,{fly:true}); } }
 },true);
+
+// ---------- two sources in one map: numbers on pins, a joined second pin, both names, both guides ----------
+// A place may carry src (1, 2 or 12 = in both) and alt = {name, lat, lon, …} (where/what map 2 calls it). Where the two pins are
+// more than 12 m apart both are drawn, 1 and 2, joined by a dashed line; they behave as one place.
+var HASSRC=sights.some(function(x){ return x.src; }), SRCB=sget(SK+'srcb',true)!==false, altLG=L.layerGroup().addTo(map);
+function altFar(x){ return !!(x.alt && x.alt.lat!=null && km(x,{lat:x.alt.lat,lon:x.alt.lon})*1000>12); }
+function srcBadge(w){ return '<span class="srcb">'+w+'</span>'; }
+function nameStack(x){
+  if(!x||!x.alt||!x.alt.name) return '';
+  var far=altFar(x), m=Math.round(km(x,{lat:x.alt.lat,lon:x.alt.lon})*1000);
+  var same=norm0(x.name)===norm0(x.alt.name);
+  if(same && !far) return '';
+  return '<div class="nm2"><span class="srcn">2</span>'+(same?'':esc(x.alt.name))+(far?(same?'':' · ')+'pin '+(m>=1000?(m/1000).toFixed(1)+' km':m+' m')+' away':'')+'</div>';
+}
+function norm0(t){ return (t||'').toLowerCase().replace(/[^a-z0-9]+/g,''); }
+var _setPinS=setPin;
+setPin=function(marker,o){
+  _setPinS(marker,o);
+  var x=marker._s;
+  if(x && HASSRC && SRCB){
+    var b=x.src===1?'1':x.src===2?'2':(altFar(x)?'1':'');
+    if(b){ var ic=marker.options.icon; marker.setIcon(L.divIcon({className:'pinwrap',iconSize:ic.options.iconSize,iconAnchor:ic.options.iconAnchor,html:(ic.options.html||'')+srcBadge(b)})); }
+  }
+  if(marker._ghost && map.hasLayer(marker)) addGhost(marker);
+};
+function removeGhost(m){ if(m._ghost){ m._ghost.forEach(function(l){ altLG.removeLayer(l); }); m._ghost=null; } }
+function addGhost(m){
+  var x=m._s; removeGhost(m); if(!x||!altFar(x)) return;
+  var ic=m.options.icon, h=(ic.options.html||'').replace(/<span class="srcb">[12]<\/span>/,'')+(SRCB?srcBadge('2'):'');
+  var g=L.marker([x.alt.lat,x.alt.lon],{pane:'dots',keyboard:false,title:x.alt.name||x.name,zIndexOffset:-50,icon:L.divIcon({className:'pinwrap',iconSize:ic.options.iconSize,iconAnchor:ic.options.iconAnchor,html:h})});
+  g.on('click',function(){ openPopup(x); });
+  var ln=L.polyline([[x.lat,x.lon],[x.alt.lat,x.alt.lon]],{pane:'lines',color:tok('--fg'),weight:2,opacity:.7,dashArray:'4 4',interactive:false});
+  m._ghost=[ln,g]; altLG.addLayer(ln); altLG.addLayer(g);
+}
+map.on('layeradd',function(e){ var l=e.layer; if(l && l._s && l._s.alt) addGhost(l); });
+map.on('layerremove',function(e){ var l=e.layer; if(l && l._s) removeGhost(l); });
+var _popupHtmlS=popupHtml;
+popupHtml=function(x){ var h=_popupHtmlS(x); var ns=nameStack(x); return ns?h.replace('</h2>','</h2>'+ns):h; };
+(function(){
+  if(!HASSRC) return;
+  var dl=document.querySelector('#help dl'); if(!dl) return;
+  dl.insertAdjacentHTML('beforeend','<dt>Numbers on pins</dt><dd>This map joins two researches. A small <b>1</b> or <b>2</b> on a pin means the place is only in that one; no number means both have it. Where the two put the pin in different spots, both pins show, joined by a dashed line, and they act as one place: both names and both guides are in its card. <label class="tgl"><input type="checkbox" id="srcbChk"> Show the numbers</label></dd>');
+  var c=document.getElementById('srcbChk'); c.checked=SRCB;
+  c.addEventListener('change',function(){ SRCB=c.checked; sset(SK+'srcb',SRCB); refresh(); });
+})();
 
 // ---------- field notes (per place) and own pins ----------
 var NK=SK+'notes', PK=SK+'pins', NT=sget(NK,{})||{}, PINS=sget(PK,[])||[];

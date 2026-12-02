@@ -27,6 +27,11 @@
    "engine": "concrete/0.3"
   },
   {
+   "id": "rome-merged",
+   "name": "Rome (merged test)",
+   "engine": "concrete/0.3"
+  },
+  {
    "id": "athens",
    "name": "Athens",
    "engine": "concrete/0.3"

@@ -27,3 +27,9 @@ Sources: `cities/rome/city.json` (main) and `cities/rome-ws/city.json` (KonMap L
 3. Several shared places differ by 40–99 m (Via Rasella 99 m, Casanatense 70 m, Vallicelliana 59 m): coordinates need reconciling.
 4. rome-ws places carry a Google `pid`; rome places do not.
 5. rome has `plans` (visit lengths 3–5 days, 1 day) and 15 day trips; rome-ws has neither.
+
+## Result of the merge (tools/merge_rome.py, 2 Dec 2026)
+
+Hand-checked decisions: 8 same-site pairs listed in `MANUAL`; 4 look-alikes kept apart (`NEVER`: Galleria Sciarra vs Galleria Doria Pamphilj, Piazza del Popolo vs Santa Maria del Popolo, the altar of Caesar's pyre vs the Roman Forum, the Pincio water clock vs the Pincio terrace).
+Shared 51 (19 with pins more than 12 m apart, joined by a line) · only map 1: 432 · only map 2: 25 · total 508.
+Biggest pin gaps: Piazza Brin 580 m (one coordinate is wrong), Ripetta 116 m, Via Rasella 99 m, Casanatense 70 m, Moby Dick/Palladium 67 m.
