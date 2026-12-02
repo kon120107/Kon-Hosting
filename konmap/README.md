@@ -94,6 +94,8 @@ Small **?** buttons open a note with a term's meaning or approximate prices. No 
   `{"t": "title", "x": "text or [paragraphs]", "prices": [["Espresso at the bar", "€1.20–1.50", "optional note"]], "note": "small print", "u": [["label", "https://…"]]}`.
 - **Prices on an area card:** `"prices": [["Espresso at the bar", "€1.20–1.50", "optional ? text"], …]` and optional `"pricesInfo"` (explains how the prices were gathered). They show as an "Approximate prices" table.
 - Where each appears: lens `info` after the lens note, category/level `info` next to its legend entry, area `info` after the area name.
+- **Dots on a lens:** a lens may carry `"spots": [{"n": name, "ll": [lat, lon], "t": note, "a": true if approximate, "paid": true, "trap": true, "q": Google Maps search}]` plus `"spotsName"` (list heading) and `"spotColor"`. They show only while that lens is on; tap for the note.
+- The area card and ? notes open as pop-ups (bottom sheet on phones) that close with ×, a tap outside, or back.
 
 ## Two content layers (planned)
 
