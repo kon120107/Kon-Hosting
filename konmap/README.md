@@ -77,6 +77,14 @@ Inside any paragraph (`p` or `x`):
 
 A place id that does not exist shows as plain words, so a typo cannot break a guide.
 
+## Areas file (`areas.json`, optional)
+
+A city with `"areasFile": "areas.json"` in its `cfg` gets an **Areas** tab: the city painted by what people write about its streets. The buttons are read from the file, so lenses can be added, removed or renamed without code.
+
+- `lenses`: list of `{id, name, note, type, ...}`. `type: "level"` has a `color` and 3 `levels` (`["", "low", "mid", "high"]`, index 0 = nothing). `type: "cat"` has `cats: [{id, name, color}]`.
+- `areas`: list of `{id, name, poly: [[lat,lon],…], v: {<lensId>: level number | category id | [category ids]}, text, next, src: [[label, url],…]}`. Every area needs a value for every lens; `0` or a missing value means not painted.
+- Edges are rough on purpose. Read it as a heat map, not a border.
+
 ## Two content layers (planned)
 
 - **Curated (Kon):** everything in these files. Implicitly `source: kon`.
