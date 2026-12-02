@@ -3537,7 +3537,7 @@ function drawPins(){
   pinLayer.clearLayers();
   PINS.forEach(function(p){
     var m=L.marker([p.lat,p.lon],{pane:'dots',icon:pinIcon(p),keyboard:true,title:isPl(p)?(p.n||'My place'):(p.x||'My pin'),zIndexOffset:isPl(p)?3000:0});
-    if(isPl(p) && p.n) m.bindTooltip(p.n,{permanent:true,direction:'right',offset:[14,-16],className:'plname'});
+    if(isPl(p) && p.n) m.bindTooltip(p.n,{direction:'right',offset:[14,-16],className:'plname'});
     m.on('click',function(){ openPinPop(p,m); }); pinLayer.addLayer(m);
   });
   plList();
