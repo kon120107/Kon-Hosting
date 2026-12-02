@@ -85,6 +85,16 @@ A city with `"areasFile": "areas.json"` in its `cfg` gets an **Areas** tab: the 
 - `areas`: list of `{id, name, poly: [[lat,lon],…], v: {<lensId>: level number | category id | [category ids]}, text, next, src: [[label, url],…]}`. Every area needs a value for every lens; `0` or a missing value means not painted.
 - Edges are rough on purpose. Read it as a heat map, not a border.
 
+## Explanations ("?" buttons)
+
+Small **?** buttons open a note with a term's meaning or approximate prices. No code needed, only data:
+
+- **In any text** (guide paragraphs `p`/`x`, area `text`/`next`): `{?term|what it means}` shows the term with a **?**.
+- **In `areas.json`** a lens, a category (`cats[]`), an area, or the area prices can carry `info`; a level lens can carry `levelsInfo` (a list parallel to `levels`, index 0 unused). `info` is a string, or an object:
+  `{"t": "title", "x": "text or [paragraphs]", "prices": [["Espresso at the bar", "€1.20–1.50", "optional note"]], "note": "small print", "u": [["label", "https://…"]]}`.
+- **Prices on an area card:** `"prices": [["Espresso at the bar", "€1.20–1.50", "optional ? text"], …]` and optional `"pricesInfo"` (explains how the prices were gathered). They show as an "Approximate prices" table.
+- Where each appears: lens `info` after the lens note, category/level `info` next to its legend entry, area `info` after the area name.
+
 ## Two content layers (planned)
 
 - **Curated (Kon):** everything in these files. Implicitly `source: kon`.

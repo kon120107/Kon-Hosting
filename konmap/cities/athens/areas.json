@@ -35,7 +35,8 @@
     {"id": "avoid", "name": "Skip it alone at night", "color": "#d43b3b"}]},
   {"id": "caution", "name": "Watch yourself", "type": "level", "color": "#d43b3b",
    "note": "Where writers warn about theft, drugs or tension, mostly at night. By day nearly all of it is fine to walk.",
-   "levels": ["", "Keep your phone close", "Careful at night", "Skip at night"]},
+   "levels": ["", "Keep your phone close", "Careful at night", "Skip at night"],
+   "info": "Built from what travel writers, locals and forums say, not from crime statistics. Treat it as a rough guide to where to stay alert; the edges are fuzzy."},
   {"id": "green", "name": "Green & high ground", "type": "level", "color": "#3d9a4a",
    "note": "Hills, parks and leafy streets: where to climb for a view or a break from concrete.",
    "levels": ["", "Some trees", "Green", "Hill or big park"]}
