@@ -91,7 +91,7 @@ for t in B['tours']:
 C=json.loads(json.dumps(A))
 C['meta']={'id':'rome-merged','name':'Rome (merged test)','engine':A['meta']['engine'],'source':'kon','updated':'2026-12-02'}
 C['cfg']=dict(A['cfg']); C['cfg']['baseFile']='../rome/'+A['cfg']['baseFile']; C['cfg']['reportsFile']='../rome/'+A['cfg']['reportsFile']
-C['cc']['slug']='rome-merged'; C['cc']['name']='Rome'
+C['cc']['slug']='rome-merged'; C['cc']['name']='Rome'; C['cc']['srcMark']='M'   # letter on pins: M = in research 2, M! = only in research 2
 C['data']['sights']=sights; C['guide']=guide
 C['routes']=A['routes']                        # the area walks stay map 1's; map 2's walks are a plan below
 C['tours']=A['tours']+tours2
