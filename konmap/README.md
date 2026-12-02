@@ -55,6 +55,28 @@ konmap/
 | `tours` | curated tours by era and by theme |
 | `offids`, `evdata`, `paths` | day trips, events, optional route paths |
 
+## Guide text (`guide` in `city.json`)
+
+Each place id maps to `{t, l, p, x, s, u}`:
+
+| Key | What |
+|---|---|
+| `t` | title |
+| `l` | label (e.g. `main stop`) |
+| `p` | the guide: first paragraph is the intro, then up to 2–3 more. Keep it short. |
+| `x` | optional longer reading: more paragraphs, hidden behind a **Read more ▾** button under the guide |
+| `s` | sources line (plain text) |
+| `u` | optional outside links `[["Wikipedia", "https://…"], …]`, shown as buttons under the guide (use for the page the text was drawn from) |
+
+Inside any paragraph (`p` or `x`):
+
+- `[[place-id]]` or `[[place-id|words]]` — tap opens that place's guide (with a **← Back** button to return) and flies the map there
+- `[[route:ID|words]]` / `[[tour:ID|words]]` — tap opens that walk or tour on the map
+- `[words](https://…)` — outside link
+- `**bold**`, `*italic*`
+
+A place id that does not exist shows as plain words, so a typo cannot break a guide.
+
 ## Two content layers (planned)
 
 - **Curated (Kon):** everything in these files. Implicitly `source: kon`.

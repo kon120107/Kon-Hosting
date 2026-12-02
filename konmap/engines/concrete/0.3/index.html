@@ -968,6 +968,12 @@ details.box>.inner{padding:0 10px 12px;display:flex;flex-direction:column;gap:10
 .mehead.weak path{fill-opacity:.2}
 .medot{position:relative}
 /* field notes + own pins */
+.plink{color:var(--fg);text-decoration:underline;text-decoration-style:dotted;text-underline-offset:3px;font-weight:600;cursor:pointer}
+.plink:hover{text-decoration-style:solid}
+#gbody .gmore p{margin:0 0 12px}
+#gbody .gmorebtn,#gbody .glinks{margin:10px 0 0}
+#gbody .glinks a.ghost{text-decoration:none;display:inline-block}
+#gbody .gback{margin:0 0 10px}
 .nbox{margin:12px 0 0;padding:10px 0 0;border-top:1px solid var(--line)}
 .nbox .nh{font-family:var(--font-mono);font-size:10.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0 0 6px}
 .nbox textarea{width:100%;box-sizing:border-box;min-height:64px;font-family:var(--font-body);font-size:13px}
@@ -2275,7 +2281,23 @@ if(!EV.length){ $('tEvents').hidden=true; document.querySelector('.seg').style.g
 
 // ================= GUIDE PANEL =================
 var gEl=$('guide'), gBody=$('gbody'), gCur=null, gList=[], gLabel='';
-function mdi(s){ return esc(s).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>').replace(/\*(.+?)\*/g,'<em>$1</em>'); }
+// Inline text: **bold**, *italic*, and links.  [[place-id]] or [[place-id|words]] opens that place's guide;
+// [[route:ID|words]] and [[tour:ID|words]] open that walk or tour; [words](https://…) is an outside link.
+// An id that does not exist shows as plain words, so a typo never breaks a guide.
+function mdi(s){
+  var h=esc(s);
+  h=h.replace(/\[\[([a-z0-9:_.-]+)(?:\|([^\]]+))?\]\]/gi,function(m,id,txt){
+    var kind='place', key=id, c=id.indexOf(':'); if(c>0){ kind=id.slice(0,c).toLowerCase(); key=id.slice(c+1); }
+    var name=txt, ok=false;
+    if(kind==='place'){ var x=S[key]; if(x){ ok=true; name=name||x.name; } }
+    else if(kind==='route'){ var r=R[key]; if(r){ ok=true; name=name||r.name; } }
+    else if(kind==='tour'){ var t=(typeof TOUR!=='undefined'&&TOUR||{})[key]; if(t){ ok=true; name=name||t.name; } }
+    name=name||key;
+    return ok?'<a href="#" class="plink" data-pl="'+kind+':'+key+'">'+name+'</a>':name;
+  });
+  h=h.replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g,'<a href="$2" class="xlink" target="_blank" rel="noopener">$1</a>');
+  return h.replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>').replace(/\*(.+?)\*/g,'<em>$1</em>');
+}
 function guideContext(s){
   if(focus){ var l=focusList(); if(l.indexOf(s)>=0) return {list:l,label:focus.type==='route'?'Stop':'Stop'}; }
   if(mode!=='explore' && s.route){ var r=s.route; return {list:r.items.map(function(it){return it.s;}),label:'Stop'}; }
@@ -2289,11 +2311,12 @@ function openGuide(s,opts){
   $('gchip').innerHTML='<i style="background:'+(r?r.color:'#8a8f98')+'"></i><span>'+esc(r?'Route '+r.id+' · '+r.name:'Not on a route')+'</span>';
   var h='<h2>'+esc(G.t)+'</h2>';
   G.p.forEach(function(p,i){ h+='<p'+(i===0?' class="gintro"':'')+'>'+mdi(p)+'</p>'; });
+  if(G.x&&G.x.length) h+='<div class="gmore" hidden>'+G.x.map(function(p){ return '<p>'+mdi(p)+'</p>'; }).join('')+'</div><div class="btnrow gmorebtn"><button type="button" class="ghost sm" data-gmore aria-expanded="false">Read more ▾</button></div>';
   var prac=(s.when?'<p>'+esc(s.when)+'</p>':'')+(daysTxt(s)?'<p>'+esc(daysTxt(s))+'</p>':'')+(s.nv?'<p>Not re-verified in 2026. Check before a special trip.</p>':'')+apxTxt(s,'');
   h+='<div class="gprac">'+prac+'<div class="btnrow" style="margin-top:8px"><button type="button" class="ghost sm" data-copy="'+attr(s.name)+'">Copy name</button>'+(s.q?'<button type="button" class="ghost sm" data-copy="'+attr(s.q)+'">Copy address</button>':'')+'</div>'+'<div class="links"><a href="'+gmPlace(s)+'" target="_blank" rel="noopener">Google Maps</a>'+(s.lat!=null?'<a href="'+gmTransit(s)+'" target="_blank" rel="noopener">Transit</a><a href="'+cmap(s)+'" target="_blank" rel="noopener">Citymapper</a>':'')+'<a href="'+gimg(s.name,s.q)+'" target="_blank" rel="noopener">Photos</a></div>'+toolsRow(s.id)+marksRow(s.id)+'</div>';
   if(typeof gExtra==='function') h=h.replace('<div class="gprac">',gExtra(s)+'<div class="gprac">');
   if(G.s) h+='<p class="gsrc">Sources: '+esc(G.s)+'</p>';
-  if(G.u&&G.u.length) h+='<p class="gsrc">'+G.u.map(function(x){ return '<a href="'+esc(x[1])+'" target="_blank" rel="noopener">'+esc(x[0])+'</a>'; }).join(' · ')+'</p>';
+  if(G.u&&G.u.length) h+='<div class="btnrow glinks">'+G.u.map(function(x){ return '<a class="ghost sm" href="'+esc(x[1])+'" target="_blank" rel="noopener">'+esc(x[0])+' ↗</a>'; }).join('')+'</div>';
   gBody.innerHTML=h; gBody.scrollTop=0;
   syncNav(gList.indexOf(s),gList.length,gLabel);
   gEl.hidden=false;
@@ -2323,7 +2346,7 @@ function stepGuide(d){
   else if(GUIDE[x.id]||x.blurb!=null) openGuide(x,{fly:true,quiet:true});
   else { gCur=x; stepGuide(d); }
 }
-function closeGuide(){ gEl.hidden=true; gCur=null; }
+function closeGuide(){ gEl.hidden=true; gCur=null; if(typeof gHist!=='undefined') gHist=[]; }
 $('gclose').addEventListener('click',closeGuide);
 $('gprev').addEventListener('click',function(){stepGuide(-1);});
 $('gnext').addEventListener('click',function(){stepGuide(1);});
@@ -3284,6 +3307,30 @@ var _drawRoutesT=drawRoutes; drawRoutes=function(){
   t.list.forEach(function(s,i){ if(!pinLG.hasLayer(s._m)) return; setPin(s._m,{id:s.id,color:t.color,size:s.main?28:24,glyph:s.k,cls:closedOn(s,RD.day)?' dim':'',num:i+1,top:true}); });
 };
 
+
+// ---------- links inside guide text, read-more, back ----------
+var gHist=[], viaLink=false;
+var _openGuideL=openGuide;
+openGuide=function(s,opts){
+  if(!viaLink) gHist=[]; viaLink=false;
+  _openGuideL(s,opts);
+  if(gHist.length){ var b=gHist[gHist.length-1], h=gBody.querySelector('h2'); if(h) h.insertAdjacentHTML('beforebegin','<button type="button" class="ghost sm gback" data-gback>← Back to '+esc(b.name||'previous')+'</button>'); }
+};
+function followLink(key){
+  var c=key.indexOf(':'), kind=key.slice(0,c), id=key.slice(c+1);
+  if(kind==='place'){ var x=S[id]; if(!x) return;
+    if(gCur && gCur.id!==id && !gEl.hidden && gCur.name) gHist.push(gCur);
+    viaLink=true;
+    if(GUIDE[id]||x.blurb!=null){ openGuide(x,{fly:true}); }
+    else { viaLink=false; closeGuide(); if(x.lat!=null){ flyCenter([x.lat,x.lon],Math.max(map.getZoom(),16),{duration:.5}); openPopup(x); } } }
+  else if(kind==='tour'){ openTour(id); }
+  else if(kind==='route'){ if(!R[id]) return; map.closePopup(); closeGuide(); if(mode!=='routes') setMode('routes'); if(!(focus&&focus.type==='route'&&focus.id===id)) setFocus({type:'route',id:id}); autoClose(); }
+}
+document.addEventListener('click',function(e){
+  var l=e.target.closest&&e.target.closest('[data-pl]'); if(l){ e.preventDefault(); e.stopPropagation(); followLink(l.getAttribute('data-pl')); return; }
+  var m=e.target.closest&&e.target.closest('[data-gmore]'); if(m){ var box=gBody.querySelector('.gmore'); if(!box) return; var open=box.hidden; box.hidden=!open; m.setAttribute('aria-expanded',open); m.textContent=open?'Show less ▴':'Read more ▾'; return; }
+  var bk=e.target.closest&&e.target.closest('[data-gback]'); if(bk){ var prev=gHist.pop(); if(prev){ viaLink=gHist.length>0; openGuide(prev,{fly:true}); } }
+},true);
 
 // ---------- field notes (per place) and own pins ----------
 var NK=SK+'notes', PK=SK+'pins', NT=sget(NK,{})||{}, PINS=sget(PK,[])||[];
