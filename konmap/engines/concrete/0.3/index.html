@@ -3433,9 +3433,7 @@ function addGhost(m){
   g.on('click',function(){ openPopup(x); });
   var halo=L.polyline([[x.lat,x.lon],[x.alt.lat,x.alt.lon]],{pane:'lines',color:tok('--panel')||'#fff',weight:6,opacity:.9,interactive:false,lineCap:'round'});
   var ln=L.polyline([[x.lat,x.lon],[x.alt.lat,x.alt.lon]],{pane:'lines',color:tok('--fg'),weight:2.5,opacity:.95,dashArray:'5 4',interactive:false});
-  var r1=L.circleMarker([x.lat,x.lon],{pane:'lines',radius:13,color:tok('--fg'),weight:1.5,dashArray:'3 3',fill:false,opacity:.85,interactive:false});
-  var r2=L.circleMarker([x.alt.lat,x.alt.lon],{pane:'lines',radius:13,color:tok('--fg'),weight:1.5,dashArray:'3 3',fill:false,opacity:.85,interactive:false});
-  m._ghost=[halo,ln,r1,r2,g]; m._ghost.forEach(function(l){ altLG.addLayer(l); });
+  m._ghost=[halo,ln,g]; m._ghost.forEach(function(l){ altLG.addLayer(l); });
 }
 map.on('layeradd',function(e){ var l=e.layer; if(l && l._s && l._s.alt) addGhost(l); });
 map.on('layerremove',function(e){ var l=e.layer; if(l && l._s) removeGhost(l); });
@@ -3444,7 +3442,7 @@ popupHtml=function(x){ var h=_popupHtmlS(x); var ns=nameStack(x); return ns?h.re
 (function(){
   if(!HASSRC) return;
   var dl=document.querySelector('#help dl'); if(!dl) return;
-  dl.insertAdjacentHTML('beforeend','<dt>Marks on pins</dt><dd>This map joins two researches. No mark: only Research 1 has the place. <b>'+SRCM+'</b>: both have it. <b>'+SRCM+'!</b>: only Research 2 has it. Where the two put the pin in different spots, both pins show, ringed and joined by a dashed line, and they act as one place, with both names and both guides in its card (the Research 2 pin is the lighter one). “Research 1 | Research 2” under the tabs swaps the walks and tours. <label class="tgl"><input type="checkbox" id="srcbChk"> Show the marks</label></dd>');
+  dl.insertAdjacentHTML('beforeend','<dt>Marks on pins</dt><dd>This map joins two researches. No mark: only Research 1 has the place. <b>'+SRCM+'</b>: both have it. <b>'+SRCM+'!</b>: only Research 2 has it. Where the two put the pin in different spots, both pins show, joined by a dashed line, and they act as one place, with both names and both guides in its card (the Research 2 pin is the lighter one). “Research 1 | Research 2” under the tabs swaps the walks and tours. <label class="tgl"><input type="checkbox" id="srcbChk"> Show the marks</label></dd>');
   var c=document.getElementById('srcbChk'); c.checked=SRCB;
   c.addEventListener('change',function(){ SRCB=c.checked; sset(SK+'srcb',SRCB); refresh(); });
 })();
