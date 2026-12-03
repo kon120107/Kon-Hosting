@@ -40,9 +40,34 @@ for k,a in enumerate(areas,1):
     if a['id'] in FIXED: fixedm|=m; continue
     L[(L==0)&m&~fixedm]=k
 L[fixedm]=0
-d,(iy,ix)=ndimage.distance_transform_edt(L==0,sampling=(DLA*111000,DLO*83000),return_indices=True)
-grow=(L==0)&urban&~water&~fixedm&(d<=MAXD)
-L2=L.copy(); L2[grow]=L[iy[grow],ix[grow]]
+from skimage.graph import MCP_Geometric
+from skimage.draw import line as dline
+def barrier(layer, classes=None):
+    m=np.zeros((ny,nx),bool)
+    for f in b['layers'][layer]['f']:
+        if layer=='streets':
+            if f[1] not in classes: continue
+            rings=f[2]
+        elif layer=='rivers': rings=f[2]
+        else: rings=[r for poly in f for r in (poly if isinstance(poly[0],list) else [poly])]
+        for r in rings:
+            p=dec(r)
+            for (x0,y0),(x1,y1) in zip(p,p[1:]):
+                r0=int((y0-LA0)/DLA);c0=int((x0-LO0)/DLO);r1=int((y1-LA0)/DLA);c1=int((x1-LO0)/DLO)
+                rr,cc=dline(r0,c0,r1,c1); ok=(rr>=0)&(rr<ny)&(cc>=0)&(cc<nx); m[rr[ok],cc[ok]]=True
+    return ndimage.binary_dilation(m,iterations=1)
+COST=np.full((ny,nx),86.0)
+for m,f in [(barrier('streets',{'pri'}),2.0),(barrier('rails_far'),2.9),(barrier('streets',{'mw'}),3.3),(barrier('rivers')|water,4.1)]:
+    COST[m]=np.maximum(COST[m],86.0*f)
+best=np.full((ny,nx),np.inf); lab=np.zeros((ny,nx),int)
+for k in range(1,len(areas)+1):
+    st=np.argwhere(L==k)
+    if not len(st): continue
+    mcp=MCP_Geometric(COST,fully_connected=True)
+    cum,_=mcp.find_costs([tuple(x) for x in st],max_cumulative_cost=MAXD)
+    upd=cum<best; best[upd]=cum[upd]; lab[upd]=k
+grow=(L==0)&urban&~water&~fixedm&(best<=MAXD)
+L2=L.copy(); L2[grow]=lab[grow]
 np.save('L2.npy',L2); np.save('urban.npy',urban)
 # vectorise
 def cellsPoly(mask):
@@ -60,6 +85,7 @@ for k,a in enumerate(areas,1):
     g=cellsPoly(L2==k)
     sk=Polygon([(lo,la) for la,lo in a['poly']]).buffer(0)
     g=unary_union([g,sk]) if not g.is_empty else sk
+    if a['id'] in ('idroscalo','ostia_ponente','ostia_centro','ostia_levante','fiumicino'): g=g.buffer(0.0016,join_style=1)
     g=g.buffer(0.0011,join_style=1).buffer(-0.0011,join_style=1).buffer(-0.0003,join_style=1).buffer(0.0003,join_style=1)
     def big(g):
         return max(g.geoms,key=lambda x:x.area) if isinstance(g,MultiPolygon) else g
