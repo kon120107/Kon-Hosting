@@ -3855,6 +3855,73 @@ setMode=function(m){
   spApply();
 };
 spApply();
+// ---- module collections (3 Dec 2026): in Sites, pick any number of themed sets of places; only their places show ----
+// Sets come from the city's hand-made "sets" ({id,name,theme,color,note,ids}), its tours (grouped by topic) and its
+// walks. Picking several shows the union of their places (no route order, no ranking cutoff); search, Near a point
+// and the hidden/faded marks still apply. None picked = Sites as before. The pick is kept per city on the device.
+var CO={on:sget(SK+'coset',[])||[], all:[], by:{}};
+(function(){
+  function add(o){ if(!o.ids.length) return; CO.all.push(o); CO.by[o.key]=o; }
+  (CC.sets||[]).forEach(function(x){ add({key:'s:'+x.id, name:x.name, grp:x.theme||'Collections', color:x.color||'#555', note:x.note||'', ids:(x.ids||[]).filter(function(id){ return S[id]; })}); });
+  TOURS.forEach(function(t){ add({key:'t:'+t.id, name:t.name, grp:t.topic, color:t.color||'#555', note:t.intro||'', ids:t.list.map(function(s){ return s.id; })}); });
+  (NR||[]).forEach(function(r){ add({key:'w:'+r.id, name:r.name, grp:'Walks', color:r.color||'#555', note:r.summary||'', ids:r.stops.map(function(x){ return x.replace(/\+$/,''); }).filter(function(id){ return S[id]; })}); });
+  CO.on=CO.on.filter(function(k){ return CO.by[k]; });
+  if(!CO.all.length) return;
+  var grps=[]; CO.all.forEach(function(o){ if(grps.indexOf(o.grp)<0) grps.push(o.grp); });
+  grps.sort(function(a,b){ return (a==='Walks')-(b==='Walks') || (a==='Collections'?-1:b==='Collections'?1:0); });
+  var d=document.createElement('details'); d.className='box'; d.id='coBox';
+  d.innerHTML='<summary>Collections <span class="sm" id="coN"></span></summary><div class="inner">'+
+    '<p class="note">Another way to choose what shows: pick any number of themes and only their places show, together. No order, no walk.</p>'+
+    grps.map(function(g){ var l=CO.all.filter(function(o){ return o.grp===g; });
+      var chips='<div class="cochips">'+l.map(function(o){ return '<button type="button" class="cochip" data-co="'+esc(o.key)+'" aria-pressed="false" title="'+esc(o.note)+'"><i style="background:'+o.color+'"></i>'+esc(o.name)+' <span class="sm">'+o.ids.length+'</span></button>'; }).join('')+'</div>';
+      return g==='Walks'?'<details class="cosub"><summary>'+esc(g)+' <span class="sm">'+l.length+'</span></summary>'+chips+'</details>':'<div class="cog">'+esc(g)+'</div>'+chips; }).join('')+
+    '<div class="btnrow"><button type="button" class="ghost sm" id="coClr" hidden>Clear</button></div></div>';
+  var p=$('pSites'), c=p.querySelector('.mslot'); c.parentNode.insertBefore(d,c.nextSibling);
+  try{ d.open=!!sget(SK+'coopen',false)||CO.on.length>0; }catch(e){}
+  d.addEventListener('toggle',function(){ sset(SK+'coopen',d.open); });
+  var st=document.createElement('style');
+  st.textContent='#coBox .cog{font-size:11.5px;font-weight:600;color:var(--muted);margin:10px 0 4px;text-transform:uppercase;letter-spacing:.04em}.cochips{display:flex;flex-wrap:wrap;gap:5px}'+
+    '.cochip{display:inline-flex;align-items:center;gap:6px;text-align:left;font-size:12.5px;line-height:1.25;padding:5px 9px;border:1px solid var(--line);border-radius:14px;background:var(--bg);color:var(--fg);cursor:pointer}'+
+    '.cochip i{flex:none;width:9px;height:9px;border-radius:50%}.cochip .sm{color:var(--muted);font-size:11px}.cochip[aria-pressed="true"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}.cochip[aria-pressed="true"] .sm{color:inherit;opacity:.7}'+
+    '.cosub{margin:10px 0 0}.cosub>summary{cursor:pointer;font-size:11.5px;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;margin-bottom:6px}#coBox .btnrow{margin-top:8px}';
+  document.head.appendChild(st);
+  d.addEventListener('click',function(e){ var b=e.target.closest('[data-co]'); if(!b) return; var k=b.getAttribute('data-co'), i=CO.on.indexOf(k);
+    if(i>=0) CO.on.splice(i,1); else CO.on.push(k);
+    sset(SK+'coset',CO.on); refresh(); if(i<0) coFit(); });
+  $('coClr').addEventListener('click',function(){ CO.on=[]; sset(SK+'coset',CO.on); refresh(); fitMode(); });
+  var hl=document.querySelector('#help dl');
+  if(hl) hl.insertAdjacentHTML('beforeend','<dt>Collections</dt><dd>In Sites, under “What to show”. Each button is a set of places that share a theme: the tours by topic and the walks. Tap as many as you like and only their places show on the map and in the list, together. Tap again to remove one; Clear for every place.</dd>');
+})();
+function coIds(){ var h=null; CO.on.forEach(function(k){ var o=CO.by[k]; if(!o) return; h=h||{}; o.ids.forEach(function(id){ h[id]=1; }); }); return h; }
+function coSync(){ var b=$('coBox'); if(!b) return;
+  each(b.querySelectorAll('[data-co]'),function(x){ x.setAttribute('aria-pressed',CO.on.indexOf(x.getAttribute('data-co'))>=0); });
+  var h=coIds(), n=h?Object.keys(h).length:0;
+  $('coN').textContent=CO.on.length?CO.on.length+' on · '+n+' places':''; $('coClr').hidden=!CO.on.length; }
+function coFit(){ var h=coIds(); if(!h) return; var l=sights.filter(function(s){ return h[s.id]&&markVis(s.id); }); if(!l.length) return;
+  flyBounds(L.latLngBounds(l.map(function(s){ return [s.lat,s.lon]; })).pad(.05),{padding:[20,20],maxZoom:16,duration:.5}); }
+var _spDrawC=spDraw, _spListC=spList;
+spDraw=function(){ var h=coIds(); if(!h) return _spDrawC();
+  pinLG.clearLayers(); lineLG.clearLayers(); walkLG.clearLayers(); spLG.clearLayers();
+  if(map.hasLayer(evLG)) map.removeLayer(evLG);
+  sights.forEach(function(s){ if(!h[s.id]||!markVis(s.id)) return;
+    var lit=spIn(s)&&qOk(s,SP.q), big=lit&&!!SP.pt;
+    setPin(s._m,{id:s.id,color:KCOL[s.k],size:big?(s.main?28:22):(s.main?24:20),glyph:s.k,cls:lit?'':' dim',top:s.main});
+    pinLG.addLayer(s._m); });
+  if(SP.pt){
+    spLG.addLayer(L.circle([SP.pt.lat,SP.pt.lon],{pane:'lines',radius:SP.r*1000,color:tok('--fg'),weight:1.5,dashArray:'5 6',fillOpacity:.05,interactive:false}));
+    spLG.addLayer(L.marker([SP.pt.lat,SP.pt.lon],{pane:'dots',keyboard:false,interactive:false,zIndexOffset:2000,icon:L.divIcon({className:'pinwrap',iconSize:[22,22],iconAnchor:[11,11],html:'<div class="startpin"></div>'})}));
+  }
+  coSync();
+};
+spList=function(){ var h=coIds(); if(!h){ _spListC(); coSync(); return; }
+  var l=sights.filter(function(s){ return h[s.id]&&markVis(s.id)&&spIn(s)&&qOk(s,SP.q); });
+  if(SP.pt) l.sort(function(a,b){ return spDist(a)-spDist(b); }); else l.sort(function(a,b){ return (b.main-a.main)||a.name.localeCompare(b.name); });
+  $('sCount').textContent=l.length+' place'+(l.length===1?'':'s')+' from '+CO.on.length+' collection'+(CO.on.length===1?'':'s')+(SP.pt?' within '+SP.r+' km of '+(SP.ptName||'your point')+', nearest first.':(SP.q?' match.':'. Main stops first.'));
+  $('sList').innerHTML=l.map(function(s){ var d=SP.pt?spDist(s):null;
+    return '<li><button class="stop'+(s.main?' main':'')+(markFaded(s.id)?' dim':'')+'" type="button" data-sp="'+esc(s.id)+'"><span class="n">'+(mk(s.id).v?'✓':'·')+'</span><span class="kg" style="background:'+KCOL[s.k]+'">'+glyph(s.k)+'</span><span class="t">'+esc(s.name)+'<small>'+esc(KNAME[s.k]||'')+'</small></span><span class="tags">'+(d!=null?(d<1?Math.round(d*1000/10)*10+' m':d.toFixed(1)+' km'):(mk(s.id).s?'★':''))+'</span></button></li>'; }).join('');
+  $('sClr').hidden=!SP.pt; $('sRadL').hidden=!SP.pt;
+  coSync();
+};
 // ---- module custom plan (29 Oct 2026): live estimate + save the Custom setup ----
 // Custom (the old Explore) gets: a live estimate while you adjust (walks, places, hours, days) and
 // "Save plan": filters + walk settings (+ start point) are stored; on the next visit Custom rebuilds
@@ -4452,7 +4519,7 @@ try{ var mq=window.matchMedia('(prefers-color-scheme: dark)'); var th=function()
     if(cfg.areasFile) cfg.areasFile=dir+cfg.areasFile;
     if(cfg.basicsFile) cfg.basicsFile=dir+cfg.basicsFile;
     cfg.glyphFile=ROOT+'shared/glyphs.json';
-    var cc=d.cc; cc.tours=d.tours||[]; cc.plans=d.plans||[];
+    var cc=d.cc; cc.tours=d.tours||[]; cc.plans=d.plans||[]; cc.sets=d.sets||[];
     document.title=d.meta.name+' · KonMap';
     var n=document.getElementById('cityName'); if(n) n.textContent='KonMap';
     var h=document.getElementById('cityNote'); if(h) h.textContent=cc.helpNote||'';
