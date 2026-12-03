@@ -7,5 +7,14 @@
  "inner:kaisariani-bullet-holes": "drop",
  "mountains:kaisariani-monastery": "drop",
  "mountains:kaisariani-shooting-range": "drop",
- "mountains:kynigos-monastery": "drop"
+ "mountains:kynigos-monastery": "drop",
+ "inner:technopolis": "drop",
+ "inner:firstcemetery": "drop",
+ "inner:polytechnic": "drop",
+ "piraeus:agiosgeorgios": "drop",
+ "piraeus:drapblocks": "drop",
+ "west:daphni": "drop",
+ "inner:sotiria": "drop",
+ "east:sotiria": "drop",
+ "mountains:hymettus-quarries": "drop"
 }

@@ -1,0 +1,848 @@
+{
+ "sights": [
+  {
+   "id": "mandrakokkinias",
+   "name": "Mandra of the Kokkinia Blockade (Μάντρα του Μπλόκου)",
+   "main": true,
+   "opt": false,
+   "blurb": "Carpet-factory yard where 75 resistance fighters were shot on 17 Aug 1944; look for the wooden gate door and bullet marks in the loom room.",
+   "when": "Tue-Fri 09:00-13:00; first Sunday of the month 10:00-14:00 (athensattica; re-check).",
+   "nv": true,
+   "q": "Ηλιουπόλεως 102Α, Νίκαια",
+   "days": null,
+   "k": "exec",
+   "v": "B",
+   "ip": [
+    5,
+    4
+   ],
+   "f": 3
+  },
+  {
+   "id": "osiaxeni",
+   "name": "Osia Xeni Square and the Zongolopoulos monument (Πλατεία Οσίας Ξένης)",
+   "main": false,
+   "opt": false,
+   "blurb": "The round-up square of 17 Aug 1944, next to the factory wall; Zongolopoulos' postwar sculpture and the church shot at in September.",
+   "when": "Open square, outdoors.",
+   "nv": false,
+   "q": "Πλατεία Οσίας Ξένης, Κύπρου, Νίκαια",
+   "days": null,
+   "k": "plaque",
+   "v": "B",
+   "ip": [
+    4,
+    4
+   ],
+   "f": 2
+  },
+  {
+   "id": "thirdcemetery",
+   "name": "Third Cemetery of Athens, Nikaia (Γ΄ Νεκροταφείο)",
+   "main": true,
+   "opt": false,
+   "blurb": "The occupation-era cemetery with a signed 50-stop Remembrance Route; start at the central square and work uphill along the wall.",
+   "when": "Daily 07:30-19:00.",
+   "nv": false,
+   "q": "Θηβών & Κοτυώρων, Νίκαια",
+   "days": null,
+   "k": "land",
+   "v": "B",
+   "ip": [
+    5,
+    4
+   ],
+   "f": 4
+  },
+  {
+   "id": "kaisarianimausoleum",
+   "name": "Mausoleum of the Kaisariani 200 (Μαυσωλείο)",
+   "main": false,
+   "opt": false,
+   "blurb": "Marble mausoleum in the cemetery's west sector for the prisoners shot at Kaisariani on 1 May 1944.",
+   "when": "Cemetery hours (07:30-19:00).",
+   "nv": true,
+   "q": "Γ΄ Νεκροταφείο, δυτικό τμήμα",
+   "days": null,
+   "k": "exec",
+   "v": "B",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 3
+  },
+  {
+   "id": "resistancemonument",
+   "name": "National Resistance Monument (Μνημείο Εθνικής Αντίστασης)",
+   "main": false,
+   "opt": false,
+   "blurb": "Mid-1980s monument on the cemetery's central square, Remembrance Route stop 35.",
+   "when": "Open (cemetery hours).",
+   "nv": false,
+   "q": "Κεντρική πλατεία, Γ΄ Νεκροταφείο",
+   "days": null,
+   "k": "plaque",
+   "v": "B",
+   "ip": [
+    3,
+    4
+   ],
+   "f": 2
+  },
+  {
+   "id": "aigaleomonument",
+   "name": "Monument to the Executed of Aigaleo (Μνημείο Εκτελεσθέντων Αιγάλεω)",
+   "main": false,
+   "opt": false,
+   "blurb": "2010 monument with a plaque of 27 names above the mass grave of the 29 Sep 1944 massacre.",
+   "when": "Open (cemetery hours).",
+   "nv": false,
+   "q": "Γ΄ Νεκροταφείο, πλευρά Αιγάλεω",
+   "days": null,
+   "k": "exec",
+   "v": "B",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "belogiannisgrave",
+   "name": "Grave of Nikos Belogiannis and Elli Pappa (Τάφος Μπελογιάννη)",
+   "main": true,
+   "opt": false,
+   "blurb": "The grave of the 'man with the carnation', usually covered in flowers.",
+   "when": "Open (cemetery hours).",
+   "nv": false,
+   "q": "Γ΄ Νεκροταφείο",
+   "days": null,
+   "k": "plaque",
+   "v": "B",
+   "ip": [
+    4,
+    4
+   ],
+   "f": 4
+  },
+  {
+   "id": "famineopen",
+   "name": "Famine mass-grave strip, \"Victims of the Occupation\" (Θύματα Κατοχής)",
+   "main": false,
+   "opt": false,
+   "blurb": "A long strip of unnamed graves along the wall, with a marker reading ΘΥΜΑΤΑ ΚΑΤΟΧΗΣ 1941-1944.",
+   "when": "Open (cemetery hours).",
+   "nv": false,
+   "q": "Γ΄ Νεκροταφείο, μονοπάτι προς τα πάνω κατά μήκος του τοίχου",
+   "days": null,
+   "k": "plaque",
+   "v": "B",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "jewishthirdcem",
+   "name": "Jewish section of the Third Cemetery (Εβραϊκό τμήμα)",
+   "main": false,
+   "opt": false,
+   "blurb": "Elaborate older tombs, memorials to Jewish soldiers of the Albanian front and a Greek Holocaust memorial; gate on Kotyoron street.",
+   "when": "Open; check gate hours.",
+   "nv": true,
+   "q": "Οδός Κοτυώρων, Νίκαια",
+   "days": null,
+   "k": "land",
+   "v": "B",
+   "ip": [
+    4,
+    4
+   ],
+   "f": 2
+  },
+  {
+   "id": "armenianhagop",
+   "name": "Armenian church of St Hagop, Kokkinia (Αρμενική εκκλησία Αγίου Ιακώβου)",
+   "main": true,
+   "opt": false,
+   "blurb": "A 1936 stone church with the treasures of St Toros of Gallipoli; ask about the treasury hall next door.",
+   "when": "Open for services; treasury access unverified.",
+   "nv": true,
+   "q": "Κοκκινιά, Νίκαια (οδός δεν δίνεται)",
+   "days": null,
+   "k": "church",
+   "v": "B",
+   "ip": [
+    5,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "lipasmata",
+   "name": "Lipasmata fertiliser works and park, Drapetsona (Λιπάσματα Δραπετσώνας)",
+   "main": true,
+   "opt": false,
+   "blurb": "A tall two-tone chimney, glassworks and concrete silos from the largest industry in the Balkans, beside a park on the shore.",
+   "when": "Park open; ruins partly fenced.",
+   "nv": false,
+   "q": "Ακτή Δραπετσώνας (Προλιμένας), Δραπετσώνα",
+   "days": null,
+   "k": "arch",
+   "v": "A",
+   "ip": [
+    5,
+    5
+   ],
+   "f": 4
+  },
+  {
+   "id": "themistoclestomb",
+   "name": "'Tomb of Themistocles' at Lipasmata (Τύμβος του Θεμιστοκλή)",
+   "main": false,
+   "opt": false,
+   "blurb": "Ancient stones in a pit on the Lipasmata shore plus a 2014 municipal column; the tomb attribution is unproven.",
+   "when": "Visible.",
+   "nv": false,
+   "q": "Παραλία Λιπασμάτων, Δραπετσώνα",
+   "days": null,
+   "k": "relic",
+   "v": "B",
+   "ip": [
+    4,
+    4
+   ],
+   "f": 3
+  },
+  {
+   "id": "drapetsonablocks",
+   "name": "Four abandoned refugee blocks, Drapetsona (Προσφυγικές πολυκατοικίες)",
+   "main": false,
+   "opt": false,
+   "blurb": "Four 1930s apartment blocks closed behind hoardings; read them from the street.",
+   "when": "Abandoned; visible from the street.",
+   "nv": true,
+   "q": "Δραπετσώνα (ακριβής διεύθυνση δεν δίνεται)",
+   "days": null,
+   "k": "arch",
+   "v": "A",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "agiosgeorgiosplant",
+   "name": "Agios Georgios power station, Keratsini (ΗΣ Αγίου Γεωργίου, «Ηλεκτρική»)",
+   "main": true,
+   "opt": false,
+   "blurb": "The turbine halls of the basin's first central power station, where ELAS and workers stopped the Germans blowing it up on 13 Oct 1944.",
+   "when": "Out of use, awaiting reuse; visible from the street.",
+   "nv": true,
+   "q": "Κερατσίνι, ακτή (ΔΕΗ)",
+   "days": null,
+   "k": "arch",
+   "v": "A",
+   "ip": [
+    5,
+    4
+   ],
+   "f": 3
+  },
+  {
+   "id": "daphni",
+   "name": "Daphni Monastery (Μονή Δαφνίου)",
+   "main": true,
+   "opt": false,
+   "blurb": "11th-century Byzantine monastery on the Sacred Way; look up at the stern gold-ground Pantokrator in the dome.",
+   "when": "Irregular, museum hours; check before going.",
+   "nv": true,
+   "q": "Ιερά Οδός, Χαϊδάρι",
+   "days": null,
+   "k": "church",
+   "v": "B",
+   "ip": [
+    5,
+    5
+   ],
+   "f": 5
+  },
+  {
+   "id": "diomidousgarden",
+   "name": "Diomedes Botanic Garden (Βοτανικός Κήπος Διομήδους)",
+   "main": false,
+   "opt": false,
+   "blurb": "A large botanic garden with sections for historical, medicinal and mythological plants.",
+   "when": "Open.",
+   "nv": true,
+   "q": "Ιερά Οδός, Χαϊδάρι",
+   "days": null,
+   "k": "land",
+   "v": "B",
+   "ip": [
+    3,
+    4
+   ],
+   "f": 3
+  },
+  {
+   "id": "chalkor",
+   "name": "Chalkor / Biochalko factory complex (Χαλκόρ, ΒΙΟΧΑΛΚΟ)",
+   "main": false,
+   "opt": false,
+   "blurb": "Interwar Viohalco sheds read from the Piraeus Avenue pavement; most are to be kept in an 'Art District' plan.",
+   "when": "Derelict and part used; under redevelopment.",
+   "nv": true,
+   "q": "Πειραιώς 252, Ταύρος",
+   "days": null,
+   "k": "arch",
+   "v": "A",
+   "ip": [
+    4,
+    5
+   ],
+   "f": 3
+  },
+  {
+   "id": "asfalibrary",
+   "name": "Library of the Athens School of Fine Arts (Βιβλιοθήκη ΑΣΚΤ)",
+   "main": true,
+   "opt": false,
+   "blurb": "The 2017 Antonakakis library in Poros stone, concrete and wood, with small reading rooms and a courtyard with marble tables.",
+   "when": "Mon-Fri to 15:00 or 19:00 (sources differ; ask at the gate).",
+   "nv": false,
+   "q": "Πειραιώς 256, Άγιος Ιωάννης Ρέντης",
+   "days": null,
+   "k": "library",
+   "v": "C",
+   "ip": [
+    5,
+    4
+   ],
+   "f": 2
+  },
+  {
+   "id": "asfacampus",
+   "name": "ASFA campus in the former Sikiarideio textile factory (ΑΣΚΤ, Αίθουσα Κεσσανλής)",
+   "main": false,
+   "opt": false,
+   "blurb": "1925 textile mill turned art school: factory halls as studios, the De Chirico amphitheatre and the Kessanlis exhibition hall.",
+   "when": "Visible; partly open.",
+   "nv": false,
+   "q": "Πειραιώς 256 (είσοδος), Άγιος Ιωάννης Ρέντης",
+   "days": null,
+   "k": "arch",
+   "v": "A",
+   "ip": [
+    4,
+    4
+   ],
+   "f": 3
+  },
+  {
+   "id": "petrouralli",
+   "name": "Nea Kokkinia refugee houses along Petrou Ralli (Προσφυγικά Πέτρου Ράλλη)",
+   "main": false,
+   "opt": false,
+   "blurb": "Low 1920s-30s houses with gardens, many extended; compare house types at Gerovasiou/Grevenon and Bosporou/Mainemenis.",
+   "when": "Visible from the street; inhabited.",
+   "nv": false,
+   "q": "Πέτρου Ράλλη & Ηλιουπόλεως / Γεμελού / Λαοδικείας, Νίκαια",
+   "days": null,
+   "k": "arch",
+   "v": "A",
+   "ip": [
+    4,
+    4
+   ],
+   "f": 2
+  },
+  {
+   "id": "germanika",
+   "name": "\"Germanika\" prefab refugee houses, Nikaia (Γερμανικά)",
+   "main": true,
+   "opt": false,
+   "blurb": "Timber-and-board prefab houses of the German programme; a few survive, one is meant for municipal restoration.",
+   "when": "Some standing; exact houses unknown.",
+   "nv": true,
+   "q": "Συνοικία Γερμανικά / Κρήνη, Νίκαια",
+   "days": null,
+   "k": "arch",
+   "v": "A",
+   "ip": [
+    5,
+    3
+   ],
+   "f": 1
+  },
+  {
+   "id": "tavrosrefugee",
+   "name": "Tavros refugee quarter, Attalias and Panagitsas squares (Προσφυγικός συνοικισμός Ταύρου)",
+   "main": false,
+   "opt": false,
+   "blurb": "Refugee-era street grid around two squares being redesigned; look for first-generation low houses between later blocks.",
+   "when": "Standing; inhabited.",
+   "nv": true,
+   "q": "Πλατεία Αττάλειας & Πλατεία Παναγίτσας, Ταύρος",
+   "days": null,
+   "k": "arch",
+   "v": "A",
+   "ip": [
+    4,
+    4
+   ],
+   "f": 2
+  },
+  {
+   "id": "tavros60s",
+   "name": "Tavros 1960s blocks and the 'Tavros Hole' (Πολυκατοικίες Ταύρου)",
+   "main": false,
+   "opt": false,
+   "blurb": "Ten-storey 1960s slabs that replaced the German-style barracks; a scene location in the film Tungsten.",
+   "when": "Visible from the street.",
+   "nv": true,
+   "q": "Ταύρος (κοντά στον Πειραιώς)",
+   "days": null,
+   "k": "arch",
+   "v": "A",
+   "ip": [
+    4,
+    4
+   ],
+   "f": 2
+  },
+  {
+   "id": "mparoutadiko",
+   "name": "Gunpowder-factory park, Egaleo (Μπαρουτάδικο, ΠΥΡΚΑΛ)",
+   "main": true,
+   "opt": false,
+   "blurb": "Park on the old Hellenic Gunpowder Factory grounds, with one surviving chimney and the Alexis Minotis open theatre.",
+   "when": "Open park; chimney visible.",
+   "nv": false,
+   "q": "Ιερά Οδός, Αιγάλεω (πλευρά Άνω Λιούμι)",
+   "days": null,
+   "k": "arch",
+   "v": "A",
+   "ip": [
+    5,
+    5
+   ],
+   "f": 3
+  },
+  {
+   "id": "skaramanga",
+   "name": "Skaramanga shipyards (Ναυπηγεία Σκαραμαγκά)",
+   "main": false,
+   "opt": false,
+   "blurb": "A working yard seen from the coast road or the sea: cranes and hulls.",
+   "when": "Active yard; exterior only.",
+   "nv": false,
+   "q": "Σκαραμαγκάς, Χαϊδάρι",
+   "days": null,
+   "k": "arch",
+   "v": "A",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 3
+  },
+  {
+   "id": "perama",
+   "name": "Perama ship-repair zone (Ναυπηγοεπισκευαστική ζώνη Περάματος)",
+   "main": false,
+   "opt": false,
+   "blurb": "A waterfront walk between ship-repair yards; look for the sites of two explosions.",
+   "when": "Working and derelict mix.",
+   "nv": true,
+   "q": "Παραλία Περάματος",
+   "days": null,
+   "k": "arch",
+   "v": "A",
+   "ip": [
+    4,
+    4
+   ],
+   "f": 2
+  },
+  {
+   "id": "korydallosprison",
+   "name": "Korydallos Prison (Φυλακές Κορυδαλλού)",
+   "main": true,
+   "opt": false,
+   "blurb": "Outer walls only; there is no access. An Argo ship mural by the psychiatric wing appears in one photo essay.",
+   "when": "Closed; walls visible from the street.",
+   "nv": true,
+   "q": "Κορυδαλλός",
+   "days": null,
+   "k": "arch",
+   "v": "B",
+   "ip": [
+    3,
+    3
+   ],
+   "f": 4
+  },
+  {
+   "id": "anargyroidepot",
+   "name": "Old OSE depot and station, Agioi Anargyroi (Αμαξοστάσιο ΟΣΕ Αγίων Αναργύρων)",
+   "main": true,
+   "opt": false,
+   "blurb": "75,000 m2 of abandoned rail depot beside Tritsis Park, with old vehicles and wagons.",
+   "when": "Ruin.",
+   "nv": true,
+   "q": "Αγίων Αναργύρων, δίπλα στο Πάρκο Τρίτση",
+   "days": null,
+   "k": "arch",
+   "v": "A",
+   "ip": [
+    5,
+    4
+   ],
+   "f": 1
+  },
+  {
+   "id": "peristeriboxing",
+   "name": "Peristeri Olympic Boxing Hall (Ολυμπιακή Αίθουσα Πυγμαχίας)",
+   "main": false,
+   "opt": false,
+   "blurb": "A 2004 hall looted after the Games and rebuilt with the stands removed.",
+   "when": "Closed most of the time.",
+   "nv": true,
+   "q": "Περιστέρι",
+   "days": null,
+   "k": "arch",
+   "v": "A",
+   "ip": [
+    3,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "informaticsmuseum",
+   "name": "Hellenic Informatics Museum (Ελληνικό Μουσείο Πληροφορικής)",
+   "main": false,
+   "opt": false,
+   "blurb": "Over 250 computers and about 4,000 IT objects in Egaleo.",
+   "when": "Open; hours to check.",
+   "nv": true,
+   "q": "Παράλληλος Λεωφ. Κηφισού 58, Αιγάλεω",
+   "days": null,
+   "k": "museum",
+   "v": "B",
+   "ip": [
+    3,
+    3
+   ],
+   "f": 2
+  }
+ ],
+ "guide": {
+  "mandrakokkinias": {
+   "t": "Mandra of the Kokkinia Blockade (Μάντρα του Μπλόκου)",
+   "l": "main stop",
+   "p": [
+    "You enter through the old gate and the preserved wooden door the fighters were led through. Inside is the loom room of the former carpet factory, with bullet marks still on the walls. There are busts of Velouchiotis and Sarafis and sculptures by Michalis Kassis and Michalis Papadakis, plus photographs, names and wartime German arms. This is the exact place, not a monument beside it, which is why it is worth the trip.",
+    "On 17 August 1944 German troops and the Evzone battalions went into Kokkinia and held all men aged 15 to 60 in Osia Xeni square. Acting on information from masked informers, they shot 72 men and 3 women at the carpet-factory wall. Other sources say 78; some give 315 for the whole Blockade. The 72+3 figure is the one athensattica and cultureisathens use. The Fifth Police Station took 72 bodies to the Third Cemetery. Thousands of the men were sent to the Chaidari camp, and about 1,200 went on to camps abroad; 335 did not return (cultureisathens).",
+    "This was the second big action there. An earlier blockade and battle on 4-8 March 1944 also hit the neighbourhood, including its Armenian residents. A third blood-letting came on 24 September 1944 at the church in the square (see Osia Xeni). athensattica puts the total dead of the Blockade across all parts of Kokkinia at over 200, not counting deportees.",
+    "Practical: visits are short and by schedule, so check before going; groups can phone ahead (+30 210 492 2587, per athensattica). Guided visits reportedly run about two hours and include survivor testimony. Dispute on location: athensattica gives Ilioupoleos 102A; bonflaneur places the Mandra near Osia Xeni square (Kyprou and Theiron), about 150 m away. The memorial inscription was reportedly swapped under a junta-era mayor and reinstated after 1974 (leads only; unverified)."
+   ],
+   "s": "athensattica.com; cultureisathens.gr (Remembrance Route); Wikipedia: Executions of Kokkinia; bonflaneur.com; alfavita.gr. Pin approximate: two sources disagree on the address."
+  },
+  "osiaxeni": {
+   "t": "Osia Xeni Square and the Zongolopoulos monument (Πλατεία Οσίας Ξένης)",
+   "l": "minor stop",
+   "p": [
+    "A public square in Nikaia with a church and, on it, the monument 'The Dead' of Kokkinia by Giorgos Zongolopoulos. It is an expressionist figure group, described in the leads as a Nike holding a victim. A 1968 plaque nearby has contested wording. The carpet-factory wall is next door, so it fits with the Mandra.",
+    "On 17 August 1944 this square was where the men of Kokkinia were held before the executions. The monument dates from 1956-57 and is one of the first postwar memorials; postwar governments opposed it (bonflaneur, alfavita). On 24 September 1944 Germans fired on the memorial service at the church; 8 were killed (cultureisathens lists the attack, the count is from the register).",
+    "Open at all times. Plaque wording details and the exact sculpture description are from the leads and not checked against a second source."
+   ],
+   "s": "cultureisathens.gr (Remembrance Route); bonflaneur.com; alfavita.gr; protothema.gr; in.gr. Pin approximate."
+  },
+  "thirdcemetery": {
+   "t": "Third Cemetery of Athens, Nikaia (Γ΄ Νεκροταφείο)",
+   "l": "main stop",
+   "p": [
+    "A large walled cemetery that you walk like a museum. The Remembrance Route has about 50 stops for 1940-44 and starts at the central square with the National Resistance monument. Work uphill along the wall. The graves of the period are marked in groups, not each one with an address, so the route map is the thing to carry.",
+    "It opened in May 1939 on the former Mercati estate and holds about 35,000 burials. In the Occupation it took the famine mass graves and the victims of executions, including Italian ones on the grounds. Today it has Jewish, military, German (moved), Catholic and Italian sections. Individual 1940-44 graves were mostly temporary, so many of the stops are collective.",
+    "The five separate stops in this file (Resistance monument, Kaisariani mausoleum, Aigaleo monument, Belogiannis, famine strip, Jewish section) all sit inside it. Do them in one visit.",
+    "Status: the municipality has floated rezoning part of it for sports or green space (in.gr, 2025). Hours are from cultureisathens; check before going."
+   ],
+   "s": "cultureisathens.gr (Remembrance Route); significantcemeteries.org; militarytourism.warmuseum.gr; in.gr."
+  },
+  "kaisarianimausoleum": {
+   "t": "Mausoleum of the Kaisariani 200 (Μαυσωλείο)",
+   "l": "minor stop",
+   "p": [
+    "A marble mausoleum in the west part of the Third Cemetery. The original 200 graves were laid out in 8 rows of 25 in the north-west sector, and the remains were later gathered here.",
+    "After the execution of 200 communist prisoners at Kaisariani on 1 May 1944, they were buried in individual graves. The mausoleum also honours those executed at Kokkinia. The exact date of the move and the mausoleum's date were not in the sources; the position of the mausoleum is 'probable', not pinned.",
+    "Hours are the cemetery's. Ask at the entrance or follow the Remembrance Route markers."
+   ],
+   "s": "cultureisathens.gr (the execution); thisisathens.org; significantcemeteries.org. Map pin approximate."
+  },
+  "resistancemonument": {
+   "t": "National Resistance Monument (Μνημείο Εθνικής Αντίστασης)",
+   "l": "plaque",
+   "p": [
+    "A monument on the central square of the Third Cemetery, among the 1940-44 resistance graves. The register dates it to the mid-1980s and calls it the only one of its kind in the city. It is stop 35 on the Remembrance Route and the best place to start the walk."
+   ],
+   "s": "significantcemeteries.org; cultureisathens.gr (Remembrance Route). Map pin approximate."
+  },
+  "aigaleomonument": {
+   "t": "Monument to the Executed of Aigaleo (Μνημείο Εκτελεσθέντων Αιγάλεω)",
+   "l": "minor stop",
+   "p": [
+    "A 2010 monument with a plaque listing 27 names, over the mass grave of the dead of Egaleo's 29 September 1944 massacre. Find it on the Egaleo side of the cemetery.",
+    "After an incident on the old Kavala road, Germans killed 95 people in the Agios Georgios quarter of Egaleo; 11 were never identified. 27 lie in this grave. The first 36 victims were buried in the courtyard of Ag. Spyridon at the old Powder Factory and moved here in 1945. About 120 houses were burned (cultureisathens; Wikipedia: Egaleo).",
+    "The Powder Factory church is now in the park at Mparoutadiko, so the two stops connect."
+   ],
+   "s": "cultureisathens.gr; Wikipedia: Egaleo. Map pin approximate."
+  },
+  "belogiannisgrave": {
+   "t": "Grave of Nikos Belogiannis and Elli Pappa (Τάφος Μπελογιάννη)",
+   "l": "main stop",
+   "p": [
+    "A flower-covered grave in the Third Cemetery. Nikos Belogiannis was the communist leader executed in 1952 and known as the 'man with the carnation'. He is buried here with Elli Pappa.",
+    "The register gives only these facts (significantcemeteries.org). From general knowledge, unverified here: his 1952 trial and execution caused protests abroad, and Picasso's drawing and Ritsos poems are tied to the carnation image. Check these before quoting.",
+    "There is no sign number in the sources; ask at the gate or look for the flowers on the Remembrance Route. Hours are the cemetery's."
+   ],
+   "s": "significantcemeteries.org; general knowledge flagged unverified. Map pin approximate."
+  },
+  "famineopen": {
+   "t": "Famine mass-grave strip, \"Victims of the Occupation\" (Θύματα Κατοχής)",
+   "l": "plaque",
+   "p": [
+    "A long strip of anonymous graves on the uphill path along the wall, with a marker reading ΘΥΜΑΤΑ ΚΑΤΟΧΗΣ 1941-1944. These are victims of the 1941-42 famine, cold and disease, buried unnamed through the first Occupation winter. There is nothing to read but the marker; the length of the strip is the point."
+   ],
+   "s": "thisisathens.org; significantcemeteries.org. Map pin approximate."
+  },
+  "jewishthirdcem": {
+   "t": "Jewish section of the Third Cemetery (Εβραϊκό τμήμα)",
+   "l": "minor stop",
+   "p": [
+    "A separate walled section with its own entrance on Kotyoron street. The register describes elaborate late 19th and early 20th century tombs, memorials to Jewish soldiers who fell on the Albanian front, and a Greek Holocaust memorial. Holocaust victims are buried here.",
+    "The section was created in 1943 (ESJF survey). The tombs from before 1943 presumably moved from older ground; that is a guess, not in the sources. Pin approximate. Gate hours are unconfirmed, so go in the morning and ask."
+   ],
+   "s": "esjf-cemeteries.org survey; in.gr (2025). Map pin approximate."
+  },
+  "armenianhagop": {
+   "t": "Armenian church of St Hagop, Kokkinia (Αρμενική εκκλησία Αγίου Ιακώβου)",
+   "l": "main stop",
+   "p": [
+    "A stone church that replaced a wood-and-tin refugee church. Ask about the treasury hall next door: the register mentions an 1805 silver-bound Bible and a reliquary on display. Part of the collection is in use, the rest in cases.",
+    "The church was built in 1936. It keeps the treasures of St Toros of Gallipoli, whose church was destroyed in 1915 (houshamadyan); how they reached Greece is not in the source.",
+    "Kokkinia was an Armenian refugee district, and the Blockade of March 1944 hit Armenian residents too. The register gives no street address, so locate it on a map.",
+    "Treasury access is unverified. Go on a service day or phone the parish."
+   ],
+   "s": "houshamadyan.org (St Toros treasures); cultureisathens.gr. Map pin approximate."
+  },
+  "lipasmata": {
+   "t": "Lipasmata fertiliser works and park, Drapetsona (Λιπάσματα Δραπετσώνας)",
+   "l": "main stop",
+   "p": [
+    "You see a tall two-tone chimney, which ships entering Piraeus see first, plus the glassworks, concrete silos and an electricity building. A park runs beside it, and parts of the ruins are fenced.",
+    "The plant ran from 1910 to 1999, first under Kanellopoulos and then Bodosakis, and was called the largest industry in the Balkans. It had 4,000 workers in 1936. Greek sources say most of the buildings were demolished in 2003, the year the site was listed, and the glassworks (closed 1992) is the only saved building.",
+    "After 1999 the area was left for redevelopment, and the Council of State (ΣτΕ) froze it, so no plan has been carried out. The 'Tomb of Themistocles' is on the shore here, so combine the two.",
+    "Treat the park as open and the ruins as look-only. Details of what is fenced vary by source."
+   ],
+   "s": "skai.gr; athensvoice.gr; visitgreece.gr; travel.gr; lifo.gr."
+  },
+  "themistoclestomb": {
+   "t": "'Tomb of Themistocles' at Lipasmata (Τύμβος του Θεμιστοκλή)",
+   "l": "minor stop",
+   "p": [
+    "A hole with ancient stones on the beach, and inside the old plant grounds a 2014 municipal memorial column. There is a café and walking park beside it.",
+    "The claim is that this is the tomb of Themistocles, the Athenian general of Salamis. It is disputed. A rival tomb site is at Peiraiki, and nothing here has been excavated. Treat it as unproven.",
+    "No hours; it is outdoors."
+   ],
+   "s": "cnn.gr. Map pin approximate. Disputed attribution."
+  },
+  "drapetsonablocks": {
+   "t": "Four abandoned refugee blocks, Drapetsona (Προσφυγικές πολυκατοικίες)",
+   "l": "minor stop",
+   "p": [
+    "Four 1930s apartment blocks closed behind hoardings. You can only read them from the street. They are third-generation refugee housing with no named architect.",
+    "They were red-tagged after the 1999 earthquake. A mayor proposed guesthouses or artist and student use (Vice). The register has no street address, so the exact blocks have to be found on site.",
+    "Do not enter. Status and plans are from Vice, so check for recent news."
+   ],
+   "s": "vice.com/el. Map pin approximate; address not given."
+  },
+  "agiosgeorgiosplant": {
+   "t": "Agios Georgios power station, Keratsini (ΗΣ Αγίου Γεωργίου, «Ηλεκτρική»)",
+   "l": "main stop",
+   "p": [
+    "The turbine halls stand on the Keratsini shore. The plant is out of use, so you look from the street.",
+    "It was built in 1926 and in service from 1929, and was the central station of the Athens-Piraeus basin. On 13 October 1944 ELAS fighters and armed workers stopped the retreating Germans from blowing it up. This is called the Battle of the Electric (parapolitika). A memorial on the site is not verified.",
+    "PPC (the state utility) has plans to turn it into a cultural and innovation cluster (in.gr, 2022). Nothing is confirmed as opened in 2026.",
+    "The Keratsini shoreline and the Perama yards are nearby."
+   ],
+   "s": "in.gr (English edition, 2022); parapolitika.gr. Map pin approximate."
+  },
+  "daphni": {
+   "t": "Daphni Monastery (Μονή Δαφνίου)",
+   "l": "main stop",
+   "p": [
+    "Look up at the dome. The Pantokrator there is stern, on a gold ground, and the mosaic cycle is the reason to come. It is a UNESCO World Heritage site.",
+    "The monastery is 11th century and sits on the Sacred Way, the old road to Eleusis, by the Poikilo mountain. The sources checked for this file say only that, and that opening hours are erratic.",
+    "General knowledge, unverified here: it closed after the 1999 earthquake for a long restoration and has reopened only in part. Check the Ministry of Culture page the same week.",
+    "It is a few minutes from the Diomedes garden."
+   ],
+   "s": "Wikipedia: Haidari; thecrazytourist.com; komoot.com. General knowledge flagged unverified."
+  },
+  "diomidousgarden": {
+   "t": "Diomedes Botanic Garden (Βοτανικός Κήπος Διομήδους)",
+   "l": "minor stop",
+   "p": [
+    "A large garden with themed sections: historical, medicinal and mythological plants. Walk it as a break from the avenue and the monastery.",
+    "It belongs to the University of Athens (a fact from the register, not from a source). Opening hours and entry rules are not in the sources, so check them."
+   ],
+   "s": "thecrazytourist.com; Wikipedia: Haidari."
+  },
+  "chalkor": {
+   "t": "Chalkor / Biochalko factory complex (Χαλκόρ, ΒΙΟΧΑΛΚΟ)",
+   "l": "minor stop",
+   "p": [
+    "You read the interwar factory sheds from the avenue pavement. The plot is about 70-72 stremmata (sources differ) and most of the sheds are to be kept.",
+    "It was a Viohalco plant. Noval Property plans an 'Art District' over 222 stremmata, with a hotel facing the avenue. A permit was expected at the end of 2024 and completion around mid-2027. A Presidential Decree on uses is pending (powergame, to Vima).",
+    "Plans change, so what stands in 2026 may be fenced or under works. Chalkor may be the same plant a source calls the 'first plant' at Tavros; that merge was not confirmed."
+   ],
+   "s": "powergame.gr; tovima.gr. Map pin approximate."
+  },
+  "asfalibrary": {
+   "t": "Library of the Athens School of Fine Arts (Βιβλιοθήκη ΑΣΚΤ)",
+   "l": "main stop",
+   "p": [
+    "A low building in Poros stone, concrete and wood, with scattered small reading rooms and a courtyard with marble tables. It is by Suzana and Dimitris Antonakakis and about 4,700 m2.",
+    "It opened in 2017. Anyone can enter and read, but only the academic community can borrow. It holds the school's archive from 1867 to 1975 (athensvoice).",
+    "It sits inside the ASFA campus on Piraeus Avenue, so combine it with the factory halls. Hours differ between sources: ask at the gate before you plan around them.",
+    "The Antonakakis pair are major names in Greek modernist architecture (general knowledge)."
+   ],
+   "s": "athensvoice.gr; iefimerida.gr."
+  },
+  "asfacampus": {
+   "t": "ASFA campus in the former Sikiarideio textile factory (ΑΣΚΤ, Αίθουσα Κεσσανλής)",
+   "l": "minor stop",
+   "p": [
+    "Factory halls turned studios, with a De Chirico amphitheatre and the Kessanlis exhibition hall. A theatre and a cinema are on site too.",
+    "It began as the Hellenic Textiles S.A. mill, 'Sikiarideio', in 1925. The School of Fine Arts moved in during 1992-97 (asfa.gr).",
+    "Piraeus 260 and Hellenic Cosmos are neighbours on the avenue. Access beyond the gate is unconfirmed."
+   ],
+   "s": "asfa.gr; mdpi.com."
+  },
+  "petrouralli": {
+   "t": "Nea Kokkinia refugee houses along Petrou Ralli (Προσφυγικά Πέτρου Ράλλη)",
+   "l": "minor stop",
+   "p": [
+    "Low one- and two-storey houses from the 1920s and 30s, with gardens, many extended. Compare the house types at Gerovasiou and Grevenon, and at Bosporou and Mainemenis.",
+    "The settlement was founded after 1922 as Nea Kokkinia. About 1,200 refugee properties stood there; only 31% of the 1928 houses survive (Hirschon-Philippaki survey, per bonflaneur). The suggested walk starts at the Nikaia garden theatre.",
+    "People live there, so look from the pavement."
+   ],
+   "s": "bonflaneur.com; in.gr; pontosnews.gr."
+  },
+  "germanika": {
+   "t": "\"Germanika\" prefab refugee houses, Nikaia (Γερμανικά)",
+   "l": "main stop",
+   "p": [
+    "These are timber-and-board prefab houses built under a German programme for refugees. Hunt for the few survivors in the Germanika and Krini quarters. The register does not give house addresses.",
+    "The municipality wants to restore one house in Germanika and one in Krini (pontosnews, efsyn). Which houses is not verified.",
+    "Expect a search, not a sight. Do it as part of the Petrou Ralli walk."
+   ],
+   "s": "pontosnews.gr; efsyn.gr. Map pin approximate; no addresses."
+  },
+  "tavrosrefugee": {
+   "t": "Tavros refugee quarter, Attalias and Panagitsas squares (Προσφυγικός συνοικισμός Ταύρου)",
+   "l": "minor stop",
+   "p": [
+    "A refugee-era street grid around two squares, Attalias and Panagitsas. Look for the first-generation low houses between the later blocks.",
+    "A EUR 4.8m renewal of the Moschato-Tavros refugee quarter is redesigning both squares (skai.gr). What is finished in 2026 is not known, so there may be works.",
+    "Residents live there; look from the pavement."
+   ],
+   "s": "skai.gr. Map pin approximate."
+  },
+  "tavros60s": {
+   "t": "Tavros 1960s blocks and the 'Tavros Hole' (Πολυκατοικίες Ταύρου)",
+   "l": "minor stop",
+   "p": [
+    "Ten-storey 1960s slabs, workers' blocks, that replaced the German-style barracks. They are visible from the street.",
+    "Vice (2014) says the blocks survive. Georgopoulos's 2011 blackout film Tungsten shot its 'Tavros Hole' scene at these blocks (athensvoice).",
+    "Exact block not stated; the pin is approximate."
+   ],
+   "s": "vice.com/el; athensvoice.gr. Map pin approximate."
+  },
+  "mparoutadiko": {
+   "t": "Gunpowder-factory park, Egaleo (Μπαρουτάδικο, ΠΥΡΚΑΛ)",
+   "l": "main stop",
+   "p": [
+    "One surviving factory chimney stands in the park, and the Alexis Minotis open theatre is among the old grounds. It is next to the University of West Attica campus.",
+    "The Hellenic Gunpowder Factory was founded in 1874 and became Pyrkal from 1908, Greece's first modern arms maker. The church of Ag. Spyridon in the grounds held the executed of September 1944 (see the Aigaleo monument).",
+    "A local legend says there are sealed tunnels under the site. It is unverified.",
+    "The park is open; use the Ieras Odos (Sacred Way) side."
+   ],
+   "s": "athensvoice.gr; lifo.gr; Wikipedia: Egaleo. Map pin approximate."
+  },
+  "skaramanga": {
+   "t": "Skaramanga shipyards (Ναυπηγεία Σκαραμαγκά)",
+   "l": "minor stop",
+   "p": [
+    "You see cranes and hulls from the coast road or from the sea. It is a working yard, so no entry.",
+    "Niarchos created the yard in the 1960s. The state bought it in 1985 for $14m, and the Triaina union under Kontakis ran it. Prokopiou bought it in 2021 for EUR 62m (in.gr).",
+    "There is no public access. The pin is approximate."
+   ],
+   "s": "in.gr (English edition, 2021). Map pin approximate."
+  },
+  "perama": {
+   "t": "Perama ship-repair zone (Ναυπηγοεπισκευαστική ζώνη Περάματος)",
+   "l": "minor stop",
+   "p": [
+    "Walk the waterfront between the yards and look for the sites of two explosions. It is a mix of working and derelict yards.",
+    "The first yards opened in 1928, and over 5,000 people worked there until 2009. In 1987 the tanker Anangel Greatness exploded, killing 16. In 2008 the Fremsip Gas exploded, killing 8 (tovima).",
+    "Some yards are being revived for yachts and ferries (in.gr, 2021). Fences vary, so stay on public ground."
+   ],
+   "s": "tovima.gr; in.gr (English edition, 2021). Map pin approximate."
+  },
+  "korydallosprison": {
+   "t": "Korydallos Prison (Φυλακές Κορυδαλλού)",
+   "l": "main stop",
+   "p": [
+    "You see the walls and nothing more. The prison is a large walled site with no public access. The photo essay in lifo.gr mentions an Argo ship mural by the psychiatric wing; whether it can be seen from outside is not confirmed.",
+    "skai.gr reports that Athens prisons are to move out to Aspropyrgos, which may change the site.",
+    "The political-prisoner history is from general knowledge, unverified here. It has held communists and, after 1974, junta figures; check before you quote any of it."
+   ],
+   "s": "lifo.gr; skai.gr. General knowledge flagged unverified. Map pin approximate."
+  },
+  "anargyroidepot": {
+   "t": "Old OSE depot and station, Agioi Anargyroi (Αμαξοστάσιο ΟΣΕ Αγίων Αναργύρων)",
+   "l": "main stop",
+   "p": [
+    "A large abandoned depot beside Tritsis Park. The area is about 75,000 m2, with scrap, old vehicles and wagons that have been used as shelter.",
+    "The station opened in 1884. It was the junction of the Piraeus-Patras and Lavrion lines until closure in 2007. An archetype.gr article discusses an urban regeneration plan.",
+    "Whether it can be entered is not stated. Look from the park edge and do not climb in."
+   ],
+   "s": "archetype.gr. Map pin approximate."
+  },
+  "peristeriboxing": {
+   "t": "Peristeri Olympic Boxing Hall (Ολυμπιακή Αίθουσα Πυγμαχίας)",
+   "l": "minor stop",
+   "p": [
+    "A 2004 Olympic hall, looted after the Games and then rebuilt with the stands removed.",
+    "It is partly reused for lower-division basketball and events, and closed most of the time (tovima, 2024). The street address is not in the sources."
+   ],
+   "s": "tovima.gr (2024). Map pin approximate."
+  },
+  "informaticsmuseum": {
+   "t": "Hellenic Informatics Museum (Ελληνικό Μουσείο Πληροφορικής)",
+   "l": "minor stop",
+   "p": [
+    "A science-heritage museum with more than 250 computers and about 4,000 IT objects.",
+    "Check hours before going; the source is a general Egaleo article and does not give them."
+   ],
+   "s": "athensvoice.gr."
+  }
+ },
+ "offmap": [],
+ "offguide": {}
+}

@@ -1,0 +1,948 @@
+{
+ "sights": [
+  {
+   "id": "kaisariani-monastery",
+   "name": "Kaisariani Monastery",
+   "main": true,
+   "opt": false,
+   "blurb": "An 11th-century monastery on Hymettus: four ancient marble columns under the dome, a ram's-head spout outside, an old bathhouse turned olive press.",
+   "when": "Open; check current visiting hours.",
+   "nv": true,
+   "q": "Μονή Καισαριανής, Kaisariani, Athens",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    5,
+    4
+   ],
+   "f": 3
+  },
+  {
+   "id": "kaisariani-basilica",
+   "name": "Frankish ruin and early Christian basilica",
+   "main": false,
+   "opt": false,
+   "blurb": "A ruined Frankish church and an early Christian basilica footprint, a short climb above the monastery.",
+   "when": "Open trail, always accessible.",
+   "nv": false,
+   "q": "Trail just above Kaisariani Monastery, Hymettus",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "kaisariani-quarries",
+   "name": "Ancient quarries above Kaisariani",
+   "main": false,
+   "opt": false,
+   "blurb": "The Hymettian marble quarry zone: the big Kakorema cut and the rock face called the Ship, now a climbing crag.",
+   "when": "Open trail.",
+   "nv": false,
+   "q": "Hymettus above Kaisariani Monastery",
+   "days": null,
+   "k": "core",
+   "v": "A",
+   "ip": [
+    4,
+    4
+   ],
+   "f": 2
+  },
+  {
+   "id": "drakospita",
+   "name": "Hymettus dragon houses",
+   "main": true,
+   "opt": false,
+   "blurb": "Hellenistic round stone huts of quarrymen, roofed in stone; the best has a threshold and a bench.",
+   "when": "On foot, always accessible; location by trail.",
+   "nv": true,
+   "q": "Below the Hymettus quarries, above Ag. Georgios Koutalas",
+   "days": null,
+   "k": "core",
+   "v": "A",
+   "ip": [
+    5,
+    3
+   ],
+   "f": 1
+  },
+  {
+   "id": "kaisariani-range",
+   "name": "Kaisariani Shooting Range",
+   "main": true,
+   "opt": false,
+   "blurb": "Where the Germans shot 200 communist prisoners on 1 May 1944; memorial wall at the firing point and a small museum.",
+   "when": "Memorial open; museum limited hours (check).",
+   "nv": true,
+   "q": "Σκοπευτήριο Καισαριανής, Εθνικής Αντιστάσεως, Kaisariani",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    5,
+    4
+   ],
+   "f": 4
+  },
+  {
+   "id": "charama",
+   "name": "Charama, Tsitsanis rebetiko club",
+   "main": true,
+   "opt": false,
+   "blurb": "The former rebetiko club where Vassilis Tsitsanis played for about 15 years, beside the Range wall; closed.",
+   "when": "Closed, awaiting restoration.",
+   "nv": true,
+   "q": "Edge of the Shooting Range, Kaisariani",
+   "days": null,
+   "k": "core",
+   "v": "C",
+   "ip": [
+    5,
+    3
+   ],
+   "f": 3
+  },
+  {
+   "id": "kaisariani-refugee",
+   "name": "Kaisariani refugee settlement",
+   "main": true,
+   "opt": false,
+   "blurb": "Refugee housing built from 1922: two-storey second-generation houses and 1930s blocks around the central square.",
+   "when": "Always visible from the street.",
+   "nv": false,
+   "q": "Kaisariani centre, square with Dormition church",
+   "days": null,
+   "k": "core",
+   "v": "A",
+   "ip": [
+    5,
+    4
+   ],
+   "f": 2
+  },
+  {
+   "id": "dekemvriana-vrioulon",
+   "name": "Dekemvriana bullet holes, Vrioulon and Fokeas",
+   "main": false,
+   "opt": false,
+   "blurb": "Bullet holes in facades at a crossing, from the fighting of December 1944.",
+   "when": "Always visible from the street.",
+   "nv": false,
+   "q": "Vrioulon & Fokeas junction, Kaisariani",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 1
+  },
+  {
+   "id": "vyronas-refugee",
+   "name": "Vyronas refugee settlements",
+   "main": false,
+   "opt": false,
+   "blurb": "1920s refugee blocks and a street grid, plus satellite quarters named after Asia Minor towns.",
+   "when": "Always visible from the street.",
+   "nv": false,
+   "q": "Vyronas centre",
+   "days": null,
+   "k": "core",
+   "v": "A",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "st-lazarus-vyronas",
+   "name": "St Lazarus church, Vyronas",
+   "main": false,
+   "opt": false,
+   "blurb": "The first refugee church of Vyronas; the square beside it is where a young man was shot in the 1944 blockade.",
+   "when": "Open; church hours vary.",
+   "nv": true,
+   "q": "Πλατεία Αγίου Λαζάρου, Vyronas",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    3,
+    2
+   ],
+   "f": 2
+  },
+  {
+   "id": "vyronas-smyrnis10",
+   "name": "Smyrnis 10 execution wall, Vyronas",
+   "main": false,
+   "opt": false,
+   "blurb": "A wall at Smyrnis 10 where, according to one witness account, men were shot in the Blockade of Vyronas, 7 August 1944.",
+   "when": "Visible from the street; bullet holes not verified.",
+   "nv": true,
+   "q": "Σμύρνης 10, Βύρωνας",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    4,
+    2
+   ],
+   "f": 1
+  },
+  {
+   "id": "vrachon-theatres",
+   "name": "Vrachon theatres, Ergani quarry",
+   "main": true,
+   "opt": false,
+   "blurb": "Two open-air theatres inside an old quarry, with raw rock faces behind the stage; Kopana hill is next door.",
+   "when": "Open in summer for Vyronas Festival events.",
+   "nv": true,
+   "q": "Vyronas, Αγ. Σοφίας / Υμηττού",
+   "days": null,
+   "k": "core",
+   "v": "A",
+   "ip": [
+    5,
+    4
+   ],
+   "f": 3
+  },
+  {
+   "id": "goudi-barracks",
+   "name": "Goudi barracks site",
+   "main": true,
+   "opt": false,
+   "blurb": "Barracks gone; a park where the 1909 coup began, where the Six were shot on 15 Nov 1922, and where tanks left on 21 Apr 1967.",
+   "when": "Park open.",
+   "nv": false,
+   "q": "Goudi Park, Λ. Κανελλοπούλου",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    5,
+    2
+   ],
+   "f": 3
+  },
+  {
+   "id": "goudi-olympic",
+   "name": "Goudi Olympic Complex",
+   "main": false,
+   "opt": false,
+   "blurb": "2004 modern pentathlon venues on old barracks land; the Badminton Theatre next door burned and was demolished 2024-25.",
+   "when": "Partly used.",
+   "nv": true,
+   "q": "Goudi, Olympic Complex",
+   "days": null,
+   "k": "core",
+   "v": "A",
+   "ip": [
+    3,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "army-park",
+   "name": "Park of the Hellenic Army",
+   "main": false,
+   "opt": false,
+   "blurb": "Open-air museum of guns, vehicles and aircraft in a 152-acre park, with sculptures.",
+   "when": "Open; check hours.",
+   "nv": true,
+   "q": "Λ. Π. Κανελλοπούλου, Goudi",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    4,
+    4
+   ],
+   "f": 2
+  },
+  {
+   "id": "sotiria-sanatorium",
+   "name": "Sotiria sanatorium, 1913 pavilion",
+   "main": false,
+   "opt": false,
+   "blurb": "A chalet-style 1913 pavilion with an overhanging wooden roof, in a working hospital.",
+   "when": "Working hospital grounds; access limited.",
+   "nv": true,
+   "q": "Λ. Μεσογείων, Sotiria hospital, Ampelokipoi",
+   "days": null,
+   "k": "core",
+   "v": "A",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 3
+  },
+  {
+   "id": "papagou-suburb",
+   "name": "Papagou garden suburb",
+   "main": false,
+   "opt": false,
+   "blurb": "Streets of 1950s-80s houses and low blocks with gardens, framed by the Pentagon on Mesogeion.",
+   "when": "Always visible from the street.",
+   "nv": false,
+   "q": "Papagou, Mesogeion Ave to Anastaseos",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "grove-six",
+   "name": "Grove of the Six",
+   "main": true,
+   "opt": false,
+   "blurb": "Six marble plaques under six pines, with a small chapel of 1930.",
+   "when": "Open.",
+   "nv": false,
+   "q": "Αναστάσεως / Κορυτσάς, Papagou",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    5,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "holy-cross-papagou",
+   "name": "Holy Cross church, Papagou",
+   "main": false,
+   "opt": false,
+   "blurb": "A curved, non-traditional church shell modelled on Niemeyer's St Francis at Pampulha.",
+   "when": "Open; hours vary.",
+   "nv": true,
+   "q": "Papagou",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 1
+  },
+  {
+   "id": "st-john-theologos-papagou",
+   "name": "St John Theologos monastery, Papagou",
+   "main": false,
+   "opt": false,
+   "blurb": "A 12th-century Byzantine monastery above the suburb, a women's community.",
+   "when": "Open; check visiting hours.",
+   "nv": true,
+   "q": "Ano Papagou, by Papagou cemetery",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    3,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "kynigos-monastery",
+   "name": "St John Kynigos monastery",
+   "main": true,
+   "opt": false,
+   "blurb": "A 12th-13th-century monastery: a colonette with curses on plunderers in the south courtyard, dome on two monolithic Ionic columns.",
+   "when": "Open (convent); check hours.",
+   "nv": true,
+   "q": "Γραβιάς, Agia Paraskevi",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    5,
+    5
+   ],
+   "f": 3
+  },
+  {
+   "id": "demokritos",
+   "name": "NCSR Demokritos reactor campus",
+   "main": true,
+   "opt": false,
+   "blurb": "Greece's only nuclear reactor, from 1961, seen from the fence; the campus is restricted.",
+   "when": "Campus restricted; visits by arrangement.",
+   "nv": true,
+   "q": "Patriarchou Grigoriou & Neapoleos, Agia Paraskevi",
+   "days": null,
+   "k": "core",
+   "v": "A",
+   "ip": [
+    5,
+    2
+   ],
+   "f": 3
+  },
+  {
+   "id": "american-college",
+   "name": "American College of Greece",
+   "main": false,
+   "opt": false,
+   "blurb": "A campus designed by Konstantinos Doxiadis, seen from the road.",
+   "when": "Campus; look from the road.",
+   "nv": true,
+   "q": "Gravias, Agia Paraskevi",
+   "days": null,
+   "k": "core",
+   "v": "A",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 3
+  },
+  {
+   "id": "ert-radio",
+   "name": "ERT Radio Building",
+   "main": false,
+   "opt": false,
+   "blurb": "The state broadcaster's landmark headquarters on Mesogeion Avenue.",
+   "when": "Always visible from the street.",
+   "nv": false,
+   "q": "Λ. Μεσογείων, Agia Paraskevi",
+   "days": null,
+   "k": "core",
+   "v": "A",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 3
+  },
+  {
+   "id": "amaryllis-cinema",
+   "name": "Amaryllis summer cinema",
+   "main": false,
+   "opt": false,
+   "blurb": "An open-air cinema under trees, showing films since 1923.",
+   "when": "Open in summer; check programme.",
+   "nv": true,
+   "q": "Agia Paraskevi, near the parish square",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "ntua-student-residence",
+   "name": "NTUA old student residence",
+   "main": true,
+   "opt": false,
+   "blurb": "Ten storeys of exposed concrete by K. Papaioannou and K. Fines, the clearest brutalist block on the campus.",
+   "when": "Campus open; building under renovation.",
+   "nv": true,
+   "q": "Πολυτεχνειούπολη Ζωγράφου",
+   "days": null,
+   "k": "core",
+   "v": "A",
+   "ip": [
+    5,
+    4
+   ],
+   "f": 2
+  },
+  {
+   "id": "ntua-campus",
+   "name": "NTUA Zografou campus",
+   "main": false,
+   "opt": false,
+   "blurb": "1960s-80s concrete faculty blocks up the Hymettus slope; hostels at the lower campus.",
+   "when": "Open.",
+   "nv": false,
+   "q": "Ηρώων Πολυτεχνείου, Zografou",
+   "days": null,
+   "k": "core",
+   "v": "A",
+   "ip": [
+    4,
+    4
+   ],
+   "f": 3
+  },
+  {
+   "id": "uoa-philosophy-library",
+   "name": "UoA Faculty of Philosophy library",
+   "main": false,
+   "opt": false,
+   "blurb": "A 7,500 m2 library joined to the faculty by a footbridge; about 500,000 books.",
+   "when": "Mon-Fri 8:30-18:00 (2020 data).",
+   "nv": true,
+   "q": "Πανεπιστημιούπολη Ζωγράφου",
+   "days": null,
+   "k": "core",
+   "v": "C",
+   "ip": [
+    3,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "theology-school",
+   "name": "UoA Theological School",
+   "main": false,
+   "opt": false,
+   "blurb": "A brutalist building of exposed concrete in a monastic plan of stoas and atriums on a steep slope.",
+   "when": "Open campus.",
+   "nv": false,
+   "q": "Πανεπιστημιούπολη Ζωγράφου",
+   "days": null,
+   "k": "core",
+   "v": "A",
+   "ip": [
+    4,
+    4
+   ],
+   "f": 1
+  },
+  {
+   "id": "ilisos-source",
+   "name": "Agia Eleousa and the Ilisos source",
+   "main": false,
+   "opt": false,
+   "blurb": "A chapel where the Ilisos begins, inside the university campus.",
+   "when": "Visible on campus.",
+   "nv": true,
+   "q": "Ano Ilisia, UoA campus",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    4,
+    2
+   ],
+   "f": 2
+  },
+  {
+   "id": "nana-cinema",
+   "name": "Nana cinema, Dafni",
+   "main": false,
+   "opt": false,
+   "blurb": "A 1940s summer cinema at Vouliagmenis 183, with the old winter cinema at no. 179.",
+   "when": "Open in summer; check.",
+   "nv": true,
+   "q": "Λεωφ. Βουλιαγμένης 183, Dafni",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "st-george-dafni",
+   "name": "St George hill, Dafni",
+   "main": false,
+   "opt": false,
+   "blurb": "A hilltop church with a view over Athens.",
+   "when": "Open.",
+   "nv": false,
+   "q": "Hill parallel to Ελευθερίας, Dafni",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    3,
+    3
+   ],
+   "f": 1
+  },
+  {
+   "id": "ilioupoli-plan",
+   "name": "Ilioupoli concentric street plan",
+   "main": true,
+   "opt": false,
+   "blurb": "Five rings of oval streets, readable on the ground and on the map.",
+   "when": "Always visible from the street.",
+   "nv": false,
+   "q": "Ilioupoli centre",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    5,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "fahrenheit451",
+   "name": "Fahrenheit 451 book cafe, Ilioupoli",
+   "main": false,
+   "opt": false,
+   "blurb": "A book cafe named after Bradbury's novel.",
+   "when": "Cafe hours.",
+   "nv": true,
+   "q": "Μαρίνου Αντύπα 102, Ilioupoli",
+   "days": null,
+   "k": "core",
+   "v": "C",
+   "ip": [
+    3,
+    3
+   ],
+   "f": 1
+  }
+ ],
+ "guide": {
+  "kaisariani-monastery": {
+   "t": "Kaisariani Monastery",
+   "l": "main stop",
+   "p": [
+    "You walk in through a walled courtyard to a small domed church. Look up under the dome: four ancient marble columns hold it, reused from an older sanctuary (sources say Aphrodite or Demeter). Outside, find the ram's-head spout of the fountain, and the old bathhouse that was later used as an olive press.",
+    "The church (katholikon) dates to the 11th century. The frescoes are dated differently: one source signs them to Ioannis Ypatos, 1682, on the west wall; others call them 16th-century, Athonite style. The compound also has a Benizelos tower. The mountain spring here fed the monastery and, in antiquity, a sanctuary.",
+    "A story tells that manuscripts from the monastery library were used as fuses on the Acropolis in 1826-27. Treat that as reported, not proven. In June 1944 (16-17 Jun) EPON fighters ambushed Germans near here.",
+    "One travel article says Plethon taught here. That is probably a myth: Plethon worked at Mystras. Hours and ticket rules change, so check before going. The road ends at the monastery; the trail to the ruins and quarries starts beside it."
+   ],
+   "s": "Wikipedia; GTP; Greek City Times; Anavasi"
+  },
+  "kaisariani-basilica": {
+   "t": "Frankish ruin and early Christian basilica",
+   "l": "minor stop",
+   "p": [
+    "Walk 5-10 minutes up past the monastery wall. You find the low footprint of an early Christian basilica, with a 10th-11th century church built on top, and the ruined single-aisle Frankish church. Most visitors turn back at the monastery.",
+    "A monks' cemetery lies beside the ruins, and the Taxiarches chapel stands on the same trail. The layers show how the site was reused for over a thousand years. Wear shoes for loose stone; there is no signage worth relying on."
+   ],
+   "s": "Wikipedia; Topoguide; Komoot. Map pin approximate"
+  },
+  "kaisariani-quarries": {
+   "t": "Ancient quarries above Kaisariani",
+   "l": "minor stop",
+   "p": [
+    "Follow the quarry loop above the monastery. You see big cut faces in the grey-white Hymettian marble, the deep Kakorema trench that served as the marble road, and the rock called the Ship (to Karavi), now a climbing crag.",
+    "The marble of Hymettus was quarried from antiquity. The loop ends at a fire-watch tower at the top. Bring water; there is little shade. Route details follow the Topoguide quarry loop."
+   ],
+   "s": "Topoguide. Map pin approximate"
+  },
+  "drakospita": {
+   "t": "Hymettus dragon houses",
+   "l": "main stop",
+   "p": [
+    "A round stone hut about 4.5-4.8 m wide, roofed in stone, built from leftover test blocks by quarry workers. The best one has a threshold and a bench inside. Find it from the quarry trail.",
+    "These are called drakospita, dragon houses, because later people thought giants or dragons built them. The one near Koutalas is described as intact and never excavated. One source says it is one of only two ancient buildings in Attica that keep their roof; I could not verify that claim.",
+    "Another is reported on the Kaisariani side of the trail, so you may find more than one. The map pin is approximate: the huts are not signposted, so use the quarry trail and a good map.",
+    "Practical: the paths are rough and unmarked in places. Do not climb on the roof or take stones."
+   ],
+   "s": "Melita Insula blog; Topoguide; Moupagitsoglou (emena.gr). Map pin approximate"
+  },
+  "kaisariani-range": {
+   "t": "Kaisariani Shooting Range",
+   "l": "main stop",
+   "p": [
+    "A former army shooting range. At the firing point there is a memorial wall, and a small museum on site. Stand where the prisoners faced the wall and read the names.",
+    "On 1 May 1944 the Germans shot 200 communist prisoners here, in reprisal for the killing of a German general. Photographs of the executions, taken in 1944, became known in 2024 and are now a declared monument. The 200 are buried at the Third Cemetery in Nikaia, in the west of Athens.",
+    "The old Shooting Society offices are on site and a library is planned. The memorial has been vandalised more than once, per news reports. Next door is the Charama club, closed.",
+    "Museum hours are limited and change: check before going. The memorial itself can be seen from outside."
+   ],
+   "s": "Wikipedia; Culture Is Athens; Parapolitika; Skai"
+  },
+  "charama": {
+   "t": "Charama, Tsitsanis rebetiko club",
+   "l": "main stop",
+   "p": [
+    "A building at the edge of the Shooting Range, beside its wall. It is closed; you see it from the street. Check on site that it can be seen from the path.",
+    "Tsitsanis, the great rebetiko composer, played here for about 15 years. From 1964 it was owned by Farantzis. A live recording from here is on UNESCO's film-song list, per the register.",
+    "The municipality plans to restore it as part of the Range project, with a Tsitsanis hall (Skai). No date is confirmed.",
+    "The link with the Range is real but odd: the same ground held executions in 1944 and music later."
+   ],
+   "s": "Skai. Map pin approximate"
+  },
+  "kaisariani-refugee": {
+   "t": "Kaisariani refugee settlement",
+   "l": "main stop",
+   "p": [
+    "Walk the streets around the central square. Look for the two-storey houses of the second building phase and the three-storey blocks of the 1930s, the third phase.",
+    "Kaisariani began as a camp of refugees from Asia Minor after 1922. The state built houses over 1922-38. On the square stand the Dormition church and the 1st Primary School (1930), paid for by Elena Venizelou's donation and opened for 400 refugee pupils.",
+    "The quarter was a Communist stronghold, which explains the 1944 history nearby (the Range). Many original buildings are altered or demolished (Vice, Lifo); look for what survives, not for a museum.",
+    "I did not verify which individual houses are original."
+   ],
+   "s": "Vice; Lifo; Wikiwand (el)"
+  },
+  "dekemvriana-vrioulon": {
+   "t": "Dekemvriana bullet holes, Vrioulon and Fokeas",
+   "l": "minor stop",
+   "p": [
+    "Stand at the junction of Vrioulon and Fokeas and look at the corner facades for pitted holes from the December 1944 fighting.",
+    "The War Museum's military-tourism list names the crossing but not individual buildings, so you have to look yourself. Some holes may have been plastered over. Quick stop."
+   ],
+   "s": "War Museum military tourism. Map pin approximate"
+  },
+  "vyronas-refugee": {
+   "t": "Vyronas refugee settlements",
+   "l": "minor stop",
+   "p": [
+    "Walk the central grid of Vyronas and look for low 1920s refugee blocks. The settlement was first called the Pagkrati Settlement and dates to 1922-26.",
+    "Satellite quarters were named after towns the refugees had left: Nea Vrioula, Nea Alatsata, Nea Kordelio, Vyzantio, Frygia, Nea Efesos, Nea Elvetia. A carpet factory (Moraloglou, 1924) was tied to the founding.",
+    "Much has been rebuilt; the street plan survives better than the houses."
+   ],
+   "s": "Wikiwand (el); Vice. Map pin approximate"
+  },
+  "st-lazarus-vyronas": {
+   "t": "St Lazarus church, Vyronas",
+   "l": "minor stop",
+   "p": [
+    "A refugee church on a square, used before the big parishes were built. The square is called Agiou Lazarou.",
+    "During the Blockade of Vyronas on 7 August 1944 a young man was killed on the square. ELAS front lines later ran along Hymettus Avenue (Dec 1944). I could not confirm a plaque."
+   ],
+   "s": "Wikiwand (el); Alfavita"
+  },
+  "vyronas-smyrnis10": {
+   "t": "Smyrnis 10 execution wall, Vyronas",
+   "l": "minor stop",
+   "p": [
+    "A wall at Smyrnis 10. A witness account names it as one of the places of the 7 August 1944 blockade, with bullet holes. I could not verify that holes survive; check on site.",
+    "In the blockade the Germans and collaborators held 487 hostages; 12 men were executed at a central point. Alfavita adds that 11 unarmed ELAS men were shot in Vyronas Square, with no memorial mentioned."
+   ],
+   "s": "Alfavita. Map pin approximate"
+  },
+  "vrachon-theatres": {
+   "t": "Vrachon theatres, Ergani quarry",
+   "l": "main stop",
+   "p": [
+    "Two open-air theatres, named for Melina Mercouri and Anna Synodinou, set into an old quarry. The stage backdrop is the cut rock itself.",
+    "They host the Vyronas Festival in summer. The land has been disputed in court (2021, per Efsyn).",
+    "Next door is Kopana hill, an abandoned quarry area that was occupied en masse in 1979, now a municipal park and still contested.",
+    "Check the festival programme for access; outside events the gates may be closed."
+   ],
+   "s": "Wikiwand (el); Efsyn. Map pin approximate"
+  },
+  "goudi-barracks": {
+   "t": "Goudi barracks site",
+   "l": "main stop",
+   "p": [
+    "There is little to see: a park and sports ground where the Goudi barracks stood. The value is the layers of history, so read them as you walk.",
+    "In 1909 officers of the Military League started the coup here that brought Venizelos to power. On 15 November 1922 the Six, Greek leaders blamed for the Asia Minor defeat, were shot at Goudi, behind the Sotiria hospital. The exact spot is not clearly marked. On 21 April 1967 the tanks of the junta left from these barracks.",
+    "The name comes from the Goudis estate. For a marker of the Six, go to the Grove of the Six in Papagou."
+   ],
+   "s": "Wikipedia (Goudi; Trial of the Six); Athens Voice. Map pin approximate"
+  },
+  "goudi-olympic": {
+   "t": "Goudi Olympic Complex",
+   "l": "minor stop",
+   "p": [
+    "Venues built for the modern pentathlon in 2004, on former barracks ground. Parts are used; parts are unused.",
+    "The Badminton Theatre beside it burned and was demolished in 2024-25 (iefimerida). Look from the road."
+   ],
+   "s": "Wikipedia; iefimerida. Map pin approximate"
+  },
+  "army-park": {
+   "t": "Park of the Hellenic Army",
+   "l": "minor stop",
+   "p": [
+    "A large park, the former Varitis camp, with guns, vehicles and aircraft standing outdoors among sculptures.",
+    "It covers about 152 acres, so allow time to walk. It lies next to the Goudi sites; combine it with the barracks site."
+   ],
+   "s": "War Museum military tourism"
+  },
+  "sotiria-sanatorium": {
+   "t": "Sotiria sanatorium, 1913 pavilion",
+   "l": "minor stop",
+   "p": [
+    "A chalet-style pavilion with a Swiss-style overhanging wooden roof, 48 x 23 m, 55 beds, used until 1969. Another building, the 1930s functionalist laundry-kitchen by P. Georgakopoulos, is nearby (not confirmed on site).",
+    "The complex was listed in 1987 (34 buildings, about 33 ha) and was financed through Venizelos with diaspora donations. EPON's Dimitratos was executed in 1944 at the Sotiria wall. Restoration is planned. It is a working hospital: look from the edge, be discreet."
+   ],
+   "s": "Ministry of Health; Archetype"
+  },
+  "papagou-suburb": {
+   "t": "Papagou garden suburb",
+   "l": "minor stop",
+   "p": [
+    "Walk the streets: detached houses and three-storey blocks with gardens, laid out like a 1960s American suburb. The Ministry of National Defence, the Pentagon, defines the edge on Mesogeion.",
+    "It is named for Marshal Papagos, whose statue stands on Mesogeion. The Officers' Club is in the quarter."
+   ],
+   "s": "Lifo; Wikiwand. Map pin approximate"
+  },
+  "grove-six": {
+   "t": "Grove of the Six",
+   "l": "main stop",
+   "p": [
+    "Six marble plaques under six pines, with a small chapel among them. A quiet corner of a suburban street.",
+    "It commemorates the Six executed on 15 November 1922. The execution itself took place behind Sotiria at Goudi, not here: the grove is a memorial only.",
+    "The chapel dates to 1930. Sources differ on its dedication: Holy Cross or Anastasi.",
+    "Do not confuse it with the Holy Cross church in Papagou, which is a separate row."
+   ],
+   "s": "Lifo; Wikiwand (el, Cholargos)"
+  },
+  "holy-cross-papagou": {
+   "t": "Holy Cross church, Papagou",
+   "l": "minor stop",
+   "p": [
+    "Look for the curved concrete shell, unlike a normal Greek church. It is described as a daring form for its time and modelled on Niemeyer's Pampulha church.",
+    "I could not find an address in the sources, so the pin is approximate. It may or may not be the same church as the chapel in the Grove of the Six (unchecked)."
+   ],
+   "s": "Ekathimerini magazine. Map pin approximate"
+  },
+  "st-john-theologos-papagou": {
+   "t": "St John Theologos monastery, Papagou",
+   "l": "minor stop",
+   "p": [
+    "A small monastery at the foot of Hymettus, next to Papagou cemetery. Walking trails start nearby.",
+    "Sources date it to the 12th century and say it is a women's community. Visit respectfully and dress modestly."
+   ],
+   "s": "Lifo; Anavasi; Protothema. Map pin approximate"
+  },
+  "kynigos-monastery": {
+   "t": "St John Kynigos monastery",
+   "l": "main stop",
+   "p": [
+    "In the fenced south courtyard find a small colonette carved with curses against anyone who removes things. Inside, the dome rests on two single-piece Ionic columns, and a relief of three crosses sits above the narthex.",
+    "Dated to the 12th-13th century. A cornice inscription gives 1205; an iconostasis piece of 1205 was taken to the Acropolis; a tombstone is dated 1235. Michael Choniates wrote letters to its abbot.",
+    "The columns were believed to cure marsh fever, hence the old name Thermastis. It is now a convent, so behave as in a church.",
+    "Check opening hours; they are not confirmed for 2026."
+   ],
+   "s": "IMML; Topostext; Byzantine Legacy"
+  },
+  "demokritos": {
+   "t": "NCSR Demokritos reactor campus",
+   "l": "main stop",
+   "p": [
+    "A fenced research campus. You see it from the road: low lab buildings among trees. The inverted-Pi electronics lab has two small atriums, but you will not get in without arrangement.",
+    "Work began in 1950. The research reactor GRR-1 first went critical on 27 July 1961, an Atoms for Peace reactor, and is the only nuclear reactor in Greece. It also has a tandem accelerator and some 24 facilities.",
+    "Protothema tells the story of T. Kougioumtzelis, called the Greek Oppenheimer.",
+    "Do not photograph beyond the fence; access is by arrangement only."
+   ],
+   "s": "OSTI; Protothema; Athens Voice; Bonflaneur"
+  },
+  "american-college": {
+   "t": "American College of Greece",
+   "l": "minor stop",
+   "p": [
+    "Look from Gravias road. The campus was designed by Doxiadis and the college moved here in 1965.",
+    "It sits on the slopes of Hymettus, near the Kynigos monastery, so the two can be combined. I have no source for opening to visitors."
+   ],
+   "s": "Athens Voice"
+  },
+  "ert-radio": {
+   "t": "ERT Radio Building",
+   "l": "minor stop",
+   "p": [
+    "A large landmark building on Mesogeion, seen from the road. It is the headquarters of ERT, the state broadcaster.",
+    "Athens Voice calls it an early landmark of Agia Paraskevi. No public visits."
+   ],
+   "s": "Athens Voice"
+  },
+  "amaryllis-cinema": {
+   "t": "Amaryllis summer cinema",
+   "l": "minor stop",
+   "p": [
+    "An open-air cinema under trees. It has operated since 1923 and was listed in 1997.",
+    "Summer only. Check the programme before going; films are usually in the original language with Greek subtitles (general knowledge, not from the source)."
+   ],
+   "s": "Athens Voice. Map pin approximate"
+  },
+  "ntua-student-residence": {
+   "t": "NTUA old student residence",
+   "l": "main stop",
+   "p": [
+    "A ten-storey block of exposed concrete, repeated bays and deep balconies, at the foot of Hymettus. It is the strongest brutalist building on the campus.",
+    "Built 1967-70, opened 1974, by K. Papaioannou and K. Fines. SOS Brutalism lists it.",
+    "NTUA has announced a complete renovation. Look from the outside; what the work will do to the concrete is not known.",
+    "Check the current state before going."
+   ],
+   "s": "SOS Brutalism; NTUA"
+  },
+  "ntua-campus": {
+   "t": "NTUA Zografou campus",
+   "l": "minor stop",
+   "p": [
+    "Walk up the slope past the concrete faculty buildings of the 1960s-80s. At the lower end are the 700-bed hostels (2002-04): 39,000 m2, 19,900 m3 of concrete, by A. Ravani, M. Kalevra, M. Katsiotis and I. Tampakopoulos.",
+    "The campus replaced the old Patission site, where the Gini building had declined. It is open to walk but not a tourist site."
+   ],
+   "s": "NTUA; Protothema; ITIA hostels paper"
+  },
+  "uoa-philosophy-library": {
+   "t": "UoA Faculty of Philosophy library",
+   "l": "minor stop",
+   "p": [
+    "A large library building joined to the faculty by a footbridge. It merges 16 libraries from 12 departments.",
+    "Opening hours were Mon-Fri 8:30-18:00 in 2020 data, which may have changed. Entry for non-students is unconfirmed. The campus foundation stone was laid in 1969."
+   ],
+   "s": "iefimerida; Lifo; UoA"
+  },
+  "theology-school": {
+   "t": "UoA Theological School",
+   "l": "minor stop",
+   "p": [
+    "Exposed concrete arranged like a monastery: stoas and atriums on a steep slope. By Kalyvitis and Leonardos, 1976.",
+    "It is not a church, but it fits a trail of sacred concrete."
+   ],
+   "s": "Bonflaneur"
+  },
+  "ilisos-source": {
+   "t": "Agia Eleousa and the Ilisos source",
+   "l": "minor stop",
+   "p": [
+    "A small chapel at the source of the Ilisos. The river then runs open in stretches along Γ. Papandreou in Zografou and goes underground at Goudi.",
+    "A 2018 article says plane trees on Sevastoupoleos live off its underground water; this may have changed. I did not verify the chapel's exact position."
+   ],
+   "s": "Wikiwand; iefimerida. Map pin approximate"
+  },
+  "nana-cinema": {
+   "t": "Nana cinema, Dafni",
+   "l": "minor stop",
+   "p": [
+    "The summer Nana is at no. 183 (1940s). The winter cinema at no. 179 had six screens until the late 2000s.",
+    "CNN Greece also says part of the site became a car park. Check on site what is left."
+   ],
+   "s": "CNN Greece"
+  },
+  "st-george-dafni": {
+   "t": "St George hill, Dafni",
+   "l": "plaque",
+   "p": [
+    "A hill church above Dafni with a wide view over Athens. Tsakalof and Xanthou hill park (renovated) is neighbouring in upper Dafni."
+   ],
+   "s": "CNN Greece. Map pin approximate"
+  },
+  "ilioupoli-plan": {
+   "t": "Ilioupoli concentric street plan",
+   "l": "main stop",
+   "p": [
+    "Walk the oval streets: the suburb is laid out in five concentric rings, readable both on the ground and on the map.",
+    "It was founded by refugees around 1924 and planned with over 33 squares. One of them is P.P. Germanou, the old dark square.",
+    "Streets curve, so you lose direction easily; use the map. The plan is a good example of a planned suburb.",
+    "I did not check which squares are best to walk."
+   ],
+   "s": "Wikipedia; Lifo. Map pin approximate"
+  },
+  "fahrenheit451": {
+   "t": "Fahrenheit 451 book cafe, Ilioupoli",
+   "l": "plaque",
+   "p": [
+    "A book cafe at Marinou Antypa 102, named after Bradbury's novel. It is on a list of Athens book cafes (To Vima). Opening hours not verified."
+   ],
+   "s": "To Vima"
+  }
+ },
+ "offmap": [],
+ "offguide": {}
+}

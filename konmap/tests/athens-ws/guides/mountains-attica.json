@@ -1,0 +1,1002 @@
+{
+ "sights": [
+  {
+   "id": "taxiarches-hill",
+   "name": "Taxiarches hill ruins above Kaisariani",
+   "main": false,
+   "opt": false,
+   "blurb": "Basilica foundations, a ruined Frankish church and a chapel built inside a cave, on a short trail above the monastery.",
+   "when": "Open trail, always accessible.",
+   "nv": false,
+   "q": "Kaisariani Monastery, Kaisariani (trail 5-10 min above)",
+   "days": null,
+   "k": "relic",
+   "v": "B",
+   "ip": [
+    4,
+    4
+   ],
+   "f": 2
+  },
+  {
+   "id": "hymettus-quarries",
+   "name": "Ancient quarries and dragon houses above Kaisariani",
+   "main": true,
+   "opt": false,
+   "blurb": "Round roofed stone huts (dragon houses), half-cut column shafts and the 'Ship' quarry face up the Kakorema ravine.",
+   "when": "Open trail, always accessible.",
+   "nv": false,
+   "q": "Kakorema ravine trail above Kaisariani Monastery, Kaisariani",
+   "days": null,
+   "k": "relic",
+   "v": "A",
+   "ip": [
+    5,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "alepovouni-horoi",
+   "name": "Alepovouni boundary inscriptions",
+   "main": false,
+   "opt": false,
+   "blurb": "Ancient boundary words (horoi) cut into bedrock on a pine mound near the start of the monastery road.",
+   "when": "Open hill, always accessible.",
+   "nv": true,
+   "q": "Alepovouni hill, west edge of Kaisariani, near the monastery road",
+   "days": null,
+   "k": "relic",
+   "v": "B",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 1
+  },
+  {
+   "id": "asteriou-monastery",
+   "name": "Asteriou (Taxiarches) Monastery",
+   "main": false,
+   "opt": false,
+   "blurb": "Fortress-like 16th-century monastery with an Athenian-type dome on the NW slope of Hymettus.",
+   "when": "Open; closed Mondays (unconfirmed for 2026).",
+   "nv": true,
+   "q": "Moni Asteriou, Hymettus, above Kaisariani (forest road)",
+   "days": null,
+   "k": "church",
+   "v": "B",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "tatoi-palace",
+   "name": "Tatoi Palace",
+   "main": true,
+   "opt": false,
+   "blurb": "The royal summer palace of Greece, now semi-derelict in pine forest; the building was copied from a Russian mansion.",
+   "when": "Grounds open; building semi-derelict, restoration ongoing.",
+   "nv": true,
+   "q": "Tatoiou 143, Varibobi",
+   "days": null,
+   "k": "arch",
+   "v": "A",
+   "ip": [
+    5,
+    5
+   ],
+   "f": 5
+  },
+  {
+   "id": "tatoi-royal-cemetery",
+   "name": "Tatoi royal cemetery",
+   "main": true,
+   "opt": false,
+   "blurb": "Greek royal burial ground among pines, with a small church, on a wooded path north of the palace.",
+   "when": "Open with the estate (unconfirmed for 2026).",
+   "nv": true,
+   "q": "Tatoi estate, north of the palace, Varibobi",
+   "days": null,
+   "k": "church",
+   "v": "B",
+   "ip": [
+    4,
+    4
+   ],
+   "f": 4
+  },
+  {
+   "id": "tatoi-estate",
+   "name": "Tatoi outbuildings: stables, ruined garages, winery",
+   "main": true,
+   "opt": false,
+   "blurb": "Rusting royal cars in ruined garages, relics in the wine cellar, an empty pool and gates in the undergrowth.",
+   "when": "Open grounds; buildings partly restored, partly ruin.",
+   "nv": true,
+   "q": "Tatoi estate outbuildings, short walk from the palace",
+   "days": null,
+   "k": "arch",
+   "v": "A",
+   "ip": [
+    5,
+    4
+   ],
+   "f": 3
+  },
+  {
+   "id": "parnitha-sanatorium",
+   "name": "Parnitha sanatorium (later Xenia hotel)",
+   "main": true,
+   "opt": false,
+   "blurb": "A concrete shell beside the mountain road, graffiti-covered; called 'the most haunted building in Greece'.",
+   "when": "Ruin, visible from the road. Entry unsafe.",
+   "nv": true,
+   "q": "Parnitha mountain road, near Agia Triada",
+   "days": null,
+   "k": "arch",
+   "v": "A",
+   "ip": [
+    5,
+    4
+   ],
+   "f": 3
+  },
+  {
+   "id": "mont-parnes-casino",
+   "name": "Regency Casino Mont Parnes and cable car",
+   "main": true,
+   "opt": false,
+   "blurb": "Mountaintop hotel-casino with the best panorama of the Athens basin; ride the cable car up.",
+   "when": "Open (casino hours; cable car schedule unconfirmed).",
+   "nv": true,
+   "q": "Mont Parnes, Parnitha (cable car from Thrakomakedones)",
+   "days": null,
+   "k": "arch",
+   "v": "B",
+   "ip": [
+    3,
+    5
+   ],
+   "f": 4
+  },
+  {
+   "id": "davelis-cave",
+   "name": "Davelis Cave and the ancient Pentelic quarry",
+   "main": true,
+   "opt": false,
+   "blurb": "A 112 m cave in a marble quarry that fed the Parthenon; find the carved palm and the small water hollow.",
+   "when": "Open; fire damage 2024, check the path.",
+   "nv": true,
+   "q": "Spilia Daveli, Penteli (signed from the Lithagogia road start)",
+   "days": null,
+   "k": "under",
+   "v": "A",
+   "ip": [
+    5,
+    5
+   ],
+   "f": 5
+  },
+  {
+   "id": "davelis-chapels",
+   "name": "Cave chapels of Agios Nikolaos and Agios Spyridon",
+   "main": true,
+   "opt": false,
+   "blurb": "Two chapels in the cave mouth; a dome inscription dated 1233/34 and a treasure legend about the cross.",
+   "when": "Visible; fenced in parts.",
+   "nv": true,
+   "q": "Davelis Cave entrance, east side, Penteli",
+   "days": null,
+   "k": "church",
+   "v": "B",
+   "ip": [
+    5,
+    4
+   ],
+   "f": 3
+  },
+  {
+   "id": "davelis-tunnels",
+   "name": "Junta concrete works and Air Force tunnels at Davelis",
+   "main": true,
+   "opt": false,
+   "blurb": "Unfinished concrete command-HQ beside the cave; one tunnel can be followed about 80 m.",
+   "when": "Abandoned, visible. Tunnel entry at own risk.",
+   "nv": true,
+   "q": "Around Davelis Cave, Penteli",
+   "days": null,
+   "k": "arch",
+   "v": "A",
+   "ip": [
+    5,
+    4
+   ],
+   "f": 2
+  },
+  {
+   "id": "penteli-airbase",
+   "name": "Abandoned Air Force base and radars, Penteli summit road",
+   "main": false,
+   "opt": false,
+   "blurb": "Looted buildings on the summit road where a goat herd lives; active radars above, seen from outside.",
+   "when": "Ruin below; summit is active military, no access.",
+   "nv": true,
+   "q": "Summit road past Agios Panteleimon monastery, Penteli",
+   "days": null,
+   "k": "arch",
+   "v": "A",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "dionysos-quarry-museum",
+   "name": "Open-air Quarry Arts Museum, Aloula",
+   "main": true,
+   "opt": false,
+   "blurb": "Stairs up marble quarry walls, miners' shacks and a climbing wall, with a 1 km path to Solinari spring.",
+   "when": "Open (unconfirmed for 2026).",
+   "nv": true,
+   "q": "Aloula, Dionysos (road end above the village)",
+   "days": null,
+   "k": "land",
+   "v": "A",
+   "ip": [
+    5,
+    4
+   ],
+   "f": 3
+  },
+  {
+   "id": "penteli-observatory",
+   "name": "Penteli Observatory and the Newall refractor",
+   "main": false,
+   "opt": false,
+   "blurb": "The 1869 Cooke/Newall refractor, 62.5 cm lens, under a 14 m dome with a floor that rises about 5 m.",
+   "when": "Open by booking only: 210 349 0022.",
+   "nv": true,
+   "q": "Koufos hill, Penteli (booking required)",
+   "days": null,
+   "k": "museum",
+   "v": "B",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 3
+  },
+  {
+   "id": "plaisance-mansion",
+   "name": "Duchess of Plaisance mansion and bridge",
+   "main": false,
+   "opt": false,
+   "blurb": "The ravine bridge on the Rododafni trail and the mansion grounds; the tunnel-to-the-Acropolis story is myth.",
+   "when": "Open grounds; mansion status unverified.",
+   "nv": true,
+   "q": "Rododafni ravine, Penteli",
+   "days": null,
+   "k": "arch",
+   "v": "B",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 3
+  },
+  {
+   "id": "daou-penteli-monastery",
+   "name": "Pantokrator Monastery, Daou Penteli",
+   "main": true,
+   "opt": false,
+   "blurb": "Bones of 179 monks killed by pirates in 1680, kept in the narthex and a side room.",
+   "when": "Open; hours unconfirmed.",
+   "nv": true,
+   "q": "Moni Pantokratoros, Daou Penteli (Pikermi side)",
+   "days": null,
+   "k": "church",
+   "v": "B",
+   "ip": [
+    5,
+    4
+   ],
+   "f": 3
+  },
+  {
+   "id": "daphni-monastery",
+   "name": "Daphni Monastery",
+   "main": true,
+   "opt": false,
+   "blurb": "11th-century Byzantine monastery (UNESCO) with gold-ground mosaics and a Pantokrator in the dome.",
+   "when": "Open irregularly after long restoration; check.",
+   "nv": true,
+   "q": "Iera Odos, Chaidari (Daphni)",
+   "days": null,
+   "k": "church",
+   "v": "B",
+   "ip": [
+    5,
+    5
+   ],
+   "f": 5
+  },
+  {
+   "id": "sacred-way-poikilo",
+   "name": "Sacred Way, intact 4 km stretch (Poikilo)",
+   "main": false,
+   "opt": false,
+   "blurb": "About 4 km of ancient road with a marble quarry, foundations and an enclosure along the route.",
+   "when": "Open path; no fee.",
+   "nv": true,
+   "q": "From the Aphrodite temple pass above Daphni toward Lake Koumoundourou",
+   "days": null,
+   "k": "relic",
+   "v": "B",
+   "ip": [
+    4,
+    4
+   ],
+   "f": 3
+  },
+  {
+   "id": "daphni-pan-cave",
+   "name": "Pan cave, Daphni",
+   "main": false,
+   "opt": false,
+   "blurb": "A 5th-century BC cave of Pan and the Nymphs, later a hermit's refuge with a painted cross.",
+   "when": "Open (unconfirmed).",
+   "nv": true,
+   "q": "400 m south-west of Daphni Monastery, Chaidari",
+   "days": null,
+   "k": "under",
+   "v": "B",
+   "ip": [
+    4,
+    4
+   ],
+   "f": 2
+  },
+  {
+   "id": "theatro-petras",
+   "name": "Theatro Petras quarry theatre, Petroupoli",
+   "main": false,
+   "opt": false,
+   "blurb": "A stone theatre cut in an old quarry on the Aigaleo slope, with views over Athens.",
+   "when": "Open; events in season.",
+   "nv": true,
+   "q": "Theatro Petras, Petroupoli (Aigaleo slope)",
+   "days": null,
+   "k": "land",
+   "v": "A",
+   "ip": [
+    4,
+    4
+   ],
+   "f": 3
+  }
+ ],
+ "guide": {
+  "taxiarches-hill": {
+   "t": "Taxiarches hill ruins above Kaisariani",
+   "l": "minor stop",
+   "p": [
+    "Walk 5-10 minutes up the trail above Kaisariani Monastery and you reach the Hill of the Taxiarches. You see a ruined single-aisle church on top, low foundation lines of an Early Christian basilica, and a small monks' cemetery beside them. Nearby the Analipsi (Ascension) chapel sits inside a natural cave.",
+    "The ruin is known as the Frankomonastiro, 'Frankish monastery'. The register dates the church on top to the 10th-11th century, so the name is probably later folklore. Most people who visit Kaisariani turn back at the monastery gate and never come up here, which is the reason to go.",
+    "It is open hillside with no ticket, but there is no signage I could confirm. The Anavasi hiking guide pictures the ruin. Treat it as a short detour on the way to the quarries (next stop up the trail)."
+   ],
+   "s": "Komoot, Anavasi, Topoguide, Wikipedia (Kaisariani Monastery). Map pin approximate"
+  },
+  "hymettus-quarries": {
+   "t": "Ancient quarries and dragon houses above Kaisariani",
+   "l": "main stop",
+   "p": [
+    "From Kaisariani Monastery, follow the trail up the Kakorema ravine. Look for the dragon houses: round stone shelters, 4.5-4.8 m wide, with a roof of stacked slabs, one with a threshold and a bench inside. Further up are half-cut column shafts still lying in the marble, and the 'Ship' quarry face, now a climbing crag.",
+    "Quarrymen built the dragon houses (drakospita) from test blocks and offcuts during Hellenistic and Roman work on Hymettus marble. The name comes from the local belief that only dragons could have lifted such stones. One of these huts is said to be one of only two ancient buildings in Attica that still have their roof. I could not check that claim; treat it as local lore.",
+    "The stone was cut on the spot and moved down the slope. Unfinished shafts are the clearest proof: the quarrymen stopped when a crack showed, and left the piece. A second quarry zone with pits and another unfinished column lies above Agios Georgios Koutalas, on the Vyronas side.",
+    "No ticket or gate. It is a steady uphill walk of a couple of hours return with the monastery start; wear shoes with grip, as the marble is slick. The pin is approximate along the trail."
+   ],
+   "s": "Topoguide (Kaisariani quarries), Melitainsula blog, Wikipedia (Hymettus). Map pin approximate"
+  },
+  "alepovouni-horoi": {
+   "t": "Alepovouni boundary inscriptions",
+   "l": "plaque",
+   "p": [
+    "On a pine-covered bedrock mound at the western foot of Kaisariani you can find about 20 mostly Roman boundary inscriptions (horoi) cut into the rock, and a half-cut column drum. The register labels this PROBABLE and one source puts the stones higher up the hill, so the exact spot is uncertain. Look for short lines of letters on flat rock faces; there is no sign. Map pin approximate."
+   ],
+   "s": "Melitainsula blog, EMENA PDF. Map pin approximate"
+  },
+  "asteriou-monastery": {
+   "t": "Asteriou (Taxiarches) Monastery",
+   "l": "minor stop",
+   "p": [
+    "A walled precinct on the north-west slope of Hymettus at about 545 m, reached by a forest road or trail from Kaisariani. From outside it looks like a small fort, with a dome of the Athenian type over the church.",
+    "The monastery dates to the 16th century. Its library was scattered by the Venetian commander Morosini in 1687, and the remains were taken to the Acropolis in 1826-27. Queen Frederica had it restored in 1960.",
+    "The register gives it as closed on Mondays; I did not confirm current hours. Go by the trail and check at the gate. Pin approximate."
+   ],
+   "s": "religiousgreece.gr, Komoot, Anavasi, Wikipedia (Hymettus). Map pin approximate"
+  },
+  "tatoi-palace": {
+   "t": "Tatoi Palace",
+   "l": "main stop",
+   "p": [
+    "A large, plain palace standing in forest, with peeling plaster and boarded openings. Find it by the unsignposted second track from the Tatoiou parking, about 300 m before the Friends of the Forest building. The main gate is behind the Leonidas taverna.",
+    "It was the summer home of the Greek royal family. The house was built 1884-89 on the model of a mansion at Peterhof; the architect Savvas Boukis was sent to St Petersburg in 1880 to copy it. The estate around it was a working royal farm.",
+    "The family left in 1967 and the monarchy was abolished in 1974. The estate later passed to the state. Since then the buildings have been looted and left to decay.",
+    "Status: grounds open, partial restoration in progress, according to the thisisathens and Historyhit pages. Do not go inside unsafe parts. Walk on to the cemetery and the outbuildings (next two stops)."
+   ],
+   "s": "thisisathens.org, Historyhit. Map pin approximate"
+  },
+  "tatoi-royal-cemetery": {
+   "t": "Tatoi royal cemetery",
+   "l": "main stop",
+   "p": [
+    "A quiet clearing in the pines with the royal graves and a small church. It lies on a wooded path north of the palace.",
+    "Members of the Greek royal family are buried here, as the estate was their private home. From general knowledge (not in my sources): the last king, Constantine II, was buried here in January 2023.",
+    "The register notes it is open with the estate and labels the detail PROBABLE. Check the estate's current opening before you go; I could not confirm 2026 hours.",
+    "Keep voices low, as for any cemetery. The path continues through forest from the palace, a walk of a few minutes."
+   ],
+   "s": "thisisathens.org, Historyhit. Map pin approximate"
+  },
+  "tatoi-estate": {
+   "t": "Tatoi outbuildings: stables, ruined garages, winery",
+   "l": "main stop",
+   "p": [
+    "Walk from the palace to the farm buildings and you find royal cars rusting in collapsed garages, a wine cellar with relics, an empty swimming pool, and gates standing in the undergrowth that lead nowhere.",
+    "The estate worked as a royal farm. The stables, garages and winery are what is left of that. Some buildings have been restored; others are ruin.",
+    "These are the details the thisisathens and Historyhit pages list, and the register labels them PROBABLE. I could not check which ones can be entered now.",
+    "Stay outside unsafe buildings. Distances are short, a few minutes' walk from the palace, along tracks."
+   ],
+   "s": "thisisathens.org, Historyhit. Map pin approximate"
+  },
+  "parnitha-sanatorium": {
+   "t": "Parnitha sanatorium (later Xenia hotel)",
+   "l": "main stop",
+   "p": [
+    "A big concrete building by the summit road, with stained walls, graffiti and, inside, remains of red and blue carpet. You see it from the road; stay outside.",
+    "It was built in 1912 as a tuberculosis hospital. It shut in the 1950s-60s, and about 1965 it was refitted as a Xenia hotel. It has been abandoned since.",
+    "Greek media call it 'the most haunted building in Greece'. That is reputation, not fact.",
+    "Entry is unsafe and, according to the register, not advised. Photograph from outside. Pin is approximate."
+   ],
+   "s": "Komoot, iefimerida.gr, CNN Greece. Map pin approximate"
+  },
+  "mont-parnes-casino": {
+   "t": "Regency Casino Mont Parnes and cable car",
+   "l": "main stop",
+   "p": [
+    "A postwar hotel-casino on the Parnitha ridge, with the whole Athens basin below. You can ride the cable car up from the Thrakomakedones side.",
+    "The register notes the architecture is unchecked. I treat it as a viewpoint first and a building second.",
+    "The sanatorium ruin lies down the road from here, so the two can be combined.",
+    "Casino entry rules and cable-car timetable: I did not confirm 2026 details. Check before you go."
+   ],
+   "s": "Komoot, CNN Greece. Map pin approximate"
+  },
+  "davelis-cave": {
+   "t": "Davelis Cave and the ancient Pentelic quarry",
+   "l": "main stop",
+   "p": [
+    "You walk from the road end to a wide cave mouth that is really a quarry cut. Inside, look on the left wall about 1 m up for the carved palm, and for the small water hollow called the Lake of the Nymphs.",
+    "The cave is about 112 m long and 40 m wide. It was a cult place of Pan and the Nymphs from the 5th century BC; a small shrine lies about 800 m up the slope, and finds are in the National Archaeological Museum. Later it became a Byzantine hermitage. It is named for the 19th-century brigand Davelis, not the same as the Davelis cave at Dromokaiteio.",
+    "The quarry at the mouth fed the Parthenon (Pentelic marble). Paths and cave chapels are covered in the next stops.",
+    "A fire damaged the area in 2024. Check conditions on the day. Pin range is wide among sources, so it is approximate."
+   ],
+   "s": "Eurohoops, Parapolitika, travel.gr, Exploring Greece, Wikipedia (Davelis Cave). Map pin approximate"
+  },
+  "davelis-chapels": {
+   "t": "Cave chapels of Agios Nikolaos and Agios Spyridon",
+   "l": "main stop",
+   "p": [
+    "Inside the cave entrance, on the east side, stand the two chapels. Look for the dome inscription dated 6742 (1233/34).",
+    "A legend says the cross above the chapels was a lever that opened a treasure trapdoor, and treasure hunters dug behind the shrines. That is rumour. St Nicholas had 13th-century frescoes, now in the Byzantine Museum. St Spyridon has two rare reliefs, and hatches lead to crypts.",
+    "The chapels were cracked by the 1970s-80s defence works nearby (next stop). They belong to Penteli Monastery as metochia.",
+    "Parts are fenced; look from outside the barrier."
+   ],
+   "s": "Eurohoops, travel.gr, Parapolitika, EKT journals (Deltion), Wikipedia. Map pin approximate"
+  },
+  "davelis-tunnels": {
+   "t": "Junta concrete works and Air Force tunnels at Davelis",
+   "l": "main stop",
+   "p": [
+    "Beside the cave you see rough unfinished concrete: the shell of a command headquarters. One tunnel can be followed for about 80 m.",
+    "These were secret Defence Ministry and Air Force works, run 1977-83 and exposed by Tachydromos magazine. A reported NATO programme, unconfirmed. Work restarted in 1990 and was halted.",
+    "The blasting and building damaged the chapels. That is why the site matters beyond the oddity.",
+    "Bring a torch if you go in, and do not go alone. The register marks it as abandoned and visible, not safe."
+   ],
+   "s": "Eurohoops, Parapolitika, Wikipedia (Davelis Cave). Map pin approximate"
+  },
+  "penteli-airbase": {
+   "t": "Abandoned Air Force base and radars, Penteli summit road",
+   "l": "minor stop",
+   "p": [
+    "On the summit road just after Agios Panteleimon monastery you pass looted base buildings; the register notes a goat herd lives in one. Further up are the summit radars, which are active military. Skai reports guard dogs, so stay outside the fence.",
+    "The base closed in the 1990s. The Cold War radar installations sit near Kokkinaras at the summit.",
+    "Photograph only what you can see from the road. Reference date for the Skai source is 2012, so conditions may have changed."
+   ],
+   "s": "Skai.gr. Map pin approximate"
+  },
+  "dionysos-quarry-museum": {
+   "t": "Open-air Quarry Arts Museum, Aloula",
+   "l": "main stop",
+   "p": [
+    "At the end of the road above Aloula you walk a short way to the quarry faces. You see stairs cut up the marble walls, old miners' shacks and, with little signage, a 15-20 m climbing wall.",
+    "The museum was built from 1994 on quarries abandoned in the 1970s. A path of about 1 km follows the contour to the Solinari spring.",
+    "Three small chapels stand on the path above: Prophitis Ilias, Agios Nikitas and Agios Loukas.",
+    "Sources are two blog/guide pages, labelled PROBABLE. Check access first."
+   ],
+   "s": "justforonesummer.com, Xpat Athens. Map pin approximate"
+  },
+  "penteli-observatory": {
+   "t": "Penteli Observatory and the Newall refractor",
+   "l": "minor stop",
+   "p": [
+    "You visit the dome by booking only (phone 210 349 0022). Inside is the Newall refractor, built by Cooke in 1869 with a 62.5 cm lens, once the largest in the world. The dome is 14 m wide and its floor rises about 5 m.",
+    "The station was founded in 1937 and the marble building built from 1957 (architect B. Kassandras, per Wikipedia). It belongs to the National Observatory of Athens.",
+    "Evening events have been offered through travel.gr; I did not check 2026 dates."
+   ],
+   "s": "Whichmuseum.co.uk, Wikipedia (Penteli Observatory), travel.gr. Map pin approximate"
+  },
+  "plaisance-mansion": {
+   "t": "Duchess of Plaisance mansion and bridge",
+   "l": "minor stop",
+   "p": [
+    "Take the Rododafni ravine trail and you cross the Duchess of Plaisance bridge. The mansion grounds are reported open; its ownership and condition I could not verify.",
+    "It was the summer home of Sophie de Marbois-Lebrun, Duchess of Plaisance, in the 19th century. Folk legends say she preserved her dead daughter in the house.",
+    "Stories of a tunnel to the cave or even the Acropolis are myth. Treat any claim of access to the mansion as unverified."
+   ],
+   "s": "exploringgreece.tv, travel.gr, Eurohoops, CNN Greece. Map pin approximate"
+  },
+  "daou-penteli-monastery": {
+   "t": "Pantokrator Monastery, Daou Penteli",
+   "l": "main stop",
+   "p": [
+    "The monastery has a hexagonal church and a Byzantine tower at the entrance. Inside, the narthex and a side room hold the remains of 179 monks said to have been killed by pirates in 1680.",
+    "It is a macabre relic stop, so go quietly and ask before photographing.",
+    "The register labels it CONFIRMED from travel.gr and Skai, but I did not find current opening hours. It is an active monastery, so dress modestly.",
+    "Reach it by road from the Pikermi side to the gate."
+   ],
+   "s": "travel.gr, Skai.gr. Map pin approximate"
+  },
+  "daphni-monastery": {
+   "t": "Daphni Monastery",
+   "l": "main stop",
+   "p": [
+    "A walled monastery beside the Sacred Way road with a cross-in-square church. The dome holds a gold-ground Pantokrator mosaic, the reason to come.",
+    "It dates to the 11th century and is a UNESCO World Heritage site. The Poikilo foothills begin just behind it.",
+    "Restoration has been long and the opening hours erratic, per Komoot. I did not confirm 2026 hours. Check before travelling.",
+    "From Daphni, the Sacred Way and the Pan cave are both close by (next stops)."
+   ],
+   "s": "Komoot. Map pin approximate"
+  },
+  "sacred-way-poikilo": {
+   "t": "Sacred Way, intact 4 km stretch (Poikilo)",
+   "l": "minor stop",
+   "p": [
+    "A longer walk rather than a single stop. From the pass above Daphni, with the Temple of Aphrodite remains, the path follows the old road toward Lake Koumoundourou.",
+    "Along it you see a marble quarry, foundations and an enclosure. The road crosses the Hill of Echo, which has a phone antenna. Athens Voice calls it 'the oldest road in Europe'; read that as a claim, not a fact. The 'first lighthouse' idea for the Hill of Echo is conjecture.",
+    "I did not confirm the exact surviving length; the register says about 4 km."
+   ],
+   "s": "Athens Voice. Map pin approximate"
+  },
+  "daphni-pan-cave": {
+   "t": "Pan cave, Daphni",
+   "l": "minor stop",
+   "p": [
+    "A small cave about 400 m south-west of Daphni Monastery. It was a place of Pan and the Nymphs from the 5th century BC, then a hermit's refuge; look for a painted cross.",
+    "It was excavated in 1932. The only source is a Chaidari municipal PDF and the label is PROBABLE.",
+    "It combines easily with a Daphni visit. I could not confirm access conditions."
+   ],
+   "s": "xaidarisimera.gr PDF. Map pin approximate"
+  },
+  "theatro-petras": {
+   "t": "Theatro Petras quarry theatre, Petroupoli",
+   "l": "minor stop",
+   "p": [
+    "A stone theatre built into an old quarry on the Aigaleo slope in Petroupoli. You see the curved seating against the quarry wall and Athens below.",
+    "It reuses the quarry; shows run in the warm season. I found only a Komoot listing, so check the programme and whether it is open outside events."
+   ],
+   "s": "Komoot. Map pin approximate"
+  }
+ },
+ "offmap": [
+  {
+   "id": "trip-parnitha-summit",
+   "name": "Parnitha summit plateau: junta Eagle's Nest, Ornio refuge, Beletsi lake",
+   "blurb": "A 1971-72 junta summer villa shell reached on foot or by bike from Agia Triada, with refuges and a lake on the plateau.",
+   "when": "Villa is a shell; trails open. Summit base closed.",
+   "q": "Agia Triada, Parnitha (bus or car)"
+  },
+  {
+   "id": "trip-fyli-phyle",
+   "name": "Fyli: Phyle fortress, Pan cave, Kleiston monastery",
+   "blurb": "A 4th-century BC border fort at about 850 m with a view over all Athens.",
+   "when": "Ruin, open.",
+   "q": "Fyli village, north-west Parnitha (about 10 km below the fortress)"
+  },
+  {
+   "id": "trip-hymettus-ridge",
+   "name": "Hymettus ridge: Freya radar ruins, archaic altars, Stavros pass",
+   "blurb": "German Freya radar station ruins and archaic altars in a sheepfold doline on a 4-6 hour ridge hike.",
+   "when": "Ruin, trail; Zeus Ombrios site under military base, no access.",
+   "q": "Kaisariani Monastery car park or Papagou cemetery"
+  },
+  {
+   "id": "trip-hymettus-koropi",
+   "name": "Hymettus south-east and Koropi: archaic temples, Roman quarry, medieval churches",
+   "blurb": "Archaic temple B with a 2.25 m opisthodomos, a Roman quarry and Byzantine churches around Koropi.",
+   "when": "Open / irregular; churches locked at times.",
+   "q": "Koropi suburban railway station (taxi to the Prophitis Ilias plateau)"
+  },
+  {
+   "id": "trip-hymettus-south",
+   "name": "Hymettus south and east: Koutouki cave, Vari Pan cave, Kakoremma quarry road",
+   "blurb": "Koutouki cave with formations nicknamed Statue of Liberty and Tower of Pisa, plus Pan caves and an ancient marble road.",
+   "when": "Koutouki guided, mornings; Vari Pan cave closed.",
+   "q": "Paiania (bus) for Koutouki, then Vari"
+  },
+  {
+   "id": "trip-kithairon",
+   "name": "Kithairon: Air Force summit chapel and Eleutherai fortress",
+   "blurb": "A 1960 summit chapel by Vasilis Giannakis and a Theban border fort 12 times the size of Phyle.",
+   "when": "Ruin / access unverified.",
+   "q": "Vilia / Erythres (by car)"
+  },
+  {
+   "id": "elefsina",
+   "name": "Elefsina: Eleusis, oil mill, distillery and ship graveyard",
+   "blurb": "Antiquity and industry in one view: from the Telesterion look down to the oil-mill tanks and refinery.",
+   "when": "Site and seafront open; wrecks from shore; Pyrkal closed.",
+   "q": "Archaeological Site of Eleusis, Elefsina"
+  },
+  {
+   "id": "megara",
+   "name": "Megara: Theagenes fountain, Alkathous old town, Eleonas churches",
+   "blurb": "A rusted century-old locomotive in the old station yard and the Tomb of Kar where the Skironian road starts.",
+   "when": "Sites and streets open; church hours vary.",
+   "q": "Fountain of Theagenes, Megara"
+  },
+  {
+   "id": "eleutherai-vilia",
+   "name": "Eleutherai fort, Vilia and Aigosthena",
+   "blurb": "A Theban border fort, the 1893 Ziller church at Vilia and the Aigosthena walls at Porto Germeno.",
+   "when": "Open air; churches variable.",
+   "q": "Gyftokastro (Eleutherai), between Erythres and Vilia"
+  },
+  {
+   "id": "salamis-west",
+   "name": "Salamis west: Faneromeni monastery and the Cape Kara battery",
+   "blurb": "Count the figures in the 1735 catholicon paintings, then the cut gun barrels used as bollards at Cape Kara.",
+   "when": "Open; Kara is remote and rough.",
+   "q": "Phaneromeni Monastery, north-west Salamis"
+  },
+  {
+   "id": "salamis-east",
+   "name": "Salamis east: Kynosoura navy ruins, naval base edge, Kanakia",
+   "blurb": "WWI stone naval buildings A-E and observation posts K1-K3 on the Kynosoura peninsula, plus a tumulus.",
+   "when": "Kynosoura abandoned, visible; naval base closed.",
+   "q": "Kynosoura peninsula tip, east Salamis"
+  },
+  {
+   "id": "lavrio-town",
+   "name": "Lavrio and the French company town",
+   "blurb": "The French Wharf ore loader (1886-88) and the building-sized smoke filter in the Technological Park.",
+   "when": "Open; park campus open, some interiors by arrangement.",
+   "q": "Gallic Wharf (Galliki Skala), Lavrio port"
+  },
+  {
+   "id": "mines-thorikos",
+   "name": "Lavreotiki mines: Thorikos, Kamariza, Chaos sinkhole, Souriza",
+   "blurb": "Thorikos theatre with an oval orchestra, the Serpieri shaft headframe and the heart-shaped Chaos sinkhole.",
+   "when": "Open; shafts and galleries not enterable; museums closed.",
+   "q": "Ancient Theatre of Thorikos, Velatouri hill"
+  },
+  {
+   "id": "sounio",
+   "name": "Cape Sounion: Poseidon and the forgotten Athena temple",
+   "blurb": "Walk north-east to the fenced Temple of Athena Sounias that most visitors skip.",
+   "when": "Open, ticketed.",
+   "q": "Temple of Poseidon, Cape Sounion"
+  },
+  {
+   "id": "saronic-bunkers",
+   "name": "Saronic coast bunkers: Feriza battery, Saronida, Palaia Fokaia, Keratea",
+   "blurb": "A hilltop Italian battery at Feriza with five gun spots, trenches and a tobruk pillbox.",
+   "when": "Open ruins, overgrown.",
+   "q": "Hill above Feriza village (between Saronida and Palaia Fokaia)"
+  },
+  {
+   "id": "mesogeia-churches",
+   "name": "Mesogeia church trail: Koropi, Markopoulo, Keratea, Spata, Paiania",
+   "blurb": "Panagia Varaba's scratched horseman and ships, and Agia Kyriaki in Keratea (1197).",
+   "when": "Many churches locked or irregular; check each.",
+   "q": "Agia Paraskevi church, Markopoulo Mesogaias"
+  },
+  {
+   "id": "marathon",
+   "name": "Marathon: Soros, battlefield, museum and the marble dam",
+   "blurb": "The 9 m Soros mound with its fenced site and a replica of the Athenian Treasury of Delphi at the dam face.",
+   "when": "Open; some sites irregular.",
+   "q": "Tomb of the Marathon Warriors (Soros), Marathon plain"
+  },
+  {
+   "id": "nea-makri-mati",
+   "name": "Nea Makri and Mati: US Navy base, Brexiza, St Ephraim, memorials",
+   "blurb": "Fence view of the former US Naval Communication Station and the convent where St Ephraim is remembered.",
+   "when": "Base closed (fence view); memorials open, sensitive.",
+   "q": "Former US Naval Communication Station, Nea Makri seafront"
+  },
+  {
+   "id": "rhamnous-oropos",
+   "name": "Rhamnous and Oropos: Nemesis, Amphiareion, the old prison",
+   "blurb": "Tomb enclosures with naiskoi on the approach road; at the Amphiareion, five marble theatre thrones and a 110 m stoa.",
+   "when": "Open; prison closed; museum by appointment.",
+   "q": "Rhamnous archaeological site (Sanctuary of Nemesis), Marathon municipality"
+  },
+  {
+   "id": "aegina-town",
+   "name": "Aegina town: Kapodistrias buildings, Kapralos, modernist houses",
+   "blurb": "The Kapodistrias choir stall in the Metropolis and Moralis house by Konstantinidis seen from the coast.",
+   "when": "Mostly seen from the street; museums seasonal.",
+   "q": "Eynardeio, Ant. Pelekanou St, Aegina town"
+  },
+  {
+   "id": "aegina-island",
+   "name": "Aegina island: Paleochora, Aphaia and the junta hotels",
+   "blurb": "Frescoes in some of the 30+ chapels at Paleochora and the Faneromeni church dug into a catacomb.",
+   "when": "Open; hotel ruins fenced, check access.",
+   "q": "Paleochora ghost town, above Agios Nektarios"
+  },
+  {
+   "id": "brauron-rafina",
+   "name": "Brauron and the Rafti coast",
+   "blurb": "The chapel of Agios Georgios on the archaic Artemis temple spot, and a 5th-century BC stone bridge.",
+   "when": "Open; Rafina shelter unverified.",
+   "q": "Sanctuary of Artemis, Vravrona"
+  }
+ ],
+ "offguide": {
+  "trip-parnitha-summit": {
+   "t": "Parnitha summit plateau: junta Eagle's Nest, Ornio refuge, Beletsi lake",
+   "l": "main stop",
+   "p": [
+    "Start at Agia Triada, Parnitha, by car or bus. The Eagle's Nest (Aetofolia) villa is 6.5 km from there along a road that is now closed to cars, so go on foot or by bike. Expect a long day.",
+    "The villa was a summer house of the Papadopoulos junta, built 1971-72 by the army: about 400 m2, with a helipad and graffiti. Only the shell is left.",
+    "On the plateau you can add the Ornio refuge (a WWII post, a refuge 1946-55), the Bafi and Flambouri refuges, Beletsi lake, the Mola chapel, Agios Georgios with a spring, Petra Liagkos, the Stone Fountain and Agia Triada monastery. An ash altar below Karavola dates to 1959. The summit military base is closed.",
+    "Sources include Vice, Efsyn, Komoot and a St Andrews mountains-of-Greece page. I did not check current trail conditions. Parnitha burned in 2007 and 2021 (general knowledge), so expect open burnt slopes."
+   ],
+   "s": "Vice.com, Efsyn, Komoot, mountainsofgreece (St Andrews), iefimerida. Map pin approximate"
+  },
+  "trip-fyli-phyle": {
+   "t": "Fyli: Phyle fortress, Pan cave, Kleiston monastery",
+   "l": "main stop",
+   "p": [
+    "Start in Fyli village, about 10 km below the fortress. At Phyle look for the round north-east tower by the east gate, and the view over all Athens.",
+    "It is a 4th-century BC fort on the Athens-Thebes road, at about 850 m.",
+    "Nearby in the Gouras gorge is the Cave of Pan (entrance by a plane tree; about 2,000 lamps were found in 1900), and the 13th-century Kleiston monastery. Also the Fyli spring (buried in concrete), the Cold Spring, and the Agia Marina church and cave at Vountima, about 800 years old.",
+    "The Arma rock story (Amphiaraus) is myth. The Dema wall is close by. Sources: athensattica, efada, Komoot, CNN Greece."
+   ],
+   "s": "athensattica.com, efada.gr, Komoot, CNN Greece, Efsyn. Map pin approximate"
+  },
+  "trip-hymettus-ridge": {
+   "t": "Hymettus ridge: Freya radar ruins, archaic altars, Stavros pass",
+   "l": "main stop",
+   "p": [
+    "Start at the Kaisariani Monastery car park or at Papagou cemetery. The ridge hike takes about 4-6 hours. The register flags the start as unclear: the Freya coordinates say above Koropi while the text says up from Papagou.",
+    "The Freya radar station was built in 1942 by the Luftwaffe with forced labour from Koropi; personnel buildings, a perimeter and a minefield zone remain. Archaic altars lie in a sheepfold doline about 800 m north of the summit.",
+    "Along the ridge: the Korakovouni cairn, Stavros pass at 454 m (sources give two different locations), a trapezoidal ancient camp wall and the Tower of Anthousa.",
+    "The sanctuary of Zeus Ombrios lies under the military base, with no access. Sources: Greek war museum military tourism page, EMENA PDF, Komoot, Anavasi."
+   ],
+   "s": "militarytourism.warmuseum.gr, EMENA PDF, Komoot, Anavasi. Map pin approximate"
+  },
+  "trip-hymettus-koropi": {
+   "t": "Hymettus south-east and Koropi: archaic temples, Roman quarry, medieval churches",
+   "l": "main stop",
+   "p": [
+    "Take the suburban railway to Koropi, then a taxi to the Prophitis Ilias plateau. Temple B's opisthodomos stands to 2.25 m, the only signposted Hymettus site; column drums are whitewashed in the church forecourt.",
+    "The Sesi Roman quarry has white dolomite with red veins and two unfinished columns, the best 4.48 m.",
+    "In Koropi: Metamorfosi (10th c.), Agios Loukas in a Frankish tower, Panagia Koursala (1302), Panagia Thiti (1763) and Agia Triada (1791). Churches are often locked.",
+    "In October 1944 a reprisal here left 47 people executed and about 500 houses burned. Sources: EMENA PDF (Doulis), Greek war museum."
+   ],
+   "s": "EMENA PDF, militarytourism.warmuseum.gr. Map pin approximate"
+  },
+  "trip-hymettus-south": {
+   "t": "Hymettus south and east: Koutouki cave, Vari Pan cave, Kakoremma quarry road",
+   "l": "main stop",
+   "p": [
+    "Go to Paiania by bus for Koutouki. The formations have nicknames: Statue of Liberty, Tower of Pisa, Olympic torch. The cave was found in 1926 when a goat fell through the roof. Visits are guided, in the mornings.",
+    "Then Vari. The Pan cave there has reliefs, inscriptions and about 1,000 lamps; the barrier was breached and it is now closed.",
+    "Kakoremma has an abandoned quarry with an ancient marble road. The Liontari Pan cave at Glyka Nera has a link to Menander's Dyskolos.",
+    "Sources: travel.gr, Showcaves.com, EMENA PDF. I did not confirm current Koutouki hours."
+   ],
+   "s": "travel.gr, Showcaves.com, EMENA PDF, mountainsofgreece. Map pin approximate"
+  },
+  "trip-kithairon": {
+   "t": "Kithairon: Air Force summit chapel and Eleutherai fortress",
+   "l": "main stop",
+   "p": [
+    "Go by car to Vilia or Erythres. The summit chapel is by Vasilis Giannakis (1960), built during his military service; the summit is on the Attica/Boeotia border, so check access first.",
+    "Eleutherai (Gyftokastro) is a 4th-century BC Theban border fort about 12 times the size of Phyle. Below it are the temple of Dionysos Eleuthereus and two Early Christian basilicas.",
+    "The Osios Meletios monastery lies nearby. Sources: ek-mag, Exploring Greece, Wikiwand, Topostext. See also the Eleutherai and Vilia trip."
+   ],
+   "s": "ek-mag.com, Exploring Greece, Wikiwand, Topostext. Map pin approximate"
+  },
+  "elefsina": {
+   "t": "Elefsina: Eleusis, oil mill, distillery and ship graveyard",
+   "l": "main stop",
+   "p": [
+    "Start at the Archaeological Site of Eleusis (the Sanctuary of the Mysteries). From the Telesterion look down to the oil-mill tanks and the refinery. Then walk to the seafront and the two BOTRYS chimneys; wrecks lie in the bay.",
+    "The Old Oil Mill is the ex-Charilaos soap works (1875): 23 buildings, 28 cylindrical tanks, a festival venue, with a Diachronic Museum planned. The BOTRYS distillery (1898) closed after 1974; its power house, machines and two chimneys were listed in 2008. They stand side by side on the seafront.",
+    "Ship graveyard: Mediterranean Sky lies on its side and tanker Noor 1 sits nearby. The Kronos factory is where the Aischylia festival began; Iris is interwar. A second cooking-oil factory, closed 1996, may be the same site as the oil mill; this is unresolved.",
+    "The PYRKAL arms plant has 100+ buildings, was bought by ELPE in 2017, then looted; it is dangerous, view from outside only. Also the Hadrianic Roman bridge at the east entrance, Sacred Way remains, and the Straton grave plot at Aspropyrgos. Get there by suburban railway or by car along Iera Odos."
+   ],
+   "s": "efada.gr, Skai, CNN Greece, urbexsession, Efsyn, GTP, elefsina.gr. Map pin approximate"
+  },
+  "megara": {
+   "t": "Megara: Theagenes fountain, Alkathous old town, Eleonas churches",
+   "l": "main stop",
+   "p": [
+    "Start at the 5th-century BC Fountain of Theagenes. Find the rusted century-old locomotive in the old station yard, and the circular tower-tomb of the mythical king Kar at the south-west edge, where the ancient Skironian road starts.",
+    "Climb Alkathous hill for the old town of lanes and chapels with Saronic views. Small Agia Paraskevi sits on a possible temple site, with faded frescoes behind the altar.",
+    "Three listed Byzantine churches stand in the Eleonas olive grove: Agios Athanasios, Agios Georgios and Metamorfosi. Agios Georgios on the Pachi fort hill has fort masonry to look for.",
+    "Also a Petka oil mill, the Kastaneio folklore museum and the Skironio museum (status unchecked). On the coast road to Elefsina a passenger ship lies on its side below a curve; that is a lead and I have no pinned spot. Megara is reached by bus or car along the Corinth road."
+   ],
+   "s": "athensattica.com, athensguide.com, efada.gr. Map pin approximate"
+  },
+  "eleutherai-vilia": {
+   "t": "Eleutherai fort, Vilia and Aigosthena",
+   "l": "main stop",
+   "p": [
+    "Drive to Gyftokastro, between Erythres and Vilia. Eleutherai is a 4th-century BC Theban border fort about 12 times the size of Phyle, with Byzantine repairs and a small settlement inside. Below are the foundations of the Dionysos Eleuthereus temple (16.55 x 8.76 m) and two Early Christian basilicas.",
+    "At Vilia find the 1893 Transfiguration church by Ernst Ziller. The village also has Taxiarches (1637), the 14th-century Dormition, a folklore museum (2016) with a piece of the 1940 Sakellariou aircraft, and Agios Athanasios. Palaiochori is an abandoned village with St George; Osios Meletios monastery is on Kithairon.",
+    "End at Porto Germeno: climb to the Aigosthena wall circuit, a fortified harbour with towers above Psatha.",
+    "Do not confuse this Vilia with the Vilia of the Lavreotiki galleries. Sources: Exploring Greece, Wikiwand (Greek), Topostext."
+   ],
+   "s": "Exploring Greece, Wikiwand (el), Topostext. Map pin approximate"
+  },
+  "salamis-west": {
+   "t": "Salamis west: Faneromeni monastery and the Cape Kara battery",
+   "l": "main stop",
+   "p": [
+    "Take the ferry from Perama to Salamis, then go to Phaneromeni Monastery (founded 1682). Count the figures in the 1735 catholicon paintings by Markou, about 3,530 per the guide. St Lavrentios is buried here, and the Navy had its first base here in 1878-81.",
+    "The hermitage of Prophet Elias was destroyed by the Germans in 1944 and is a ruin. The Sikelianos house is by appointment only.",
+    "At Cape Kara is a German WWII battery with two gun pits, underground bunkers with iron doors and roof hatches, and two AA bases. At the beach, cut gun barrels stand upright as bollards. It is remote and rough.",
+    "In Salamis town: Agios Dimitrios (1806, Chalepas work, Karaiskakis's tomb, short hours) and the Cave of Euripides above Peristeria. St Nikolaos the Younger at Batsi is on private land. Sources: Wikipedia, ww2wrecks, travel.gr."
+   ],
+   "s": "Wikipedia (Phaneromeni), ww2wrecks.com, travel.gr, olympias.lib.uoi.gr. Map pin approximate"
+  },
+  "salamis-east": {
+   "t": "Salamis east: Kynosoura navy ruins, naval base edge, Kanakia",
+   "l": "main stop",
+   "p": [
+    "Walk the Kynosoura peninsula to see the WWI stone naval buildings A-E, observation posts K1-K3, 1936-41 concrete walls, a water tower and a lighthouse. The Kynosoura tumulus on the north side is linked to the Battle of Salamis dead. An approved cultural conversion exists; an abandoned quarry is proposed for demolition.",
+    "The Salamis Naval Base (Arapis/Amphiali) has run since 1881 and was a German submarine base in WWII. Photography is forbidden. Its rock-cut shelters of 1936-40 are not accessible. The Perama-Amphiali light railway ran until 1977; I did not check for traces.",
+    "Ampelakia dockyards can be seen from the ferry. At Kanakia: Lemonion monastery (c.1800), the 10th-century chapel of Agios Ioannis Kalyvitis, a Mycenaean acropolis (possibly fenced) and the Fourithi beacon summit.",
+    "Sources: CNN Greece, Wikipedia, ww2wrecks, travel.gr."
+   ],
+   "s": "CNN Greece, Wikipedia (Salamis Naval Base), ww2wrecks.com, travel.gr. Map pin approximate"
+  },
+  "lavrio-town": {
+   "t": "Lavrio and the French company town",
+   "l": "main stop",
+   "p": [
+    "Reach Lavrio by KTEL bus or car (about 1.5 hours). Start at the French Wharf, the ore loader of 1886-88 (listed 1987, restored by NTUA in 2018). Then the Technological and Cultural Park (LTCP): Brunton and calamine furnaces, and the building-sized smoke filter; 17 of 42 buildings are restored. The Serpieri statue in the square once stood in the National Gallery garden.",
+    "The Compagnie Française des Mines du Laurium ran 1875-1981. Its remains also include warehouse ruins, the Industrial Museum, the palm grove, the Kyprianos workers quarter and the 1864 director's house, now the town hall.",
+    "The Hellenic Metallurgical Co. left a clock tower, ore washeries (1873), a machine shop and foundry, a Mineralogical Museum in a late-19th century washery, the 1885 fish market and the old town hall.",
+    "Ruins: Lavrio spinning mills (1939-91), the Aigaio textile mill (1955-90) and the 1885 railway shed with a rusting railbus. Miners' memorial by N. Varlamis with verses by Dermatis. Makronisos lies offshore and cannot be landed on."
+   ],
+   "s": "LTCP (NTUA), athensattica.com, Google Arts and Culture, visitgreece.gr, travel.gr. Map pin approximate"
+  },
+  "mines-thorikos": {
+   "t": "Lavreotiki mines: Thorikos, Kamariza, Chaos sinkhole, Souriza",
+   "l": "main stop",
+   "p": [
+    "Start at Thorikos: the late-6th century BC theatre (oldest in Greece) has an oval orchestra. On Velatouri are Mycenaean tombs and an acropolis, with a metal washery beside the theatre.",
+    "At Kamariza, the Serpieri shaft headframe (165 m, 1880) at Agios Konstantinos is seen from outside; restoration is under way. The mineralogical museum is closed. The 1896 strike has a Miner monument. The Chaos sinkhole is 50-55 m deep in Sounio National Park, heart-shaped, with tunnels in its walls.",
+    "In the Souriza valley the Agia Triada church starts two marked routes past restored ancient washeries, cisterns, the Asklipiakon workshop and Drymos 1: a green loop of 2 km and a blue 360 m step-free path.",
+    "Gallery entrances (Kamariza, Agrileza Fernando, Plaka 145/80, Vilia 23) are for explorers only; treat them as context. Get there by car from Lavrio."
+   ],
+   "s": "travel.gr, iefimerida, UNESCO tentative list, oryktosploutos.net, archaeology.wiki. Map pin approximate"
+  },
+  "sounio": {
+   "t": "Cape Sounion: Poseidon and the forgotten Athena temple",
+   "l": "main stop",
+   "p": [
+    "Take the KTEL coast bus or drive the coast road to Cape Sounion (about 1.5 hours). The Temple of Poseidon stands on the cape; the site is on the UNESCO tentative list with Lavreotiki.",
+    "Lord Byron's signature on a column near the entrance is widely said to exist. I have not checked this and it is from memory, so treat it as lore.",
+    "Walk north-east to the lesser sanctuary of Athena Sounias on a low hill, fenced and ignored by most. The Parthenon-Aphaia-Sounion triangle is also lore.",
+    "Sounio National Park lies between Lavrio and Sounio; see the Lavreotiki mines trip. Ticket and hours were not checked."
+   ],
+   "s": "UNESCO tentative list, travel.gr. Map pin approximate"
+  },
+  "saronic-bunkers": {
+   "t": "Saronic coast bunkers: Feriza battery, Saronida, Palaia Fokaia, Keratea",
+   "l": "main stop",
+   "p": [
+    "Drive the Athens-Sounio coast road to Feriza and climb the hill above the village. The Italian battery of 1943 has five gun spots (105/28 mm), a trench network, a tobruk pillbox and underground passages. On the beach there are pillboxes half-buried in gravel.",
+    "Saronida peninsula has 3 German pillboxes and a soldiers' room. Palaia Fokaia has 2 pillboxes and an underground room. All are overgrown.",
+    "The Oria memorial for Italian POWs lost in 1944 is about 500 m past the km 59 parking on the Athens-Sounio road. Also Charakas beach MG bunkers at Keratea and the Agia Marina/Lombarda MG bunkers at Koropi, visible from the road.",
+    "Alykes at Anavyssos was a salt works until 1980 and is now a wildlife habitat with a walkable loop. Sources: orestistrips blog, Greek war museum, Atlas Obscura."
+   ],
+   "s": "orestistrips blog, militarytourism.warmuseum.gr, Atlas Obscura. Map pin approximate"
+  },
+  "mesogeia-churches": {
+   "t": "Mesogeia church trail: Koropi, Markopoulo, Keratea, Spata, Paiania",
+   "l": "main stop",
+   "p": [
+    "Use a car; the stops are spread over the Mesogeia plain. At Markopoulo, Agia Paraskevi (1741, Markou murals) and Panagia Varaba (c.1200). Look at the Varaba tympanum for the scratched horseman and two ships (graffito 1203-4). Also Agia Thekla and Agios Georgios at Kadi.",
+    "At Keratea, Agia Kyriaki (1197) has the stag-Christ vision and a naked Christ on the paten. The Bia house is abandoned, with restoration planned for a folk museum.",
+    "At Koropi: Metamorfosi (10th c.), Agios Loukas at Lambrika in a Frankish tower with 17th-century frescoes, Koursala (1302), Thiti (1763) and the 1791 monastery. Peta Agioi Theodoroi (12th-century apse) is a lead.",
+    "Also Spata (Christ in Spata, a 1956 church, pilgrimage since 1971) and Paiania (Agia Paraskevi, layered phases). The Markopoulo station closed in 1957; the 2004 Olympic equestrian and shooting centres are here. Many churches are locked."
+   ],
+   "s": "EMENA PDFs (Doulis), Wikiwand, religiousgreece.gr, Skai, Showcaves, fosfanariou.gr. Map pin approximate"
+  },
+  "marathon": {
+   "t": "Marathon: Soros, battlefield, museum and the marble dam",
+   "l": "main stop",
+   "p": [
+    "Take the KTEL bus or drive to Marathon. The Soros is the 9 m mound over 192 Athenians killed in 490 BC; the site is fenced. Its gravestones were reportedly reused by Herodes Atticus; treat as reported.",
+    "Near Schinias is a Tropaeum copy (the original is in the museum). The Marathon museum has the tumuli of the Plataeans and Vranas, and Tsepi has an Early Bronze cist cemetery that opens irregularly.",
+    "Marathon Dam (1926-29, Ulen Co.) has a Pentelic marble face, a road on the crest and a water museum beside it with ore carts and a pipe mould (irregular hours). A replica of the Athenian Treasury of Delphi stands at the foot of the dam face. It appears in the 1970 film Ypolochagos Natasa.",
+    "The 2004 Olympic rowing centre at Schinias was built on the battlefield wetland amid protests and is partly open."
+   ],
+   "s": "thecollector.com, travel.gr, Wikipedia (Marathon Dam), hoc.gr. Map pin approximate"
+  },
+  "nea-makri-mati": {
+   "t": "Nea Makri and Mati: US Navy base, Brexiza, St Ephraim, memorials",
+   "l": "main stop",
+   "p": [
+    "View the former US Navy communication station from the fence on the Nea Makri seafront. It was handed to the Greek Navy in 1990; press calls it the Greek Area 51. The transmitter field at Kato Souli is a lead.",
+    "Brexiza has an Isis-Serapis shrine of Herodes Atticus (160 AD) on an artificial island with baths. The Monastery of the Annunciation on Amomon hill holds St Ephraim, martyred 1426 per tradition; it shows the tree he was hung on and his relic.",
+    "The Mati fire of 23 July 2018 killed 102-104 people. The Nea Makri cemetery memorial is over an alleged mass grave, which is the subject of a 2026 Supreme Court complaint. The annual-service memorial is at Kokkino Limanaki (spot not pinned).",
+    "This is a sensitive place. Visit quietly. Sources: Greek Reporter, Wikipedia, Protothema."
+   ],
+   "s": "Greek Reporter, Wikipedia (Nea Makri), Protothema. Map pin approximate"
+  },
+  "rhamnous-oropos": {
+   "t": "Rhamnous and Oropos: Nemesis, Amphiareion, the old prison",
+   "l": "main stop",
+   "p": [
+    "Start at Rhamnous by car. Along the approach road look for the classical tomb enclosures with naiskoi. The site has the Temple of Nemesis (Pheidias circle) and a garrison deme walled to the sea with two small guard harbours.",
+    "Then the Amphiareion near Oropos, a healing oracle: five marble theatre thrones, a 110 m dormitory stoa, the spring and the Klepsydra water clock. Hours are 8:30-15:30. Ancient Oropos/Graia and the Delphinion harbour are nearby, with the Oropos lagoon (100+ bird species).",
+    "Old Oropos prison was the Amalieio orphanage (1906), wrecked by the 1938 quake, and held Theodorakis under the junta. A redevelopment was tendered in 2022 and its status is unknown.",
+    "The PHAETHON technological museum at Kalamos has about 1,500 clocks, by appointment."
+   ],
+   "s": "Athens Voice, archaeology.wiki, travel.gr, iefimerida. Map pin approximate"
+  },
+  "aegina-town": {
+   "t": "Aegina town: Kapodistrias buildings, Kapralos, modernist houses",
+   "l": "main stop",
+   "p": [
+    "Take the ferry from Piraeus. In the 1828-30 Kapodistrian core: Eynardeio (teacher school, first National Library; listed as decaying), the Municipal Theatre, Government House, the pink Markellos Tower and the Metropolis with two tall bell towers. Find the Kapodistrias choir stall still in place inside. The Orphanage, later a prison, is closed; view from the street.",
+    "Also the Kapralos workshop-museum (frieze of the Battle of Pindus; seasonal), Kolona with its single column and museum, the abandoned Kanaris house and Varotsos's glass Gate of Aegina on the harbour walk.",
+    "Modernist houses: the Moralis house by Aris Konstantinidis (private, cubist openings) can be seen from the Plakakia coast. Artists' houses by Fotiadis, Sfakianaki and Zambikos use exposed concrete.",
+    "The Kazantzakis house of 1937 by Vasilis Douros: sources disagree on whether it is at Plakakia or Livadi. Exterior only."
+   ],
+   "s": "visitgreece.gr, greeka.com, iefimerida. Map pin approximate"
+  },
+  "aegina-island": {
+   "t": "Aegina island: Paleochora, Aphaia and the junta hotels",
+   "l": "main stop",
+   "p": [
+    "Paleochora was the medieval capital, abandoned about 1800. It has 30+ chapels and a castle on top; look for frescoes inside some. Near it is the St Nektarios convent (1904) with his relic and a huge new basilica.",
+    "Faneromeni (13th century) is a church in a catacomb. Omorfi Ekklisia (late 12th century) is the best-preserved Byzantine monument on Aegina but is usually locked. Agios Antonios is reached by hiking.",
+    "Also the Temple of Aphaia (lore of the Parthenon-Sounion triangle), Zeus Hellanios on Mt Oros and the fortified Chrysoleontissa monastery.",
+    "Junta-era ruins: the Aigina Maris resort at Perdika (closed mid-1980s, fenced, partly burned) and the unfinished Mariza hotel at Agia Marina (about 9,000 m2). Check access."
+   ],
+   "s": "greeka.com, Wikipedia (Paliachora), powergame.gr. Map pin approximate"
+  },
+  "brauron-rafina": {
+   "t": "Brauron and the Rafti coast",
+   "l": "main stop",
+   "p": [
+    "Reach Vravrona by car or bus towards Porto Rafti. At the Sanctuary of Artemis, find the chapel of Agios Georgios on the spot of the archaic temple, with ancient blocks in its walls, and the 5th-century BC stone bridge by the stoa. The stoa belonged to the 'little bears'.",
+    "The Brauron Museum (1969) holds the Relief of the Gods and votive reliefs.",
+    "At Porto Rafti: the harbour of the April 1941 Allied evacuation, St Spyridon on Piratis hill and Agia Marina (1949).",
+    "At Rafina a German 1941 shelter at Ochyro/Panagitsa hill with 3 entrances is a lead. The source conflates it with Drapetsona, so it is unverified."
+   ],
+   "s": "travel.gr, archaeology.wiki, Wikipedia (Porto Rafti), parapolitika.gr. Map pin approximate"
+  }
+ }
+}

@@ -1,0 +1,1015 @@
+{
+ "sights": [
+  {
+   "id": "ellinikon-saarinen",
+   "name": "Ellinikon East Terminal (Saarinen)",
+   "main": true,
+   "opt": false,
+   "blurb": "Eero Saarinen's curved 1969 concrete-and-glass terminal; seen over the fence from Vouliagmenis Ave.",
+   "when": "Closed and fenced; visible from the road. Works ongoing.",
+   "nv": true,
+   "q": "Leof. Vouliagmenis, Elliniko (old airport east terminal)",
+   "days": null,
+   "k": "core",
+   "v": "A",
+   "ip": [
+    5,
+    4
+   ],
+   "f": 5
+  },
+  {
+   "id": "ellinikon-airfield",
+   "name": "Old Ellinikon airport and US air base",
+   "main": true,
+   "opt": false,
+   "blurb": "The abandoned airfield: aircraft left on the apron and the ex-Olympic Airlines building, seen through fences.",
+   "when": "Mostly closed building site; perimeter walk only.",
+   "nv": true,
+   "q": "Elliniko, along Leof. Poseidonos / Vouliagmenis fence line",
+   "days": null,
+   "k": "core",
+   "v": "A",
+   "ip": [
+    5,
+    4
+   ],
+   "f": 4
+  },
+  {
+   "id": "zenetos-round-school",
+   "name": "The Round School (Zenetos)",
+   "main": true,
+   "opt": false,
+   "blurb": "Takis Zenetos's circular concrete school ring at Agios Dimitrios; seen from the street.",
+   "when": "School in use; look from the street, no entry.",
+   "nv": false,
+   "q": "Papagou 23 & Kallitheas, Agios Dimitrios",
+   "days": null,
+   "k": "core",
+   "v": "A",
+   "ip": [
+    5,
+    4
+   ],
+   "f": 4
+  },
+  {
+   "id": "paidoupoli-voulas",
+   "name": "Voula Children's Village (Tzelepis)",
+   "main": true,
+   "opt": false,
+   "blurb": "1930s modernist holiday pavilions on the Aixoni peninsula; compare the ruined and the restored buildings.",
+   "when": "Partly ruin, partly in use; visible from the street.",
+   "nv": true,
+   "q": "Akra Aixonis peninsula, Voula",
+   "days": null,
+   "k": "core",
+   "v": "A",
+   "ip": [
+    5,
+    4
+   ],
+   "f": 3
+  },
+  {
+   "id": "phaleron-war-cemetery",
+   "name": "Phaleron War Cemetery and Athens Memorial",
+   "main": false,
+   "opt": false,
+   "blurb": "Commonwealth WWII cemetery with a Cross of Sacrifice, an Indian cremation monument and the Athens Memorial.",
+   "when": "Open; check CWGC for hours.",
+   "nv": true,
+   "q": "Makariou 3, Alimos",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    4,
+    4
+   ],
+   "f": 3
+  },
+  {
+   "id": "averof",
+   "name": "Battleship Averof and destroyer Velos",
+   "main": true,
+   "opt": false,
+   "blurb": "The Balkan Wars flagship as a floating museum, with the destroyer Velos nearby.",
+   "when": "Open as a floating museum; check hours.",
+   "nv": true,
+   "q": "Flisvos marina / Trokadero, Palaio Faliro",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    4,
+    5
+   ],
+   "f": 5
+  },
+  {
+   "id": "snfcc-library",
+   "name": "National Library of Greece (Renzo Piano)",
+   "main": true,
+   "opt": false,
+   "blurb": "Public reading rooms in the Piano complex; take the roof park for the view.",
+   "when": "Open; check library hours.",
+   "nv": true,
+   "q": "Syngrou 364, Kallithea",
+   "days": null,
+   "k": "core",
+   "v": "C",
+   "ip": [
+    3,
+    4
+   ],
+   "f": 5
+  },
+  {
+   "id": "eugenides",
+   "name": "Eugenides Foundation planetarium and library",
+   "main": true,
+   "opt": false,
+   "blurb": "Large-dome digital planetarium, science centre and a technical library open since 1966.",
+   "when": "Open; check the planetarium schedule.",
+   "nv": true,
+   "q": "Syngrou 387, Palaio Faliro",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    3,
+    4
+   ],
+   "f": 4
+  },
+  {
+   "id": "faliro-beachvolley",
+   "name": "Faliro Olympic Beach Volleyball Centre (abandoned)",
+   "main": false,
+   "opt": false,
+   "blurb": "A 2004 venue left to rust: steel frame and hardened sand.",
+   "when": "Abandoned and fenced; view from outside.",
+   "nv": true,
+   "q": "Faliro coastal zone, Kallithea / Palaio Faliro",
+   "days": null,
+   "k": "core",
+   "v": "A",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 3
+  },
+  {
+   "id": "elliniko-olympic-ruins",
+   "name": "Elliniko Olympic Hockey and Softball centres",
+   "main": false,
+   "opt": false,
+   "blurb": "Dead pitches and stands behind fences; the Agios Kosmas halls have leaking roofs.",
+   "when": "Abandoned and fenced.",
+   "nv": true,
+   "q": "Elliniko, between Poseidonos Ave and the coast",
+   "days": null,
+   "k": "core",
+   "v": "A",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 3
+  },
+  {
+   "id": "astir-vouliagmeni",
+   "name": "Astir Vouliagmeni resort complex",
+   "main": true,
+   "opt": false,
+   "blurb": "1960s resort of bungalows round a cove and the Arion hotel, now Four Seasons; partly visible.",
+   "when": "Private resort; look from outside or from the sea side.",
+   "nv": true,
+   "q": "Laimos peninsula, Vouliagmeni",
+   "days": null,
+   "k": "core",
+   "v": "A",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 4
+  },
+  {
+   "id": "apollo-zoster",
+   "name": "Temple of Apollo Zoster",
+   "main": false,
+   "opt": false,
+   "blurb": "6th-century BC foundations on the rock edge at Laimos.",
+   "when": "Open and fenced; access through the hotel beach.",
+   "nv": true,
+   "q": "Laimos peninsula, Vouliagmeni (ticket via hotel beach)",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    3,
+    3
+   ],
+   "f": 3
+  },
+  {
+   "id": "st-nicholas-laimos",
+   "name": "Chapel of St Nicholas, Laimos (Xenos)",
+   "main": true,
+   "opt": false,
+   "blurb": "A one-person chapel of pebble and marble mosaic walls, built in 1947 by a painter.",
+   "when": "Open.",
+   "nv": true,
+   "q": "Rocks of Laimos, Vouliagmeni",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    5,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "nea-smyrni-square",
+   "name": "Nea Smyrni square and the Palouki obelisk",
+   "main": false,
+   "opt": false,
+   "blurb": "The refugee town's main square: a 5 m obelisk, swan lakes and fountains.",
+   "when": "Always open.",
+   "nv": false,
+   "q": "Pl. Nea Smyrni",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 3
+  },
+  {
+   "id": "adonis-cafe",
+   "name": "Adonis café, Nea Smyrni",
+   "main": false,
+   "opt": false,
+   "blurb": "A square café where Theodorakis drank coffee; go up to the mezzanine.",
+   "when": "Open; mezzanine only.",
+   "nv": true,
+   "q": "Pl. Nea Smyrni (mezzanine)",
+   "days": null,
+   "k": "core",
+   "v": "C",
+   "ip": [
+    3,
+    2
+   ],
+   "f": 2
+  },
+  {
+   "id": "agia-fotini-nea-smyrni",
+   "name": "Agia Fotini, Nea Smyrni",
+   "main": false,
+   "opt": false,
+   "blurb": "A church whose 33 m bell tower copies the one at Agia Fotini in Smyrna.",
+   "when": "Open at service times; check.",
+   "nv": true,
+   "q": "Nea Smyrni",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    4,
+    4
+   ],
+   "f": 3
+  },
+  {
+   "id": "estia-nea-smyrni",
+   "name": "Estia of Nea Smyrni",
+   "main": false,
+   "opt": false,
+   "blurb": "Three museums and a library in one building: art, Byzantine and Asia Minor art, and the Asia Minor Campaign.",
+   "when": "Open; check hours.",
+   "nv": true,
+   "q": "K. Palaiologou 1, Nea Smyrni",
+   "days": null,
+   "k": "core",
+   "v": "C",
+   "ip": [
+    4,
+    4
+   ],
+   "f": 3
+  },
+  {
+   "id": "pontic-market-kallithea",
+   "name": "Covered Pontic market, Kallithea",
+   "main": false,
+   "opt": false,
+   "blurb": "A hidden arcade entrance on Platonos with 62 small businesses.",
+   "when": "Open; shop hours.",
+   "nv": true,
+   "q": "Platonos (entrance), near Pl. Davaki, Kallithea",
+   "days": null,
+   "k": "core",
+   "v": "A",
+   "ip": [
+    3,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "megalou-alexandrou-memorial",
+   "name": "Megalou Alexandrou settlement memorial",
+   "main": true,
+   "opt": false,
+   "blurb": "A defaced memorial without an inscription, beside basketball courts.",
+   "when": "Visible from the street.",
+   "nv": true,
+   "q": "Block Kremou-Kolokotroni-Achilleos-Argyrokastrou, Kallithea (basketball courts)",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    5,
+    2
+   ],
+   "f": 1
+  },
+  {
+   "id": "blind-lighthouse",
+   "name": "Blind Lighthouse and Museum of Touch",
+   "main": false,
+   "opt": false,
+   "blurb": "A neoclassical house in Kallithea holding the Museum of Touch.",
+   "when": "Open; hours unconfirmed.",
+   "nv": true,
+   "q": "Neoclassical building, Kallithea (address not found)",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    3,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "palladio-cafe",
+   "name": "Palladio café, Kallithea",
+   "main": false,
+   "opt": false,
+   "blurb": "A 1938 building with its own shelter, once a bridge club.",
+   "when": "Open; hours unverified.",
+   "nv": true,
+   "q": "Kallithea (address not found)",
+   "days": null,
+   "k": "core",
+   "v": "C",
+   "ip": [
+    3,
+    2
+   ],
+   "f": 2
+  },
+  {
+   "id": "harokopio",
+   "name": "Harokopio University",
+   "main": false,
+   "opt": false,
+   "blurb": "Campus on the old Tzitzifies estate; the library wing dates from 2000.",
+   "when": "Open to the academic community.",
+   "nv": true,
+   "q": "El. Venizelou 70, Kallithea",
+   "days": null,
+   "k": "core",
+   "v": "C",
+   "ip": [
+    3,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "panteion",
+   "name": "Panteion University and library",
+   "main": false,
+   "opt": false,
+   "blurb": "A university library on three floors, called one of the city's most beautiful.",
+   "when": "Open to students; public access unverified.",
+   "nv": true,
+   "q": "Syngrou 136, Kallithea",
+   "days": null,
+   "k": "core",
+   "v": "C",
+   "ip": [
+    3,
+    3
+   ],
+   "f": 3
+  },
+  {
+   "id": "benaki-toy-kouloura",
+   "name": "Kouloura villa, Benaki Toy Museum",
+   "main": false,
+   "opt": false,
+   "blurb": "A Gothic two-tower seafront villa, now a toy museum.",
+   "when": "Open; check hours.",
+   "nv": true,
+   "q": "Tritonos x Poseidonos, Palaio Faliro",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    3,
+    4
+   ],
+   "f": 3
+  },
+  {
+   "id": "xirotagaro",
+   "name": "St George Xirotagaro",
+   "main": false,
+   "opt": false,
+   "blurb": "The oldest church in Palaio Faliro, next to the Naval Tradition museum.",
+   "when": "Open; check.",
+   "nv": true,
+   "q": "Next to Museum of Naval Tradition, Palaio Faliro",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "dormition-achilleos",
+   "name": "Dormition church, Achilleos St",
+   "main": false,
+   "opt": false,
+   "blurb": "A large church with a dome modelled on Hagia Sophia.",
+   "when": "Open; check.",
+   "nv": true,
+   "q": "Achilleos St, Palaio Faliro",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    3,
+    4
+   ],
+   "f": 2
+  },
+  {
+   "id": "agion-panton-blocks",
+   "name": "Interwar blocks, Agion Panton 80 and 82",
+   "main": false,
+   "opt": false,
+   "blurb": "Two adjoining late-1930s modernist apartment blocks on the old Thiseos avenue.",
+   "when": "Always visible from the street.",
+   "nv": true,
+   "q": "Agion Panton 80, 82, Kallithea",
+   "days": null,
+   "k": "core",
+   "v": "A",
+   "ip": [
+    3,
+    3
+   ],
+   "f": 1
+  },
+  {
+   "id": "constantine-helen-glyfada",
+   "name": "Sts Constantine and Helen, Glyfada",
+   "main": false,
+   "opt": false,
+   "blurb": "A rotunda church completed in 1945, with Kontoglou's Platytera in the apse.",
+   "when": "Open at service times; check.",
+   "nv": true,
+   "q": "Poseidonos x S. Karagiorga, Glyfada",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    4,
+    4
+   ],
+   "f": 2
+  },
+  {
+   "id": "asia-minor-treasury",
+   "name": "Asia Minor Treasury, Monastery of St Nektarios",
+   "main": false,
+   "opt": false,
+   "blurb": "A small museum of relics, including those of Metropolitan Pavlos Tsaousoglou.",
+   "when": "Open; check hours.",
+   "nv": true,
+   "q": "Ivis 109, Glyfada",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "panteleimon-vosporos",
+   "name": "St Panteleimon of Vosporos, Glyfada",
+   "main": false,
+   "opt": false,
+   "blurb": "A church facing the settlement that was cleared for the airport.",
+   "when": "Open; check.",
+   "nv": true,
+   "q": "K. Karamanli 4-9, Glyfada",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "poets-road-glyfada",
+   "name": "Seferis-Elytis monument and Poets' Road",
+   "main": false,
+   "opt": false,
+   "blurb": "Verses on paving and benches along Lampraki Avenue.",
+   "when": "Always visible.",
+   "nv": false,
+   "q": "Lampraki Ave, Glyfada",
+   "days": null,
+   "k": "core",
+   "v": "C",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "asyrmatos-agdimitrios",
+   "name": "Asyrmatos park (former radio site)",
+   "main": false,
+   "opt": false,
+   "blurb": "A former wireless station turned park with trees, a theatre and a music school.",
+   "when": "Open park.",
+   "nv": true,
+   "q": "End of Asyrmatou St, Agios Dimitrios",
+   "days": null,
+   "k": "core",
+   "v": "A",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "euonymos-theatre",
+   "name": "Ancient Theatre of Euonymos, Alimos",
+   "main": false,
+   "opt": false,
+   "blurb": "A theatre found in 1973 during a factory extension; about 2,500 seats.",
+   "when": "Visible from the street or fenced.",
+   "nv": true,
+   "q": "Alimos (Trachones side)",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 3
+  },
+  {
+   "id": "geroulanos-entrance-church",
+   "name": "Church of the Entrance of the Theotokos, Geroulanos estate",
+   "main": false,
+   "opt": false,
+   "blurb": "A domed free-cross church, possibly 11th century in its first phase.",
+   "when": "Open; check.",
+   "nv": true,
+   "q": "Trachones/Geroulanos estate beside the stream, Alimos",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "pani-hill",
+   "name": "Pani Hill, quarry and Pan sanctuary",
+   "main": false,
+   "opt": false,
+   "blurb": "A classical quarry reused in the Mid-Byzantine period, on a declared archaeological hill.",
+   "when": "Open hill.",
+   "nv": true,
+   "q": "Alimos",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    3,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "argyroupoli-library",
+   "name": "Argyroupoli lending library",
+   "main": false,
+   "opt": false,
+   "blurb": "A neighbourhood reading room opened in 1976.",
+   "when": "Open; check hours.",
+   "nv": true,
+   "q": "Rethymnis & Dodekanisou 37, Argyroupoli",
+   "days": null,
+   "k": "core",
+   "v": "C",
+   "ip": [
+    3,
+    3
+   ],
+   "f": 1
+  }
+ ],
+ "guide": {
+  "ellinikon-saarinen": {
+   "t": "Ellinikon East Terminal (Saarinen)",
+   "l": "main stop",
+   "p": [
+    "A long, low terminal with a sweeping curved concrete canopy and a glass front, sitting behind a fence on the Vouliagmenis side of the old airport. It is the only Saarinen building in Greece, and it still looks like a 1960s airport. Stand across the road and look at the roof edge: the whole building reads as one bent slab.",
+    "The register gives 1969 for the concrete terminal. From general knowledge (unverified here): Saarinen designed it around 1960-61, just before he died, and others finished it. It matches his TWA terminal in New York in spirit, but is calmer and more horizontal.",
+    "The airport closed in 2001 and the terminal was left empty. It is being kept inside the Ellinikon redevelopment, but nothing public is open. Expect hoardings and construction traffic, and treat the road view as the visit.",
+    "Do not confuse it with the old West terminal and the apron further along the perimeter, covered in the next stop. Sources conflict on how the building will be reused; check before you go."
+   ],
+   "s": "Wikipedia (Ellinikon International Airport); CNN Travel. Dates beyond the register unverified"
+  },
+  "ellinikon-airfield": {
+   "t": "Old Ellinikon airport and US air base",
+   "l": "main stop",
+   "p": [
+    "Walk the fence line along Poseidonos and Vouliagmenis and you see the airfield that closed in 2001: runways, the West terminal, the ex-Olympic Airlines building and aircraft hulks left on the apron. Most of it is behind fences, so this is a walk along the edge, not a visit.",
+    "The Americans shared the field until June 1991; US presence here runs 1945-91. The base closed in 1991 under a deal with the Greek government. Reports say the big platform hangars were demolished in February 2011.",
+    "The Athens radar centre is still on the field. Much of the rest is now a building site for the Ellinikon redevelopment, so what you can see changes from month to month.",
+    "Plan a long, flat walk on the perimeter. Photographers' accounts describe the aircraft as visible from outside; I could not confirm which ones are still there in 2026."
+   ],
+   "s": "ThePointsGuy; Smithsonian Air & Space; UPI 1991; forgottenairfields.com. Aircraft still present unverified"
+  },
+  "zenetos-round-school": {
+   "t": "The Round School (Zenetos)",
+   "l": "main stop",
+   "p": [
+    "A round concrete school: a ring of classrooms seen from Papagou and Kallitheas streets in Agios Dimitrios. It is a working school, so you look from outside only. The shape alone is the reason to stop.",
+    "Takis Zenetos designed it in 1970 and it opened in 1976. It was renovated in 2006. Zenetos was a Greek modernist who also drew visionary futuristic city plans, so a circular school fits him.",
+    "An ERT documentary, 'Το κτίριο που έπεσε στη γη', covers the building. Athens Voice and efsyn have pieces on it.",
+    "Do not photograph pupils; come out of school hours."
+   ],
+   "s": "Athens Voice; efsyn. General notes on Zenetos from memory"
+  },
+  "paidoupoli-voulas": {
+   "t": "Voula Children's Village (Tzelepis)",
+   "l": "main stop",
+   "p": [
+    "A set of interwar modernist pavilions on the peninsula at Voula, built as a holiday colony for children. Some are renovated and in use; the administration building and one dormitory are ruinous. Compare the two states side by side.",
+    "Panos N. Tzelepis designed it in 1935-37. Parts were listed in 1988. The register says one dining hall is altered and two buildings are gone.",
+    "The map pin is approximate: sources disagree on the coordinates by about 2 km (37.8225, 23.787 versus 37.833, 23.768). Check on the map before you walk out.",
+    "Access to the site is not confirmed; treat it as a view from the street."
+   ],
+   "s": "Archetype (modernist demolitions article). Map pin approximate"
+  },
+  "phaleron-war-cemetery": {
+   "t": "Phaleron War Cemetery and Athens Memorial",
+   "l": "minor stop",
+   "p": [
+    "A quiet, designed Commonwealth cemetery in Alimos: rows of headstones, the Cross of Sacrifice, a cremation monument to 74 Indian soldiers and the Athens Memorial wall of names. Look for the 'Known unto God' stones.",
+    "The register gives about 2,050 burials, around 600 of them unidentified. The Athens Memorial lists those with no known grave. The sculpture is mostly by Louis de Soissons.",
+    "It is run by the Commonwealth War Graves Commission. Entry is free; dress and behave as in a cemetery.",
+    "The address is Makariou 3; one source row asks to verify the exact location, so check the pin."
+   ],
+   "s": "CWGC; This is Athens; VisitGreece; Greek War Museum. Map pin approximate"
+  },
+  "averof": {
+   "t": "Battleship Averof and destroyer Velos",
+   "l": "main stop",
+   "p": [
+    "A grey armoured cruiser moored at Trocadero in Palaio Faliro, open as a floating museum. Look for the bow ram and the admiral's cabin from the Balkan Wars. The destroyer Velos is moored nearby.",
+    "Averof, from 1911, was the flagship in the Balkan Wars. Velos is the destroyer whose officers mutinied against the junta in 1973. From general knowledge (unverified): she sailed to Italy and asked for asylum.",
+    "You walk the decks and go below. Tickets and hours change, so check before you go.",
+    "The two ships tell two different stories: the nation's wars in 1912-13, and a protest against the dictatorship."
+   ],
+   "s": "This is Athens; travel.gr. Velos details from memory"
+  },
+  "snfcc-library": {
+   "t": "National Library of Greece (Renzo Piano)",
+   "l": "main stop",
+   "p": [
+    "The new National Library, inside Renzo Piano's Stavros Niarchos complex on Syngrou. It has 725 seats and 8 reading rooms. Ask at the desk about access, then go up to the roof park.",
+    "The library moved here after 189 years in its old building on Panepistimiou. That is the neoclassical Vallianos building in the centre, from general knowledge.",
+    "It is a working library, so be quiet and bring ID.",
+    "The roof gives a long view over the bay; the park is a separate public space."
+   ],
+   "s": "iefimerida (libraries article)"
+  },
+  "eugenides": {
+   "t": "Eugenides Foundation planetarium and library",
+   "l": "main stop",
+   "p": [
+    "A large domed building on Syngrou with a digital planetarium and a science centre. Look for the dome from the avenue. The technical library inside has been operating since 1966.",
+    "The foundation was set up from the will of Eugenios Eugenides, a shipping businessman (general knowledge, unverified). The library is useful for engineers and students.",
+    "Planetarium shows have fixed times; the library has its own hours.",
+    "A good stop for anyone who likes science heritage rather than architecture."
+   ],
+   "s": "This is Athens; iefimerida"
+  },
+  "faliro-beachvolley": {
+   "t": "Faliro Olympic Beach Volleyball Centre (abandoned)",
+   "l": "minor stop",
+   "p": [
+    "A rusting steel frame and hardened sand, left over from the 2004 Olympics. It sits in the Faliro coastal zone beside the Taekwondo hall and the Water Plaza.",
+    "A January 2024 report in To Vima describes the site as abandoned and decaying. The sand has hardened and the frame is rusting.",
+    "It is fenced. Look from outside and do not climb in.",
+    "Check on the map for the current state of the coast zone; works have changed it before."
+   ],
+   "s": "To Vima (Jan 2024). Map pin approximate"
+  },
+  "elliniko-olympic-ruins": {
+   "t": "Elliniko Olympic Hockey and Softball centres",
+   "l": "minor stop",
+   "p": [
+    "Dead pitches and stands behind fences, left from the 2004 Olympics. The training halls on Poseidonos Avenue have leaking roofs.",
+    "The hockey centre has been decaying since 2004 and reportedly was never used. The softball/baseball field was converted to football in 2007 and is disused. The Agios Kosmas halls (2004) have leaking roofs and faulty electrics.",
+    "Most is part of the Ellinikon redevelopment area, so access is by road only.",
+    "Works may have changed the site since the 2024 report."
+   ],
+   "s": "To Vima (Jan 2024). Map pin approximate"
+  },
+  "astir-vouliagmeni": {
+   "t": "Astir Vouliagmeni resort complex",
+   "l": "main stop",
+   "p": [
+    "A modernist resort on the Laimos peninsula: bungalows stepped round a cove like an amphitheatre (the 1960 'Bells') and the Arion hotel. It is private, so you see parts from outside or from the beach and sea side.",
+    "The plan dates from 1958 in the EOT era; the resort followed in 1959-60 and the bungalows in 1960-61. The architects named in the register are Vourekas, Sakellarios, Vasileiadis and Dekavallas. The Bells were taken by Latsis (33), Angelopoulos (30-31) and Zolotas (34).",
+    "The Arion hotel is dated 1963 in one source and 1967 in another; I could not settle it. Interiors were by a decorator named 'Pinao', presidential suites came in 1972, and the Pegasus hall has a mural by Mytaras.",
+    "It is now a Four Seasons hotel. Public access to the interior is not confirmed."
+   ],
+   "s": "Athens Voice; To Vima. Arion year disputed"
+  },
+  "apollo-zoster": {
+   "t": "Temple of Apollo Zoster",
+   "l": "minor stop",
+   "p": [
+    "The foundations of a 6th-century BC temple on the rock edge of the Laimos peninsula. Not much stands, so the setting is the point.",
+    "The name, Zoster, means 'girdle' and goes with a myth that Leto loosened her belt here before giving birth. That is a myth, not a finding.",
+    "Access is through the hotel beach area, with a ticket. Opening times were not confirmed, so check.",
+    "Combine it with the chapel of St Nicholas on the same rocks."
+   ],
+   "s": "To Vima. Hours unverified"
+  },
+  "st-nicholas-laimos": {
+   "t": "Chapel of St Nicholas, Laimos (Xenos)",
+   "l": "main stop",
+   "p": [
+    "A chapel with room for one person, on the rocks at Laimos. The walls are pebble and marble in a mosaic pattern. Look for the plaque dated 1947.",
+    "The painter Nikolaos Xenos built it in 1947, bringing the materials by boat.",
+    "It is tiny: one visitor at a time. It is easy to miss from the path, so look for it near the shoreline.",
+    "Status was reported as open; I could not confirm 2026 access."
+   ],
+   "s": "CNN Greece. Map pin approximate"
+  },
+  "nea-smyrni-square": {
+   "t": "Nea Smyrni square and the Palouki obelisk",
+   "l": "minor stop",
+   "p": [
+    "The central square of Nea Smyrni: a 5 m obelisk called the 'Palouki', by Vasos Kapantais, meant to tie the town to Smyrna. The swan lakes and fountains date from a 1970 redesign.",
+    "In December 1944 the square held EAM barricades. On 1 January 1945 it was briefly named 'Winston Churchill Square'. A street car race ran here on 4 May 1971.",
+    "The Galaxias café on the square was a Panionios fan club in 1983, closed in 2001, and is now municipal.",
+    "Next door is the Adonis café, on the next stop."
+   ],
+   "s": "Protothema. Map pin approximate"
+  },
+  "adonis-cafe": {
+   "t": "Adonis café, Nea Smyrni",
+   "l": "minor stop",
+   "p": [
+    "A café on Nea Smyrni square. Go up to the mezzanine and sit there. It is where Theodorakis is said to have drunk his coffee.",
+    "It is named in a 1985 song by Kraounakis and Protopsalti. Regulars included Vanou, Kanellidou, Spartakos and Dionysiou, according to Athens Voice.",
+    "It is a working café, so order something. The 'Theodorakis sat here' line is reported, not documented."
+   ],
+   "s": "Protothema (Jan 2026); Athens Voice"
+  },
+  "agia-fotini-nea-smyrni": {
+   "t": "Agia Fotini, Nea Smyrni",
+   "l": "minor stop",
+   "p": [
+    "A church whose 33 m bell tower copies the tower of Agia Fotini in Smyrna, which burnt in 1922. Look up at the tower first.",
+    "It was consecrated in 1940 and is a church of refugee memory.",
+    "Inside, look for icons brought from Asia Minor if they are on display (unverified)."
+   ],
+   "s": "CNN Greece; travel.gr"
+  },
+  "estia-nea-smyrni": {
+   "t": "Estia of Nea Smyrni",
+   "l": "minor stop",
+   "p": [
+    "A cultural centre in Nea Smyrni with three museums and a library under one roof. The museums cover art, Byzantine and Asia Minor art, and the Asia Minor Campaign.",
+    "It was founded in 1940 for the memory of Asia Minor. The town was built by refugees from Smyrna after 1922.",
+    "Hours were not confirmed for 2026."
+   ],
+   "s": "CNN Greece"
+  },
+  "pontic-market-kallithea": {
+   "t": "Covered Pontic market, Kallithea",
+   "l": "minor stop",
+   "p": [
+    "A covered market reached through an arcade entrance on Platonos, near Davaki square. It holds 62 businesses.",
+    "Pontic refugees bought the plot of their former shacks in 1956. The founding date is disputed: 1956 or 1959.",
+    "Go in shop hours; closed Sundays is likely but unverified."
+   ],
+   "s": "Athens Voice (Kallithea feature)"
+  },
+  "megalou-alexandrou-memorial": {
+   "t": "Megalou Alexandrou settlement memorial",
+   "l": "main stop",
+   "p": [
+    "A defaced memorial with no inscription, in the block between Kremou, Kolokotroni, Achilleos and Argyrokastrou streets, next to basketball courts.",
+    "The Megalou Alexandrou settlement of Pontic refugees was in a former asylum. Nine residents were seized on 30 August 1944, held at the Blind House and shot at Haidari.",
+    "There is no sign, so you need the story to know what you are seeing."
+   ],
+   "s": "Pontosnews. Map pin approximate"
+  },
+  "blind-lighthouse": {
+   "t": "Blind Lighthouse and Museum of Touch",
+   "l": "minor stop",
+   "p": [
+    "A neoclassical house with the Museum of Touch, run by the Lighthouse for the Blind. The exact address was not found, so the pin is approximate.",
+    "The Lighthouse was founded in 1946 and the museum opened in 1984. In 1944 the Germans held the Megalou Alexandrou hostages here (see that memorial)."
+   ],
+   "s": "Athens Voice; Pontosnews. Map pin approximate"
+  },
+  "palladio-cafe": {
+   "t": "Palladio café, Kallithea",
+   "l": "minor stop",
+   "p": [
+    "A café in a 1938 building, with its own shelter. It was a bridge club and Ioannis Metaxas was a member.",
+    "It survived the 1981 and 1999 earthquakes unharmed. It gives out a Kallithea history book. The address was not found, so the pin is approximate."
+   ],
+   "s": "Athens Voice (Kallithea feature). Map pin approximate"
+  },
+  "harokopio": {
+   "t": "Harokopio University",
+   "l": "minor stop",
+   "p": [
+    "The historic main building of Harokopio University and its library wing from 2000 (second floor, 540 m2).",
+    "The campus sits on the old Tzitzifies estate. Public access to the library is unverified, so ask at the gate."
+   ],
+   "s": "HUA library; Athens Voice"
+  },
+  "panteion": {
+   "t": "Panteion University and library",
+   "l": "minor stop",
+   "p": [
+    "Panteion University on Syngrou, with a library on three floors that iefimerida calls one of the city's most beautiful.",
+    "It is a student library. Public entry is unverified; ask at the gate."
+   ],
+   "s": "iefimerida; Athens Voice"
+  },
+  "benaki-toy-kouloura": {
+   "t": "Kouloura villa, Benaki Toy Museum",
+   "l": "minor stop",
+   "p": [
+    "A two-tower seaside villa at Tritonos and Poseidonos. It is an early 20th-century mansion, left to the Benaki.",
+    "It has been a toy museum since 2017. The building is the draw even if you skip the toys."
+   ],
+   "s": "travel.gr; Palaio Faliro municipality"
+  },
+  "xirotagaro": {
+   "t": "St George Xirotagaro",
+   "l": "minor stop",
+   "p": [
+    "The oldest church of Palaio Faliro, beside the Museum of Naval Tradition. It is probably 17th century and was restored in 1985.",
+    "Look for the old stonework against the later restoration."
+   ],
+   "s": "Wikivoyage Palaio Faliro"
+  },
+  "dormition-achilleos": {
+   "t": "Dormition church, Achilleos St",
+   "l": "minor stop",
+   "p": [
+    "A large church on Achilleos Street with a dome modelled on Hagia Sophia. Look at the dome and drum from the street.",
+    "I found no date or architect in the sources I had."
+   ],
+   "s": "Wikivoyage Palaio Faliro"
+  },
+  "agion-panton-blocks": {
+   "t": "Interwar blocks, Agion Panton 80 and 82",
+   "l": "minor stop",
+   "p": [
+    "Two adjoining late-1930s modernist blocks at Agion Panton 80 and 82, on the old Thiseos avenue.",
+    "They are listed in the modernist survey on Archetype. I found no architect or date beyond that."
+   ],
+   "s": "Archetype (modernist survey)"
+  },
+  "constantine-helen-glyfada": {
+   "t": "Sts Constantine and Helen, Glyfada",
+   "l": "minor stop",
+   "p": [
+    "A round church with a large dome, finished in 1945. Look for Fotis Kontoglou's Platytera in the apse, and the plaque for the c.1900 chapel that was bombed in 1942.",
+    "The Kontoglou attribution comes from the register row. I could not check it against a second source."
+   ],
+   "s": "Wikiwand (Glyfada); glyfada.gr"
+  },
+  "asia-minor-treasury": {
+   "t": "Asia Minor Treasury, Monastery of St Nektarios",
+   "l": "minor stop",
+   "p": [
+    "A treasury of Asia Minor relics at the monastery of St Nektarios, opened in 2017. It includes the relics of Metropolitan Pavlos Tsaousoglou.",
+    "Hours were not confirmed."
+   ],
+   "s": "Wikiwand (Glyfada); glyfada.gr"
+  },
+  "panteleimon-vosporos": {
+   "t": "St Panteleimon of Vosporos, Glyfada",
+   "l": "minor stop",
+   "p": [
+    "A church facing the vanished Vosporos settlement. The settlement was expropriated without compensation in 1960-72 to extend Ellinikon airport.",
+    "Walk from here to the airport fence to see what replaced it."
+   ],
+   "s": "Wikiwand (Glyfada); glyfada.gr"
+  },
+  "poets-road-glyfada": {
+   "t": "Seferis-Elytis monument and Poets' Road",
+   "l": "minor stop",
+   "p": [
+    "A monument to the two Nobel poets, Seferis and Elytis, with verses on the paving and benches along Lampraki Avenue.",
+    "Small and quick; combine it with a walk on the Glyfada seafront."
+   ],
+   "s": "Wikiwand (Glyfada)"
+  },
+  "asyrmatos-agdimitrios": {
+   "t": "Asyrmatos park (former radio site)",
+   "l": "minor stop",
+   "p": [
+    "A park of about 78 stremmata at the end of Asyrmatou Street in Agios Dimitrios. It was a defence-ministry wireless station. It has trees, a theatre and a music school.",
+    "Residents have run an assembly for the park since 2009. Details of the history are thin in my sources."
+   ],
+   "s": "Athens Voice (Agios Dimitrios)"
+  },
+  "euonymos-theatre": {
+   "t": "Ancient Theatre of Euonymos, Alimos",
+   "l": "minor stop",
+   "p": [
+    "The ancient theatre of the Euonymos deme: about 2,500 seats and a rectangular orchestra. It was found in 1973 during a factory extension.",
+    "It is called the oldest preserved building in Attica. I found that in the register and could not verify the claim.",
+    "It is on the Trachones side of Alimos; access is from outside or fenced."
+   ],
+   "s": "Alimos municipality; Athens Voice"
+  },
+  "geroulanos-entrance-church": {
+   "t": "Church of the Entrance of the Theotokos, Geroulanos estate",
+   "l": "minor stop",
+   "p": [
+    "A domed free-cross church beside the stream on the Geroulanos estate in Trachones. The first phase may be 11th century.",
+    "The church is dated 15th-17th century in the register. The estate is now about 100 of its original 3-4,000 stremmata, with old buildings left.",
+    "Hours were not confirmed."
+   ],
+   "s": "Alimos municipality; Athens Voice"
+  },
+  "pani-hill": {
+   "t": "Pani Hill, quarry and Pan sanctuary",
+   "l": "minor stop",
+   "p": [
+    "A hill in Alimos with a classical quarry reused in the Mid-Byzantine period, and a Pan sanctuary. It is a declared archaeological site.",
+    "Finds include Melian obsidian. Look for the cut faces of the quarry."
+   ],
+   "s": "Alimos municipality; Athens Voice"
+  },
+  "argyroupoli-library": {
+   "t": "Argyroupoli lending library",
+   "l": "minor stop",
+   "p": [
+    "A public lending library at Rethymnis and Dodekanisou. It opened in 1976 with 500 titles and now has about 17,000.",
+    "It is a small local library, not a tourist stop; useful as a place to sit."
+   ],
+   "s": "Athens Voice (Argyroupoli)"
+  }
+ },
+ "offmap": [],
+ "offguide": {}
+}

@@ -1,0 +1,691 @@
+[
+ {
+  "id": "w01",
+  "name": "Kifisia to Marousi",
+  "color": "#e6194b",
+  "zone": "city",
+  "km": 7.2,
+  "stops": [
+   "chelidonou-kifisia",
+   "delta-house-kifisia",
+   "roman-baths-xydou-kifisia",
+   "kifisia-station",
+   "roman-tomb-kifisia",
+   "varsos-kifisia",
+   "kifisia-library-amaryllis",
+   "agios-dimitrios-kifisia",
+   "tsichritzis-kifisia",
+   "kifisia-cemetery",
+   "villa-kazouli",
+   "syngrou-estate-marousi",
+   "dormition-marousi"
+  ]
+ },
+ {
+  "id": "w02",
+  "name": "Nea Filadelfeia to Irakleio",
+  "color": "#3cb44b",
+  "zone": "city",
+  "km": 6.8,
+  "stops": [
+   "cypresses-nea-filadelfeia",
+   "asia-minor-museum-nea-filadelfeia",
+   "konstantinidis-nea-filadelfeia",
+   "refugee-settlement-nea-filadelfeia",
+   "podoniftis-bridge-nea-filadelfeia",
+   "ionian-centre-relics",
+   "perissos-factories",
+   "eastern-carpet-nea-ionia",
+   "columbia-factory-perissos",
+   "simple-g-mural-nea-ionia",
+   "st-luke-irakleio",
+   "fix-estate-irakleio"
+  ]
+ },
+ {
+  "id": "w03",
+  "name": "Filothei to Chalandri",
+  "color": "#4363d8",
+  "zone": "city",
+  "km": 3.0,
+  "stops": [
+   "oaka-marousi",
+   "zoodochos-pigi-chalandri",
+   "bachauer-house-chalandri",
+   "hadrian-chalandri",
+   "vivliostatis-chalandri",
+   "rematia-chalandri"
+  ]
+ },
+ {
+  "id": "w04",
+  "name": "Nea Filadelfeia to Sepolia",
+  "color": "#f58231",
+  "zone": "city",
+  "km": 4.0,
+  "stops": [
+   "anargyroidepot",
+   "podoniftis",
+   "patision346",
+   "klonaridi",
+   "peristeriboxing"
+  ]
+ },
+ {
+  "id": "w05",
+  "name": "Nea Ionia to Psychiko",
+  "color": "#911eb4",
+  "zone": "city",
+  "km": 6.6,
+  "stops": [
+   "omorfokklisia-galatsi",
+   "tourkovounia",
+   "maneta-block-psychiko",
+   "podoniftis-filothei",
+   "filothei-garden-city",
+   "athens-college-psychiko",
+   "psychiko-garden-city"
+  ]
+ },
+ {
+  "id": "w06",
+  "name": "Agia Paraskevi",
+  "color": "#42d4f4",
+  "zone": "city",
+  "km": 3.6,
+  "stops": [
+   "amaryllis-cinema",
+   "ert-radio",
+   "american-college",
+   "kynigos-monastery",
+   "demokritos"
+  ]
+ },
+ {
+  "id": "w07",
+  "name": "Egaleo",
+  "color": "#f032e6",
+  "zone": "city",
+  "km": 2.6,
+  "stops": [
+   "mparoutadiko",
+   "jewishthirdcem",
+   "aigaleomonument",
+   "thirdcemetery",
+   "famineopen",
+   "belogiannisgrave",
+   "kaisarianimausoleum",
+   "resistancemonument"
+  ]
+ },
+ {
+  "id": "w08",
+  "name": "Votanikos to Tavros",
+  "color": "#9a6324",
+  "zone": "city",
+  "km": 4.4,
+  "stops": [
+   "votanikos-mosque",
+   "haseki-fountain",
+   "athinais",
+   "thessaloi",
+   "piraeus-mills",
+   "rouf-station",
+   "hbh",
+   "chalkor",
+   "asfa",
+   "asfacampus",
+   "asfalibrary",
+   "peiraios260"
+  ]
+ },
+ {
+  "id": "w09",
+  "name": "Tavros to Palaio Faliro",
+  "color": "#800000",
+  "zone": "city",
+  "km": 5.5,
+  "stops": [
+   "tavrosrefugee",
+   "tavros60s",
+   "harokopio",
+   "agion-panton-blocks",
+   "palladio-cafe",
+   "pontic-market-kallithea",
+   "megalou-alexandrou-memorial",
+   "faliro-beachvolley",
+   "averof",
+   "xirotagaro",
+   "benaki-toy-kouloura"
+  ]
+ },
+ {
+  "id": "w10",
+  "name": "Palaio Faliro to Neos Kosmos",
+  "color": "#469990",
+  "zone": "city",
+  "km": 7.6,
+  "stops": [
+   "phaleron-war-cemetery",
+   "dormition-achilleos",
+   "snfcc-library",
+   "eugenides",
+   "blind-lighthouse",
+   "estia-nea-smyrni",
+   "adonis-cafe",
+   "nea-smyrni-square",
+   "agia-fotini-nea-smyrni",
+   "agiossostis",
+   "panteion",
+   "dourgouti-blocks",
+   "dourgouti-memorial",
+   "analipsi-lagoumtzi"
+  ]
+ },
+ {
+  "id": "w11",
+  "name": "Neos Kosmos to Acropolis slopes",
+  "color": "#000075",
+  "zone": "city",
+  "km": 3.5,
+  "stops": [
+   "st-george-dafni",
+   "kynosargous",
+   "emst-fix",
+   "theodoraki-house",
+   "koile",
+   "filopappou-workers-block",
+   "asyrmatos",
+   "observatory",
+   "pnyx",
+   "agdimitrios-loumbardiaris",
+   "socrates-prison",
+   "pikionis-paths"
+  ]
+ },
+ {
+  "id": "w12",
+  "name": "Monastiraki to Plaka",
+  "color": "#808000",
+  "zone": "city",
+  "km": 1.4,
+  "stops": [
+   "agioiapostoloi-solaki",
+   "metamorfosi-sotiros",
+   "old-university",
+   "koukidis-memorial",
+   "anafiotika",
+   "agiosgeorgios-vrachou",
+   "tripodon32",
+   "cineparis",
+   "hadrians-arch",
+   "amalias42-bullets",
+   "palamas-house",
+   "zenetos-amalias34"
+  ]
+ },
+ {
+  "id": "w13",
+  "name": "Plaka to Monastiraki",
+  "color": "#e6beff",
+  "zone": "city",
+  "km": 1.5,
+  "stops": [
+   "sotira-kottaki",
+   "agiatriada-russian",
+   "agiadynami",
+   "littlemetropolis",
+   "metropolis-crypt",
+   "kapnikarea",
+   "benizelos",
+   "hammam-abid",
+   "towerofwinds",
+   "vespasianae",
+   "fethiye-mosque",
+   "hadrians-library-church"
+  ]
+ },
+ {
+  "id": "w14",
+  "name": "Monastiraki to Kerameikos",
+  "color": "#aaffc3",
+  "zone": "city",
+  "km": 1.4,
+  "stops": [
+   "tzistarakis",
+   "agioselissaios",
+   "pantanassa",
+   "eridanos-monastiraki",
+   "retsas-books",
+   "altar-twelve-gods",
+   "bethshalom",
+   "holocaust-memorial",
+   "islamicart-wall",
+   "caryatid-house",
+   "eridanos-kerameikos",
+   "pireasave-olivia"
+  ]
+ },
+ {
+  "id": "w15",
+  "name": "Kerameikos to Exarchia",
+  "color": "#ffd8b1",
+  "zone": "city",
+  "km": 2.9,
+  "stops": [
+   "technopolis",
+   "pireasave-slaughterhouses",
+   "konstantinidis-karaoli",
+   "pireasave-tannery74",
+   "dourouti-silk",
+   "sarfati-corner",
+   "lamirage",
+   "omonia-muses",
+   "minion-burnt",
+   "patision-abandoned",
+   "bluepolykatoikia",
+   "blue-block"
+  ]
+ },
+ {
+  "id": "w16",
+  "name": "Exarchia to Metaxourgeio",
+  "color": "#a9a9a9",
+  "zone": "city",
+  "km": 2.9,
+  "stops": [
+   "grigoropoulos",
+   "lapathiotis",
+   "bouboulinas",
+   "logothetopoulos-biris",
+   "polytechnic",
+   "acropol-palace",
+   "patision61",
+   "aueb-main",
+   "substation",
+   "sansrival",
+   "municipal-library",
+   "turkish-cemetery"
+  ]
+ },
+ {
+  "id": "w17",
+  "name": "Akadimia Platonos to Ampelokipoi",
+  "color": "#fabebe",
+  "zone": "city",
+  "km": 6.4,
+  "stops": [
+   "plato-academy",
+   "tobacco-factory",
+   "attiki-sq-depot",
+   "kypseli-market",
+   "fokionos-negri",
+   "pedion-areos",
+   "st-eleftherios-gyzi",
+   "prosfygika",
+   "shaft1",
+   "epon-house"
+  ]
+ },
+ {
+  "id": "w18",
+  "name": "Ampelokipoi to Lycabettus",
+  "color": "#bfef45",
+  "zone": "city",
+  "km": 3.7,
+  "stops": [
+   "parthenon-cafe",
+   "athenstower",
+   "hippokrateio",
+   "leoforos-stadium",
+   "agioi-pantes",
+   "us-embassy",
+   "park-of-freedom",
+   "gennadius",
+   "ploutarchou-ypsilantou",
+   "kolonaki-column",
+   "dexameni",
+   "agiosgeorgios-lycabettus"
+  ]
+ },
+ {
+  "id": "w19",
+  "name": "Lycabettus to Omonia",
+  "color": "#e6194b",
+  "zone": "city",
+  "km": 2.7,
+  "stops": [
+   "agioi-isidoroi",
+   "pikionis-school",
+   "christuskirche",
+   "frenchschool",
+   "mouria",
+   "navarinou",
+   "panellinio",
+   "gezerlis",
+   "rex-cinema",
+   "nbg-aiolou86",
+   "diporto",
+   "stadiou41-fokas"
+  ]
+ },
+ {
+  "id": "w20",
+  "name": "Omonia to Kolonaki",
+  "color": "#3cb44b",
+  "zone": "city",
+  "km": 2.5,
+  "stops": [
+   "national-library",
+   "korai4",
+   "apotsos",
+   "catholic-cathedral",
+   "bakoyannis-monument",
+   "filion",
+   "merlin-gestapo",
+   "unknown-soldier",
+   "syntagma-metro-finds",
+   "zenetos-irodou17",
+   "conservatory-despotopoulos",
+   "nhrf-doxiadis"
+  ]
+ },
+ {
+  "id": "w21",
+  "name": "Kolonaki to Makrygianni",
+  "color": "#4363d8",
+  "zone": "city",
+  "km": 4.5,
+  "stops": [
+   "national-gallery",
+   "dekemvriana-vrioulon",
+   "hatzidakis-house",
+   "papatrexas",
+   "moralis-reliefs",
+   "panathenaic-tunnel",
+   "mets-complex",
+   "xydis-house",
+   "agiafotini-ilissos",
+   "weiler",
+   "karantinos-70school",
+   "acropolis-museum-dig"
+  ]
+ },
+ {
+  "id": "w22",
+  "name": "Makrygianni to Kaisariani",
+  "color": "#f58231",
+  "zone": "city",
+  "km": 5.6,
+  "stops": [
+   "firstcem-schliemann",
+   "firstcem-ossuary",
+   "firstcem-sleepinggirl",
+   "firstcemetery",
+   "firstcem-propylaia",
+   "nana-cinema",
+   "vrachon-theatres",
+   "vyronas-smyrnis10",
+   "vyronas-refugee",
+   "st-lazarus-vyronas",
+   "kaisariani-range",
+   "charama"
+  ]
+ },
+ {
+  "id": "w23",
+  "name": "Kaisariani to Papagou",
+  "color": "#911eb4",
+  "zone": "city",
+  "km": 6.4,
+  "stops": [
+   "kaisariani-refugee",
+   "theology-school",
+   "uoa-philosophy-library",
+   "ntua-student-residence",
+   "ntua-campus",
+   "goudi-barracks",
+   "goudi-olympic",
+   "sotiria-sanatorium",
+   "army-park",
+   "holy-cross-papagou",
+   "grove-six",
+   "papagou-suburb"
+  ]
+ },
+ {
+  "id": "w24",
+  "name": "Nikaia",
+  "color": "#42d4f4",
+  "zone": "city",
+  "km": 2.4,
+  "stops": [
+   "korydallosprison",
+   "petrouralli",
+   "germanika",
+   "osiaxeni",
+   "armenianhagop",
+   "mandrakokkinias"
+  ]
+ },
+ {
+  "id": "w25",
+  "name": "Papagou to Hymettus",
+  "color": "#f032e6",
+  "zone": "city",
+  "km": 5.3,
+  "stops": [
+   "st-john-theologos-papagou",
+   "ilisos-source",
+   "kaisariani-basilica",
+   "kaisariani-monastery",
+   "kaisariani-quarries",
+   "drakospita"
+  ]
+ },
+ {
+  "id": "w26",
+  "name": "Keratsini to Piraeus centre",
+  "color": "#9a6324",
+  "zone": "city",
+  "km": 4.5,
+  "stops": [
+   "agiosgeorgiosplant",
+   "cwgc",
+   "yarnquarter",
+   "retsina",
+   "papastratos",
+   "peloponnisos",
+   "isap",
+   "lemonadika",
+   "piraeustower",
+   "holytrinity",
+   "stspyridon",
+   "beluga"
+  ]
+ },
+ {
+  "id": "w27",
+  "name": "Piraeus centre",
+  "color": "#800000",
+  "zone": "city",
+  "km": 6.3,
+  "stops": [
+   "troumba",
+   "eetioneia",
+   "drapetsonablocks",
+   "lipasmata",
+   "themistoclestomb",
+   "themistoklispeir",
+   "kononian",
+   "pillboxes",
+   "navalacademy",
+   "lion",
+   "silo",
+   "stnicholas"
+  ]
+ },
+ {
+  "id": "w28",
+  "name": "Piraeus centre to Pasalimani",
+  "color": "#469990",
+  "zone": "city",
+  "km": 3.5,
+  "stops": [
+   "archmuseum",
+   "maritimemuseum",
+   "paraskevascave",
+   "kastellaruins",
+   "workers1923",
+   "neosoikoi",
+   "laskaridis",
+   "metrodt",
+   "stpaul",
+   "munlibrary",
+   "profilias",
+   "veakeio"
+  ]
+ },
+ {
+  "id": "w29",
+  "name": "Pasalimani to Moschato",
+  "color": "#000075",
+  "zone": "city",
+  "km": 3.9,
+  "stops": [
+   "zillervillas",
+   "sef",
+   "gate7",
+   "chropei",
+   "sarantopoulos",
+   "faliropower",
+   "informaticsmuseum"
+  ]
+ },
+ {
+  "id": "w30",
+  "name": "Agios Dimitrios to Ilioupoli",
+  "color": "#808000",
+  "zone": "city",
+  "km": 2.8,
+  "stops": [
+   "zenetos-round-school",
+   "asyrmatos-agdimitrios",
+   "fahrenheit451",
+   "ilioupoli-plan"
+  ]
+ },
+ {
+  "id": "w31",
+  "name": "Alimos to Elliniko",
+  "color": "#e6beff",
+  "zone": "city",
+  "km": 2.9,
+  "stops": [
+   "euonymos-theatre",
+   "pani-hill",
+   "geroulanos-entrance-church",
+   "argyroupoli-library"
+  ]
+ },
+ {
+  "id": "w32",
+  "name": "Elliniko",
+  "color": "#aaffc3",
+  "zone": "city",
+  "km": 1.5,
+  "stops": [
+   "ellinikon-airfield",
+   "elliniko-olympic-ruins",
+   "ellinikon-saarinen"
+  ]
+ },
+ {
+  "id": "w33",
+  "name": "Elliniko to Glyfada",
+  "color": "#ffd8b1",
+  "zone": "city",
+  "km": 3.6,
+  "stops": [
+   "panteleimon-vosporos",
+   "constantine-helen-glyfada",
+   "poets-road-glyfada",
+   "asia-minor-treasury"
+  ]
+ },
+ {
+  "id": "w34",
+  "name": "Vouliagmeni",
+  "color": "#a9a9a9",
+  "zone": "city",
+  "km": 2.9,
+  "stops": [
+   "paidoupoli-voulas",
+   "apollo-zoster",
+   "astir-vouliagmeni",
+   "st-nicholas-laimos"
+  ]
+ },
+ {
+  "id": "w35",
+  "name": "Parnitha and Tatoi (car day)",
+  "color": "#fabebe",
+  "zone": "mountains",
+  "km": 7.2,
+  "stops": [
+   "parnitha-sanatorium",
+   "mont-parnes-casino",
+   "tatoi-royal-cemetery",
+   "tatoi-palace",
+   "tatoi-estate"
+  ]
+ },
+ {
+  "id": "w36",
+  "name": "Penteli (car day)",
+  "color": "#bfef45",
+  "zone": "mountains",
+  "km": 19.3,
+  "stops": [
+   "ekali-garden-suburb",
+   "dionysos-quarry-museum",
+   "penteli-airbase",
+   "davelis-tunnels",
+   "davelis-chapels",
+   "davelis-cave",
+   "ntamari-vrilissia",
+   "patima-vrilissia",
+   "penteli-observatory",
+   "plaisance-mansion",
+   "daou-penteli-monastery"
+  ]
+ },
+ {
+  "id": "w37",
+  "name": "Hymettus (car day)",
+  "color": "#e6194b",
+  "zone": "mountains",
+  "km": 3.4,
+  "stops": [
+   "alepovouni-horoi",
+   "taxiarches-hill",
+   "asteriou-monastery"
+  ]
+ },
+ {
+  "id": "w38",
+  "name": "Daphni and Poikilo (car day)",
+  "color": "#3cb44b",
+  "zone": "mountains",
+  "km": 19.4,
+  "stops": [
+   "skaramanga",
+   "perama",
+   "sacred-way-poikilo",
+   "daphni-pan-cave",
+   "daphni-monastery",
+   "diomidousgarden",
+   "theatro-petras"
+  ]
+ }
+]

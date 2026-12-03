@@ -1,0 +1,1619 @@
+{
+ "tours": [
+  {
+   "id": "concrete",
+   "kind": "theme",
+   "theme": "Concrete and modernism",
+   "era": "1930–1980",
+   "name": "Exposed concrete: Athens modernism and its architects",
+   "color": "#616161",
+   "tags": [
+    "Architecture",
+    "Modernism"
+   ],
+   "intro": "From the 1930s school programme to Zenetos and Konstantinidis, Athens built one of Europe's best modern collections, mostly in ordinary streets.",
+   "story": [
+    "The 1930s gave Athens schools by Karantinos and Pikionis and the first modern blocks; after the war, Zenetos, Konstantinidis, Despotopoulos and Doxiadis took exposed concrete to campuses, offices and houses.",
+    "Most of these buildings are still in daily use, so look from the street: details sit in entrances, railings, pilotis and facade grids."
+   ],
+   "how": "Spread across the basin: do it in pieces with the area walks, or by metro and bus.",
+   "stops": [
+    {
+     "id": "parnitha-sanatorium",
+     "note": "A concrete shell beside the mountain road, graffiti-covered; called 'the most haunted building in Greece'."
+    },
+    {
+     "id": "pikionis-school",
+     "note": "Pikionis's 1930s school, whose stone-and-concrete facade previews his later path paving."
+    },
+    {
+     "id": "conservatory-despotopoulos",
+     "note": "An exposed-concrete music school conceived in 1959 and built in 1969-76 by Ioannis Despotopoulos."
+    },
+    {
+     "id": "karantinos-70school",
+     "note": "A 1932 modernist school below the Acropolis, working today, with a 1970s annex."
+    },
+    {
+     "id": "pikionis-paths",
+     "note": "A 1954-57 landscape of stone paths by Dimitris Pikionis, paved with reused fragments and a small stone pavilion."
+    },
+    {
+     "id": "agdimitrios-loumbardiaris",
+     "note": "A white church on Filopappou restored by Pikionis in 1955, with a legend about a cannonball or lightning."
+    },
+    {
+     "id": "emst-fix",
+     "note": "The National Museum of Contemporary Art, in Takis Zenetos's 1957-61 Fix brewery."
+    },
+    {
+     "id": "dourgouti-blocks",
+     "note": "1930s workers' blocks behind the InterContinental; the early ones are Bauhaus-influenced, the later ones Π- and Γ-shaped around courtyards."
+    },
+    {
+     "id": "analipsi-lagoumtzi",
+     "note": "1979 late-modernist Orthodox church in concrete; coloured glass strips on all four sides and the bridge beside it where flares are fired at Easter."
+    },
+    {
+     "id": "zenetos-round-school",
+     "note": "Takis Zenetos's circular concrete school ring at Agios Dimitrios; seen from the street."
+    },
+    {
+     "id": "ntua-student-residence",
+     "note": "Ten storeys of exposed concrete by K. Papaioannou and K. Fines, the clearest brutalist block on the campus."
+    },
+    {
+     "id": "ellinikon-saarinen",
+     "note": "Eero Saarinen's curved 1969 concrete-and-glass terminal; seen over the fence from Vouliagmenis Ave."
+    },
+    {
+     "id": "paidoupoli-voulas",
+     "note": "1930s modernist holiday pavilions on the Aixoni peninsula; compare the ruined and the restored buildings."
+    },
+    {
+     "id": "lipasmata",
+     "note": "A tall two-tone chimney, glassworks and concrete silos from the largest industry in the Balkans, beside a park on the shore."
+    }
+   ]
+  },
+  {
+   "id": "refugees",
+   "kind": "theme",
+   "theme": "Refugee housing and planned quarters",
+   "era": "1922–1960",
+   "name": "After 1922: refugee quarters, garden cities and workers' blocks",
+   "color": "#8d6e63",
+   "tags": [
+    "History",
+    "Housing"
+   ],
+   "intro": "The 1923 exchange brought over a million refugees; Athens answered with shacks, then planned settlements, then concrete blocks. Many survive.",
+   "story": [
+    "Kokkinia, Kaisariani, Vyronas, Nea Ionia and Nea Smyrni began as refugee settlements; the state blocks on Alexandras Avenue and in Dourgouti followed in the 1930s.",
+    "At the other end of the scale, Psychiko, Filothei, Ekali and Papagou were laid out as garden cities. Walk both to see how unequally the city grew."
+   ],
+   "how": "Neighbourhoods far apart: pair each with its area walk.",
+   "stops": [
+    {
+     "id": "petrouralli",
+     "note": "Low 1920s-30s houses with gardens, many extended; compare house types at Gerovasiou/Grevenon and Bosporou/Mainemenis."
+    },
+    {
+     "id": "germanika",
+     "note": "Timber-and-board prefab houses of the German programme; a few survive, one is meant for municipal restoration."
+    },
+    {
+     "id": "tavrosrefugee",
+     "note": "Refugee-era street grid around two squares being redesigned; look for first-generation low houses between later blocks."
+    },
+    {
+     "id": "asyrmatos",
+     "note": "1950s refugee stone houses built from carved stones of a Navy wireless station, and the Vasilikioti block bent along a steep curved plot."
+    },
+    {
+     "id": "dourgouti-blocks",
+     "note": "1930s workers' blocks behind the InterContinental; the early ones are Bauhaus-influenced, the later ones Π- and Γ-shaped around courtyards."
+    },
+    {
+     "id": "agia-fotini-nea-smyrni",
+     "note": "A church whose 33 m bell tower copies the one at Agia Fotini in Smyrna."
+    },
+    {
+     "id": "estia-nea-smyrni",
+     "note": "Three museums and a library in one building: art, Byzantine and Asia Minor art, and the Asia Minor Campaign."
+    },
+    {
+     "id": "megalou-alexandrou-memorial",
+     "note": "A defaced memorial without an inscription, beside basketball courts."
+    },
+    {
+     "id": "kaisariani-refugee",
+     "note": "Refugee housing built from 1922: two-storey second-generation houses and 1930s blocks around the central square."
+    },
+    {
+     "id": "prosfygika",
+     "note": "Interwar refugee housing blocks on Alexandras; look for the KKE plaque to the December 1944 fighters and the bullet scars on the facades."
+    },
+    {
+     "id": "psychiko-garden-city",
+     "note": "Walk both squares of the 1920s garden city: the Blue Bell centre, the Faros arcade, Zongolopoulos Square nearby."
+    },
+    {
+     "id": "ionian-centre-relics",
+     "note": "New church opened 2-3 Nov 2026 to hold the incorrupt relics of St George the Neomartyr of Neapolis, carried by refugees."
+    },
+    {
+     "id": "konstantinidis-nea-filadelfeia",
+     "note": "Low exposed-concrete workers' blocks by Aris Konstantinidis (1955-57) with shared public space. Exact blocks to be found."
+    },
+    {
+     "id": "refugee-settlement-nea-filadelfeia",
+     "note": "Pedestrian lanes between low two-storey refugee houses of the 1920s-30s, a listed settlement."
+    }
+   ]
+  },
+  {
+   "id": "occupation",
+   "kind": "theme",
+   "theme": "Occupation and resistance",
+   "era": "1941–1944",
+   "name": "1941–44: occupation, blockades and executions",
+   "color": "#b71c1c",
+   "tags": [
+    "War",
+    "History"
+   ],
+   "intro": "Execution grounds, interrogation cells, famine graves and the squares of the 1944 blockades: the occupation is still on the city's surface.",
+   "story": [
+    "German occupation began on 27 April 1941. The famine of the first winter killed tens of thousands; resistance grew, and in 1944 the occupiers answered with blockades of whole neighbourhoods and mass executions.",
+    "Memorials are often modest and the sites ordinary streets; the guides give the find-it detail for each."
+   ],
+   "how": "Centre stops on foot; Kaisariani, Kokkinia and the Third Cemetery by bus or metro.",
+   "stops": [
+    {
+     "id": "agiosgeorgiosplant",
+     "note": "The turbine halls of the basin's first central power station, where ELAS and workers stopped the Germans blowing it up on 13 Oct 1944."
+    },
+    {
+     "id": "mandrakokkinias",
+     "note": "Carpet-factory yard where 75 resistance fighters were shot on 17 Aug 1944; look for the wooden gate door and bullet marks in the loom room."
+    },
+    {
+     "id": "osiaxeni",
+     "note": "The round-up square of 17 Aug 1944, next to the factory wall; Zongolopoulos' postwar sculpture and the church shot at in September."
+    },
+    {
+     "id": "thirdcemetery",
+     "note": "The occupation-era cemetery with a signed 50-stop Remembrance Route; start at the central square and work uphill along the wall."
+    },
+    {
+     "id": "holytrinity",
+     "note": "A cathedral rebuilt in Byzantine style after the 1944 raid, with wrought bronze doors; the municipal bombing walk starts here."
+    },
+    {
+     "id": "dourgouti-memorial",
+     "note": "A 1985 stone base with a small marble stele to the fighters of the Resistance, in a square opposite Friderikou Smith 19."
+    },
+    {
+     "id": "weiler",
+     "note": "An 1836 military hospital, later gendarmerie barracks, fought over by ELAS in December 1944; now the Acropolis Study Centre."
+    },
+    {
+     "id": "amalias42-bullets",
+     "note": "The facade of Amalias 42 still has bullet holes from the December 1944 fighting."
+    },
+    {
+     "id": "merlin-gestapo",
+     "note": "A memorial plaque on Merlin Street where the Gestapo held and tortured prisoners."
+    },
+    {
+     "id": "korai4",
+     "note": "A 1936–38 block with basement cells carrying prisoners' engravings, and Cine Asty in the same building."
+    },
+    {
+     "id": "bethshalom",
+     "note": "The 1935 synagogue in Psyrri where Athens's Jews were gathered on 23 March 1944."
+    },
+    {
+     "id": "prosfygika",
+     "note": "Interwar refugee housing blocks on Alexandras; look for the KKE plaque to the December 1944 fighters and the bullet scars on the facades."
+    },
+    {
+     "id": "parthenon-cafe",
+     "note": "1936 small modernist block with enclosed balconies; the surrender of Athens to the Germans was signed in its ground-floor café."
+    },
+    {
+     "id": "kaisariani-range",
+     "note": "Where the Germans shot 200 communist prisoners on 1 May 1944; memorial wall at the firing point and a small museum."
+    }
+   ]
+  },
+  {
+   "id": "scars",
+   "kind": "theme",
+   "theme": "Bullet holes and burnt shells",
+   "era": "1944–1980",
+   "name": "Scars: December 1944, the junta and burnt buildings",
+   "color": "#5d4037",
+   "tags": [
+    "War",
+    "Micro-history"
+   ],
+   "intro": "Bullet holes from December 1944, the gate of 1973 and buildings burnt in riots: look closely at facades.",
+   "story": [
+    "The fighting of December 1944 between ELAS and British and government forces left marks on facades from Makrygianni to Kaisariani.",
+    "Later scars belong to the 1973 Polytechnic uprising and to fires such as the Minion department store in 1980."
+   ],
+   "how": "Mostly central; Kaisariani by bus.",
+   "stops": [
+    {
+     "id": "mandrakokkinias",
+     "note": "Carpet-factory yard where 75 resistance fighters were shot on 17 Aug 1944; look for the wooden gate door and bullet marks in the loom room."
+    },
+    {
+     "id": "pillboxes",
+     "note": "WWII concrete pillboxes built into the ancient wall line on the Peiraiki shore walk; look for the machine-gun slits."
+    },
+    {
+     "id": "weiler",
+     "note": "An 1836 military hospital, later gendarmerie barracks, fought over by ELAS in December 1944; now the Acropolis Study Centre."
+    },
+    {
+     "id": "amalias42-bullets",
+     "note": "The facade of Amalias 42 still has bullet holes from the December 1944 fighting."
+    },
+    {
+     "id": "korai4",
+     "note": "A 1936–38 block with basement cells carrying prisoners' engravings, and Cine Asty in the same building."
+    },
+    {
+     "id": "minion-burnt",
+     "note": "A department store gutted by arson on 19 November 1980, long derelict."
+    },
+    {
+     "id": "polytechnic",
+     "note": "The university building where the November 1973 uprising against the junta took place; the crushed gate is kept in the courtyard."
+    },
+    {
+     "id": "prosfygika",
+     "note": "Interwar refugee housing blocks on Alexandras; look for the KKE plaque to the December 1944 fighters and the bullet scars on the facades."
+    },
+    {
+     "id": "dekemvriana-vrioulon",
+     "note": "Bullet holes in facades at a crossing, from the fighting of December 1944."
+    },
+    {
+     "id": "holy-cross-papagou",
+     "note": "A curved, non-traditional church shell modelled on Niemeyer's St Francis at Pampulha."
+    }
+   ]
+  },
+  {
+   "id": "junta",
+   "kind": "theme",
+   "theme": "The junta 1967–74",
+   "era": "1967–1974",
+   "name": "The colonels' Athens: 1967–74",
+   "color": "#37474f",
+   "tags": [
+    "History",
+    "Cold War"
+   ],
+   "intro": "Tanks at Goudi, the ESA cells on Vasilissis Sofias, the Polytechnic gate: the dictatorship's map of Athens.",
+   "story": [
+    "The coup of 21 April 1967 started from Goudi. The military police (ESA) ran its interrogation centre where the Park of Freedom is now.",
+    "The regime cracked after the Polytechnic uprising of November 1973 and fell in July 1974."
+   ],
+   "how": "Centre to Goudi: walk plus bus.",
+   "stops": [
+    {
+     "id": "polytechnic",
+     "note": "The university building where the November 1973 uprising against the junta took place; the crushed gate is kept in the courtyard."
+    },
+    {
+     "id": "bakoyannis-monument",
+     "note": "A street monument on Omirou marking where MP Pavlos Bakoyannis was shot on 26 September 1989."
+    },
+    {
+     "id": "moralis-reliefs",
+     "note": "Two 2.8 m engraved Ioannina-marble panels by Yannis Moralis in the entrance of an apartment block of 1973."
+    },
+    {
+     "id": "park-of-freedom",
+     "note": "Former junta military police interrogation site, now a park with the Anti-Dictatorship Struggle Museum in the cell block and a bust of Spyros Moustaklis."
+    },
+    {
+     "id": "goudi-barracks",
+     "note": "Barracks gone; a park where the 1909 coup began, where the Six were shot on 15 Nov 1922, and where tanks left on 21 Apr 1967."
+    },
+    {
+     "id": "euonymos-theatre",
+     "note": "A theatre found in 1973 during a factory extension; about 2,500 seats."
+    },
+    {
+     "id": "davelis-tunnels",
+     "note": "Unfinished concrete command-HQ beside the cave; one tunnel can be followed about 80 m."
+    }
+   ]
+  },
+  {
+   "id": "industry",
+   "kind": "theme",
+   "theme": "Industrial Athens",
+   "era": "1850–1980",
+   "name": "Chimneys and silk mills: industrial Athens and Piraeus",
+   "color": "#ef6c00",
+   "tags": [
+    "Industry",
+    "Abandoned"
+   ],
+   "intro": "Piraeus Street was Greece's industrial spine: gasworks, tanneries, silk and cotton mills, power stations, now museums, ruins or venues.",
+   "story": [
+    "Industry grew along the railway and the Kifisos from the 1860s; Piraeus added shipyards, fertiliser works and power stations.",
+    "Deindustrialisation from the 1970s left shells: some reused (Technopolis, ASFA, Peiraios 260), some abandoned."
+   ],
+   "how": "Piraeus Street by bus 914 or the metro (Kerameikos to Faliro); Piraeus and Drapetsona by bus.",
+   "stops": [
+    {
+     "id": "agiosgeorgiosplant",
+     "note": "The turbine halls of the basin's first central power station, where ELAS and workers stopped the Germans blowing it up on 13 Oct 1944."
+    },
+    {
+     "id": "lipasmata",
+     "note": "A tall two-tone chimney, glassworks and concrete silos from the largest industry in the Balkans, beside a park on the shore."
+    },
+    {
+     "id": "retsina",
+     "note": "The brick mill hall of the Retsina brothers, built in 1872 and said to be the oldest surviving factory building in Piraeus."
+    },
+    {
+     "id": "mandrakokkinias",
+     "note": "Carpet-factory yard where 75 resistance fighters were shot on 17 Aug 1944; look for the wooden gate door and bullet marks in the loom room."
+    },
+    {
+     "id": "chropei",
+     "note": "A ruined chemical factory hall visible from Pireos Avenue; the site ran 1899-1989 and is private."
+    },
+    {
+     "id": "faliropower",
+     "note": "A 1903 coal-fired power plant, closed 1972 and listed 1986; the main hall is sealed, but a restored substation and the chimneys show from outside."
+    },
+    {
+     "id": "chalkor",
+     "note": "Interwar Viohalco sheds read from the Piraeus Avenue pavement; most are to be kept in an 'Art District' plan."
+    },
+    {
+     "id": "technopolis",
+     "note": "The 1857 gasworks with its chimneys and retorts in place, now a culture venue and museum."
+    },
+    {
+     "id": "emst-fix",
+     "note": "The National Museum of Contemporary Art, in Takis Zenetos's 1957-61 Fix brewery."
+    },
+    {
+     "id": "tobacco-factory",
+     "note": "1925 state tobacco factory in Kolonos, now Parliament Library annex and NEON venue; the glass-roofed atrium is behind the yellow-orange facade."
+    },
+    {
+     "id": "mparoutadiko",
+     "note": "Park on the old Hellenic Gunpowder Factory grounds, with one surviving chimney and the Alexis Minotis open theatre."
+    },
+    {
+     "id": "anargyroidepot",
+     "note": "75,000 m2 of abandoned rail depot beside Tritsis Park, with old vehicles and wagons."
+    },
+    {
+     "id": "columbia-factory-perissos",
+     "note": "Ruined gramophone-record plant of 1928-30; the listed parts are the main gate and Building A, with the 1935 Studio III."
+    },
+    {
+     "id": "davelis-tunnels",
+     "note": "Unfinished concrete command-HQ beside the cave; one tunnel can be followed about 80 m."
+    }
+   ]
+  },
+  {
+   "id": "underground",
+   "kind": "theme",
+   "theme": "Underground Athens",
+   "era": "all eras",
+   "name": "Under the street: rivers, aqueducts, shelters and cellars",
+   "color": "#263238",
+   "tags": [
+    "Underground"
+   ],
+   "intro": "Buried rivers in metro stations, Hadrian's aqueduct shafts, WWII shelters and cave chapels.",
+   "story": [
+    "The Eridanos and the Ilissos were covered in the 19th and 20th centuries; you can see them in Kerameikos and in metro stations.",
+    "Hadrian's aqueduct still runs under the northern suburbs; the shelters date from 1936–40."
+   ],
+   "how": "Metro stations and short walks; Davelis by car.",
+   "stops": [
+    {
+     "id": "daphni-pan-cave",
+     "note": "A 5th-century BC cave of Pan and the Nymphs, later a hermit's refuge with a painted cross."
+    },
+    {
+     "id": "eridanos-kerameikos",
+     "note": "The only open stretch (about 200 m) of the buried Eridanos river, crossing the city wall at the Sacred Gate."
+    },
+    {
+     "id": "eridanos-monastiraki",
+     "note": "The buried Eridanos river and its Roman vaults, seen through an opening in the square and in the metro station."
+    },
+    {
+     "id": "nbg-aiolou86",
+     "note": "A Botta glass annex built over an ancient city wall, with a gate in the basement."
+    },
+    {
+     "id": "dexameni",
+     "note": "The facade of the terminal cistern of Hadrian's aqueduct, in Dexameni Square."
+    },
+    {
+     "id": "agioi-isidoroi",
+     "note": "A chapel built into a cave on the slope of Lycabettus, below the summit."
+    },
+    {
+     "id": "panathenaic-tunnel",
+     "note": "A vaulted ancient tunnel under the east end of the stadium, called the Hole of Fate, with a display of Olympic torches."
+    },
+    {
+     "id": "agiafotini-ilissos",
+     "note": "A Mets church with murals, beside the only preserved arched-bridge section over the buried Ilissos."
+    },
+    {
+     "id": "taxiarches-hill",
+     "note": "Basilica foundations, a ruined Frankish church and a chapel built inside a cave, on a short trail above the monastery."
+    },
+    {
+     "id": "hadrian-chalandri",
+     "note": "Roman water tunnel with vertical shafts: start at the municipal well and reservoir on El Alamein St, then find shafts 78 and 79 on the Eptanisou plot."
+    },
+    {
+     "id": "chelidonou-kifisia",
+     "note": "A small Byzantine cave chapel on the slope of the Kifissos gorge."
+    },
+    {
+     "id": "davelis-cave",
+     "note": "A 112 m cave in a marble quarry that fed the Parthenon; find the carved palm and the small water hollow."
+    },
+    {
+     "id": "davelis-chapels",
+     "note": "Two chapels in the cave mouth; a dome inscription dated 1233/34 and a treasure legend about the cross."
+    },
+    {
+     "id": "davelis-tunnels",
+     "note": "Unfinished concrete command-HQ beside the cave; one tunnel can be followed about 80 m."
+    }
+   ]
+  },
+  {
+   "id": "churches",
+   "kind": "theme",
+   "theme": "Churches as a treasure hunt",
+   "era": "all eras",
+   "name": "Treasure hunt: odd, layered and modern churches",
+   "color": "#6a1b9a",
+   "tags": [
+    "Churches"
+   ],
+   "intro": "Spolia in walls, a church shipped from Paris, cave chapels, a minaret-less mosque: one clue per church.",
+   "story": [
+    "Athens' Byzantine churches sit below street level among blocks; others carry ancient stones, Kontoglou frescoes or relics.",
+    "Each guide names one thing to look for."
+   ],
+   "how": "Most in the centre on foot.",
+   "stops": [
+    {
+     "id": "daphni-monastery",
+     "note": "11th-century Byzantine monastery (UNESCO) with gold-ground mosaics and a Pantokrator in the dome."
+    },
+    {
+     "id": "agdimitrios-loumbardiaris",
+     "note": "A white church on Filopappou restored by Pikionis in 1955, with a legend about a cannonball or lightning."
+    },
+    {
+     "id": "agioselissaios",
+     "note": "A 17th-century chapel rebuilt in 2003, tucked in the courtyard of the old Logothetis mansion on Areos."
+    },
+    {
+     "id": "littlemetropolis",
+     "note": "A tiny Byzantine church whose walls carry a frieze of about 90 reused ancient panels, including an Attic calendar."
+    },
+    {
+     "id": "agiadynami",
+     "note": "A tiny chapel under a 1950s ministry block, with a section of the Themistoclean wall (Diochares gate) beside it."
+    },
+    {
+     "id": "agiatriada-russian",
+     "note": "The largest surviving Byzantine church in Athens, now the Russian Orthodox church; the register notes visitable catacombs on Sundays by arrangement."
+    },
+    {
+     "id": "agiafotini-ilissos",
+     "note": "A Mets church with murals, beside the only preserved arched-bridge section over the buried Ilissos."
+    },
+    {
+     "id": "analipsi-lagoumtzi",
+     "note": "1979 late-modernist Orthodox church in concrete; coloured glass strips on all four sides and the bridge beside it where flares are fired at Easter."
+    },
+    {
+     "id": "christuskirche",
+     "note": "A Bauhaus church of 1931–34 with wall-sized stained glass and the largest church organ in Greece."
+    },
+    {
+     "id": "omorfokklisia-galatsi",
+     "note": "Small medieval-looking church beside Veikou Grove; look for Kontoglou's Pantokrator and the Agia Glykeria spring opposite."
+    },
+    {
+     "id": "st-luke-irakleio",
+     "note": "A Catholic church for Otto's Bavarian settlers with a bronze bust of King Otto in the forecourt."
+    },
+    {
+     "id": "chelidonou-kifisia",
+     "note": "A small Byzantine cave chapel on the slope of the Kifissos gorge."
+    },
+    {
+     "id": "davelis-chapels",
+     "note": "Two chapels in the cave mouth; a dome inscription dated 1233/34 and a treasure legend about the cross."
+    },
+    {
+     "id": "daou-penteli-monastery",
+     "note": "Bones of 179 monks killed by pirates in 1680, kept in the narthex and a side room."
+    },
+    {
+     "id": "kynigos-monastery",
+     "note": "A 12th-13th-century monastery: a colonette with curses on plunderers in the south courtyard, dome on two monolithic Ionic columns."
+    },
+    {
+     "id": "kaisariani-monastery",
+     "note": "An 11th-century monastery on Hymettus: four ancient marble columns under the dome, a ram's-head spout outside, an old bathhouse turned olive press."
+    }
+   ]
+  },
+  {
+   "id": "cemeteries",
+   "kind": "theme",
+   "theme": "Cemeteries",
+   "era": "1837–today",
+   "name": "Cemeteries: sculpture, ossuaries and war graves",
+   "color": "#455a64",
+   "tags": [
+    "Cemeteries"
+   ],
+   "intro": "The First Cemetery's sculpture, the Third Cemetery's mass graves, war cemeteries and a royal burial ground.",
+   "story": [
+    "The First Cemetery (1837) is an open-air sculpture museum: Chalepas, Ziller, Schliemann.",
+    "The Third Cemetery in Nikaia holds the occupation's dead; Phaleron and Piraeus hold Commonwealth war graves."
+   ],
+   "how": "Centre, Nikaia, Faliro and Tatoi: separate trips.",
+   "stops": [
+    {
+     "id": "tatoi-royal-cemetery",
+     "note": "Greek royal burial ground among pines, with a small church, on a wooded path north of the palace."
+    },
+    {
+     "id": "roman-tomb-kifisia",
+     "note": "Four marble sarcophagi under a shelter at a busy junction."
+    },
+    {
+     "id": "kifisia-cemetery",
+     "note": "Founded 1890; a central alley of clipped round cypresses, Pentelic marble family tombs and Zongolopoulos's umbrella grave."
+    },
+    {
+     "id": "turkish-cemetery",
+     "note": "Closed, but a votive column and a Turkish inscription can be seen through the gate on Domokou."
+    },
+    {
+     "id": "firstcem-schliemann",
+     "note": "A small Doric temple on a podium, with relief friezes of the Iliad, the Odyssey and Tiryns."
+    },
+    {
+     "id": "firstcem-sleepinggirl",
+     "note": "A marble girl lying as if asleep on the Afentaki tomb, the best known work in the cemetery; Chalepas's own grave is a few metres away."
+    },
+    {
+     "id": "firstcemetery",
+     "note": "The 19th-century cemetery behind the Panathenaic Stadium: walk the central avenue past the sculpture, from Chalepas's Sleeping Girl to Schliemann's temple tomb."
+    },
+    {
+     "id": "firstcem-propylaia",
+     "note": "The 1939 monumental entrance of the First Cemetery, by Aris Konstantinidis with Ploumistos."
+    },
+    {
+     "id": "phaleron-war-cemetery",
+     "note": "Commonwealth WWII cemetery with a Cross of Sacrifice, an Indian cremation monument and the Athens Memorial."
+    },
+    {
+     "id": "belogiannisgrave",
+     "note": "The grave of the 'man with the carnation', usually covered in flowers."
+    },
+    {
+     "id": "kaisarianimausoleum",
+     "note": "Marble mausoleum in the cemetery's west sector for the prisoners shot at Kaisariani on 1 May 1944."
+    },
+    {
+     "id": "thirdcemetery",
+     "note": "The occupation-era cemetery with a signed 50-stop Remembrance Route; start at the central square and work uphill along the wall."
+    },
+    {
+     "id": "jewishthirdcem",
+     "note": "Elaborate older tombs, memorials to Jewish soldiers of the Albanian front and a Greek Holocaust memorial; gate on Kotyoron street."
+    },
+    {
+     "id": "themistoclestomb",
+     "note": "Ancient stones in a pit on the Lipasmata shore plus a 2014 municipal column; the tomb attribution is unproven."
+    }
+   ]
+  },
+  {
+   "id": "thinkers",
+   "kind": "theme",
+   "theme": "Where thinkers sat",
+   "era": "1880–today",
+   "name": "Cafés, bookshops and libraries where thinkers sat",
+   "color": "#1565c0",
+   "tags": [
+    "Thinkers",
+    "Food and drink"
+   ],
+   "intro": "Chess cafés since 1885, antiquarian bookshops, the old and new National Library and university libraries still open.",
+   "story": [
+    "Athens' literary life ran through cafés on Panepistimiou and in Exarchia and bookshops around Stoa tou Vivliou.",
+    "Myths are flagged in each guide."
+   ],
+   "how": "Centre on foot.",
+   "stops": [
+    {
+     "id": "munlibrary",
+     "note": "A municipal library reopened on 2 April 2024, with an archive of 16th-century prints, about 600 maps and early government gazettes."
+    },
+    {
+     "id": "asfalibrary",
+     "note": "The 2017 Antonakakis library in Poros stone, concrete and wood, with small reading rooms and a courtyard with marble tables."
+    },
+    {
+     "id": "estia-nea-smyrni",
+     "note": "Three museums and a library in one building: art, Byzantine and Asia Minor art, and the Asia Minor Campaign."
+    },
+    {
+     "id": "agioselissaios",
+     "note": "A 17th-century chapel rebuilt in 2003, tucked in the courtyard of the old Logothetis mansion on Areos."
+    },
+    {
+     "id": "apotsos",
+     "note": "An ouzeri founded around 1900 where Seferis, Elytis and Katsimbalis sat; Tetradio magazine began here in 1945."
+    },
+    {
+     "id": "national-library",
+     "note": "Hansen's marble library of 1902, with a newspaper reading room still inside."
+    },
+    {
+     "id": "panellinio",
+     "note": "Chess and tavli café on Mavromichali 16, open since 1885 and moved here from Panepistimiou via Kiafa."
+    },
+    {
+     "id": "frenchschool",
+     "note": "1870s building on Didotou 6 with a research library; the gardens are open only occasionally."
+    },
+    {
+     "id": "mouria",
+     "note": "Café on the same corner of Charilaou Trikoupi 87 in Exarchia since 1915."
+    },
+    {
+     "id": "gennadius",
+     "note": "A research library of rare books and manuscripts, set in gardens beside the American School."
+    },
+    {
+     "id": "charama",
+     "note": "The former rebetiko club where Vassilis Tsitsanis played for about 15 years, beside the Range wall; closed."
+    },
+    {
+     "id": "municipal-library",
+     "note": "A historic library building by Larissa station with around 65,000 titles."
+    },
+    {
+     "id": "tobacco-factory",
+     "note": "1925 state tobacco factory in Kolonos, now Parliament Library annex and NEON venue; the glass-roofed atrium is behind the yellow-orange facade."
+    },
+    {
+     "id": "athens-college-psychiko",
+     "note": "Large private campus; walk the perimeter streets named for Delta, Benaki, Davis and Howland."
+    },
+    {
+     "id": "kifisia-library-amaryllis",
+     "note": "Public library in the last home of the poet Georgios Drosinis."
+    },
+    {
+     "id": "poets-road-glyfada",
+     "note": "Verses on paving and benches along Lampraki Avenue."
+    }
+   ]
+  },
+  {
+   "id": "olympic",
+   "kind": "theme",
+   "theme": "Olympic leftovers",
+   "era": "1896–2004",
+   "name": "Olympic leftovers: 1896 to 2004",
+   "color": "#00838f",
+   "tags": [
+    "Abandoned",
+    "Sport"
+   ],
+   "intro": "From the 1896 Panathenaic passage to the abandoned 2004 venues at Elliniko and Faliro.",
+   "story": [
+    "Athens hosted the first modern Olympics in 1896 and the 2004 Games; many 2004 venues were left unused."
+   ],
+   "how": "Faliro and Elliniko by tram; OAKA by metro to Irini.",
+   "stops": [
+    {
+     "id": "peristeriboxing",
+     "note": "A 2004 hall looted after the Games and rebuilt with the stands removed."
+    },
+    {
+     "id": "leoforos-stadium",
+     "note": "1920s football ground of Panathinaikos on Alexandras, largely disused since the team moved."
+    },
+    {
+     "id": "goudi-olympic",
+     "note": "2004 modern pentathlon venues on old barracks land; the Badminton Theatre next door burned and was demolished 2024-25."
+    },
+    {
+     "id": "panathenaic-tunnel",
+     "note": "A vaulted ancient tunnel under the east end of the stadium, called the Hole of Fate, with a display of Olympic torches."
+    },
+    {
+     "id": "faliro-beachvolley",
+     "note": "A 2004 venue left to rust: steel frame and hardened sand."
+    },
+    {
+     "id": "sef",
+     "note": "A 1980s indoor arena with a distinctive roof, a 2004 Olympic venue, seen best from the Neo Faliro waterfront."
+    },
+    {
+     "id": "elliniko-olympic-ruins",
+     "note": "Dead pitches and stands behind fences; the Agios Kosmas halls have leaking roofs."
+    },
+    {
+     "id": "oaka-marousi",
+     "note": "Calatrava's arches over the velodrome, rusting pools, dry fountains and the Agora walkway."
+    }
+   ]
+  },
+  {
+   "id": "science",
+   "kind": "theme",
+   "theme": "Science heritage",
+   "era": "1840–today",
+   "name": "Telescopes, a reactor and a chemistry lab: science in Athens",
+   "color": "#2e7d32",
+   "tags": [
+    "Science"
+   ],
+   "intro": "The 1842 observatory on the Hill of the Nymphs, Greece's only research reactor, a planetarium and university labs.",
+   "story": [
+    "Sinas funded the observatory in 1842; Demokritos opened its reactor in 1961."
+   ],
+   "how": "Centre plus Agia Paraskevi and Penteli by car.",
+   "stops": [
+    {
+     "id": "informaticsmuseum",
+     "note": "Over 250 computers and about 4,000 IT objects in Egaleo."
+    },
+    {
+     "id": "blind-lighthouse",
+     "note": "A neoclassical house in Kallithea holding the Museum of Touch."
+    },
+    {
+     "id": "eugenides",
+     "note": "Large-dome digital planetarium, science centre and a technical library open since 1966."
+    },
+    {
+     "id": "observatory",
+     "note": "The 1842 Hansen observatory, the first in Greece and the Balkans; find the Latin motto Servare Intaminatum on the wall and the Doridis refractor."
+    },
+    {
+     "id": "frenchschool",
+     "note": "1870s building on Didotou 6 with a research library; the gardens are open only occasionally."
+    },
+    {
+     "id": "gennadius",
+     "note": "A research library of rare books and manuscripts, set in gardens beside the American School."
+    },
+    {
+     "id": "nhrf-doxiadis",
+     "note": "A modernist research institute of 1965-68 by Doxiadis Associates on Vasileos Konstantinou."
+    },
+    {
+     "id": "hippokrateio",
+     "note": "c.1880 building with a Doric portico, frescoes at the entrance and the small St Luke chapel (1958); now inside an 8-storey 1964–67 hospital."
+    },
+    {
+     "id": "demokritos",
+     "note": "Greece's only nuclear reactor, from 1961, seen from the fence; the campus is restricted."
+    },
+    {
+     "id": "penteli-observatory",
+     "note": "The 1869 Cooke/Newall refractor, 62.5 cm lens, under a 14 m dome with a floor that rises about 5 m."
+    }
+   ]
+  },
+  {
+   "id": "lore",
+   "kind": "theme",
+   "theme": "Film, book and song",
+   "era": "1930–today",
+   "name": "Film, book and song locations",
+   "color": "#ad1457",
+   "tags": [
+    "Lore"
+   ],
+   "intro": "Finos films, rebetiko clubs, Never on Sunday's Piraeus, summer cinemas and poets' houses.",
+   "story": [
+    "Greek cinema of the 1950s–60s used real streets and blocks; rebetiko grew in Piraeus and the refugee quarters."
+   ],
+   "how": "Mixed: centre, Piraeus, Kaisariani.",
+   "stops": [
+    {
+     "id": "peloponnisos",
+     "note": "The old metre-gauge terminus where people left Piraeus by train, closed in 2004; a rebetiko house is planned."
+    },
+    {
+     "id": "troumba",
+     "note": "A grid of streets around Filonos and 2as Merarchias where brothels ran until 1968; the Cine Olympik and the old Moulin Rouge corner still stand."
+    },
+    {
+     "id": "paraskevascave",
+     "note": "A rock cave on the Kastella shore, once a bath and nightlife spot, where Sophia Loren filmed Boy on a Dolphin in 1957; now fenced."
+    },
+    {
+     "id": "tavros60s",
+     "note": "Ten-storey 1960s slabs that replaced the German-style barracks; a scene location in the film Tungsten."
+    },
+    {
+     "id": "thessaloi",
+     "note": "1896 tannery turned rebetiko and jazz venue beside the Prophet Daniel stream."
+    },
+    {
+     "id": "rex-cinema",
+     "note": "A 1930s Art Deco concrete 'skyscraper' on Panepistimiou, now a National Theatre stage."
+    },
+    {
+     "id": "apotsos",
+     "note": "An ouzeri founded around 1900 where Seferis, Elytis and Katsimbalis sat; Tetradio magazine began here in 1945."
+    },
+    {
+     "id": "sotira-kottaki",
+     "note": "A church in Plaka where, per the register, Seferis married in 1941 and was buried from in 1971."
+    },
+    {
+     "id": "papatrexas",
+     "note": "Pangrati block on Ymittou where the film \"O Papatrexas\" was shot; marble steps and the big glass door are still there."
+    },
+    {
+     "id": "charama",
+     "note": "The former rebetiko club where Vassilis Tsitsanis played for about 15 years, beside the Range wall; closed."
+    },
+    {
+     "id": "nana-cinema",
+     "note": "A 1940s summer cinema at Vouliagmenis 183, with the old winter cinema at no. 179."
+    },
+    {
+     "id": "patision61",
+     "note": "1925 Art Nouveau block where Maria Callas lived on the second floor; abandoned since 2016."
+    },
+    {
+     "id": "kypseli-market",
+     "note": "1930s market hall on Fokionos Negri, closed 2003 and now a social-economy hub; Stella open-air cinema stands opposite."
+    },
+    {
+     "id": "amaryllis-cinema",
+     "note": "An open-air cinema under trees, showing films since 1923."
+    }
+   ]
+  },
+  {
+   "id": "views",
+   "kind": "theme",
+   "theme": "Hills and viewpoints",
+   "era": "all eras",
+   "name": "Hills and viewpoints",
+   "color": "#558b2f",
+   "tags": [
+    "Views",
+    "Walking"
+   ],
+   "intro": "Athens is built round hills: Lycabettus, Filopappou, the Pnyx, Tourkovounia, Kastella and the Hymettus slopes.",
+   "story": [
+    "Each hill has a path and a story; Pikionis designed the paths on Filopappou in the 1950s."
+   ],
+   "how": "On foot, best at sunset.",
+   "stops": [
+    {
+     "id": "veakeio",
+     "note": "A hilltop amphitheatre opened in 1969 with a performance of Nabucco, with a harbour view from the top of the hill."
+    },
+    {
+     "id": "analipsi-lagoumtzi",
+     "note": "1979 late-modernist Orthodox church in concrete; coloured glass strips on all four sides and the bridge beside it where flares are fired at Easter."
+    },
+    {
+     "id": "kynosargous",
+     "note": "Hilltop chapel at the north-east edge of Neos Kosmos with a panorama over the basin; it stands on the site of the ancient Kynosarges gymnasium."
+    },
+    {
+     "id": "agiafotini-ilissos",
+     "note": "A Mets church with murals, beside the only preserved arched-bridge section over the buried Ilissos."
+    },
+    {
+     "id": "pikionis-paths",
+     "note": "A 1954-57 landscape of stone paths by Dimitris Pikionis, paved with reused fragments and a small stone pavilion."
+    },
+    {
+     "id": "pnyx",
+     "note": "The rock-cut platform (bema) with steps where speakers addressed the Athenian assembly."
+    },
+    {
+     "id": "observatory",
+     "note": "The 1842 Hansen observatory, the first in Greece and the Balkans; find the Latin motto Servare Intaminatum on the wall and the Doridis refractor."
+    },
+    {
+     "id": "filopappou-workers-block",
+     "note": "A curved low-income apartment block with 55 flats and 8 shops, on a steep plot at the Petralona edge."
+    },
+    {
+     "id": "agioi-isidoroi",
+     "note": "A chapel built into a cave on the slope of Lycabettus, below the summit."
+    },
+    {
+     "id": "tourkovounia",
+     "note": "Forest-park ridge; climb to the Prophet Elias monastery on the 320 m hill for the view over the basin."
+    },
+    {
+     "id": "rematia-chalandri",
+     "note": "Open stretch of a mostly culverted ancient stream, with 1930s stone houses on its banks and a theatre in the bowl."
+    },
+    {
+     "id": "plaisance-mansion",
+     "note": "The ravine bridge on the Rododafni trail and the mansion grounds; the tunnel-to-the-Acropolis story is myth."
+    },
+    {
+     "id": "penteli-airbase",
+     "note": "Looted buildings on the summit road where a goat herd lives; active radars above, seen from outside."
+    },
+    {
+     "id": "taxiarches-hill",
+     "note": "Basilica foundations, a ruined Frankish church and a chapel built inside a cave, on a short trail above the monastery."
+    }
+   ]
+  }
+ ],
+ "plans": [
+  {
+   "id": "d4",
+   "name": "3–5 days",
+   "short": "3–5 days",
+   "note": "Two walks a day by area; days 4 and 5 are optional.",
+   "routes": [
+    [
+     "Day 1: Plaka and the Roman Agora",
+     [
+      "sotira-kottaki",
+      "agiatriada-russian",
+      "agiadynami",
+      "littlemetropolis",
+      "metropolis-crypt",
+      "kapnikarea",
+      "benizelos",
+      "hammam-abid",
+      "towerofwinds",
+      "vespasianae",
+      "fethiye-mosque",
+      "hadrians-library-church"
+     ]
+    ],
+    [
+     "Day 1 afternoon: Monastiraki to Kerameikos",
+     [
+      "technopolis",
+      "pireasave-slaughterhouses",
+      "konstantinidis-karaoli",
+      "pireasave-tannery74",
+      "dourouti-silk",
+      "sarfati-corner",
+      "lamirage",
+      "omonia-muses",
+      "minion-burnt",
+      "patision-abandoned",
+      "bluepolykatoikia",
+      "blue-block"
+     ]
+    ],
+    [
+     "Day 2: Filopappou and Koukaki",
+     [
+      "st-george-dafni",
+      "kynosargous",
+      "emst-fix",
+      "theodoraki-house",
+      "koile",
+      "filopappou-workers-block",
+      "asyrmatos",
+      "observatory",
+      "pnyx",
+      "agdimitrios-loumbardiaris",
+      "socrates-prison",
+      "pikionis-paths"
+     ]
+    ],
+    [
+     "Day 2 afternoon: Syntagma to Kolonaki",
+     [
+      "national-library",
+      "korai4",
+      "apotsos",
+      "catholic-cathedral",
+      "bakoyannis-monument",
+      "filion",
+      "merlin-gestapo",
+      "unknown-soldier",
+      "syntagma-metro-finds",
+      "zenetos-irodou17",
+      "conservatory-despotopoulos",
+      "nhrf-doxiadis"
+     ]
+    ],
+    [
+     "Day 3: Mets, the Stadium and the First Cemetery",
+     [
+      "national-gallery",
+      "dekemvriana-vrioulon",
+      "hatzidakis-house",
+      "papatrexas",
+      "moralis-reliefs",
+      "panathenaic-tunnel",
+      "mets-complex",
+      "xydis-house",
+      "agiafotini-ilissos",
+      "weiler",
+      "karantinos-70school",
+      "acropolis-museum-dig"
+     ]
+    ],
+    [
+     "Day 3 afternoon: Exarchia and Patision",
+     [
+      "grigoropoulos",
+      "lapathiotis",
+      "bouboulinas",
+      "logothetopoulos-biris",
+      "polytechnic",
+      "acropol-palace",
+      "patision61",
+      "aueb-main",
+      "substation",
+      "sansrival",
+      "municipal-library",
+      "turkish-cemetery"
+     ]
+    ],
+    [
+     "Day 4: Piraeus",
+     [
+      "archmuseum",
+      "maritimemuseum",
+      "paraskevascave",
+      "kastellaruins",
+      "workers1923",
+      "neosoikoi",
+      "laskaridis",
+      "metrodt",
+      "stpaul",
+      "munlibrary",
+      "profilias",
+      "veakeio"
+     ]
+    ],
+    [
+     "Day 5: Alexandras and Kypseli",
+     [
+      "plato-academy",
+      "tobacco-factory",
+      "attiki-sq-depot",
+      "kypseli-market",
+      "fokionos-negri",
+      "pedion-areos",
+      "st-eleftherios-gyzi",
+      "prosfygika"
+     ]
+    ]
+   ],
+   "flavours": [
+    {
+     "id": "classic",
+     "name": "Classic",
+     "note": "The famous sights, each with its find-it detail.",
+     "routes": [
+      [
+       "Day 1: Plaka and the Roman Agora",
+       [
+        "agiatriada-russian",
+        "agiadynami",
+        "littlemetropolis",
+        "kapnikarea",
+        "benizelos",
+        "hammam-abid",
+        "towerofwinds",
+        "fethiye-mosque",
+        "hadrians-library-church"
+       ]
+      ],
+      [
+       "Day 1 afternoon: Monastiraki to Kerameikos",
+       [
+        "technopolis",
+        "omonia-muses",
+        "minion-burnt",
+        "bluepolykatoikia"
+       ]
+      ],
+      [
+       "Day 2: Filopappou and Koukaki",
+       [
+        "emst-fix",
+        "koile",
+        "observatory",
+        "pnyx",
+        "agdimitrios-loumbardiaris",
+        "socrates-prison",
+        "pikionis-paths"
+       ]
+      ],
+      [
+       "Day 2 afternoon: Syntagma to Kolonaki",
+       [
+        "national-library",
+        "korai4",
+        "catholic-cathedral",
+        "unknown-soldier",
+        "syntagma-metro-finds",
+        "conservatory-despotopoulos"
+       ]
+      ],
+      [
+       "Day 3: Mets, the Stadium and the First Cemetery",
+       [
+        "national-gallery",
+        "panathenaic-tunnel",
+        "weiler",
+        "acropolis-museum-dig"
+       ]
+      ],
+      [
+       "Day 3 afternoon: Exarchia and Patision",
+       [
+        "grigoropoulos",
+        "polytechnic",
+        "acropol-palace",
+        "patision61"
+       ]
+      ],
+      [
+       "Day 4: Piraeus",
+       [
+        "archmuseum",
+        "maritimemuseum",
+        "paraskevascave",
+        "neosoikoi",
+        "veakeio"
+       ]
+      ],
+      [
+       "Day 5: Alexandras and Kypseli",
+       [
+        "plato-academy",
+        "tobacco-factory",
+        "kypseli-market",
+        "pedion-areos",
+        "prosfygika"
+       ]
+      ]
+     ]
+    },
+    {
+     "id": "uncommon",
+     "name": "Uncommon",
+     "note": "Lesser-known stops with high interest.",
+     "routes": [
+      [
+       "Day 1: Plaka and the Roman Agora",
+       [
+        "sotira-kottaki",
+        "metropolis-crypt",
+        "vespasianae"
+       ]
+      ],
+      [
+       "Day 1 afternoon: Monastiraki to Kerameikos",
+       [
+        "pireasave-slaughterhouses",
+        "konstantinidis-karaoli",
+        "pireasave-tannery74",
+        "dourouti-silk",
+        "sarfati-corner",
+        "lamirage"
+       ]
+      ],
+      [
+       "Day 2: Filopappou and Koukaki",
+       [
+        "kynosargous",
+        "filopappou-workers-block",
+        "asyrmatos"
+       ]
+      ],
+      [
+       "Day 2 afternoon: Syntagma to Kolonaki",
+       [
+        "apotsos",
+        "bakoyannis-monument",
+        "merlin-gestapo",
+        "zenetos-irodou17",
+        "nhrf-doxiadis"
+       ]
+      ],
+      [
+       "Day 3: Mets, the Stadium and the First Cemetery",
+       [
+        "dekemvriana-vrioulon",
+        "papatrexas",
+        "moralis-reliefs",
+        "mets-complex",
+        "xydis-house",
+        "agiafotini-ilissos",
+        "karantinos-70school"
+       ]
+      ],
+      [
+       "Day 3 afternoon: Exarchia and Patision",
+       [
+        "lapathiotis",
+        "bouboulinas",
+        "logothetopoulos-biris",
+        "substation",
+        "sansrival",
+        "municipal-library",
+        "turkish-cemetery"
+       ]
+      ],
+      [
+       "Day 4: Piraeus",
+       [
+        "kastellaruins",
+        "metrodt",
+        "munlibrary"
+       ]
+      ],
+      [
+       "Day 5: Alexandras and Kypseli",
+       [
+        "st-eleftherios-gyzi",
+        "epon-house"
+       ]
+      ]
+     ]
+    },
+    {
+     "id": "tosee",
+     "name": "To see",
+     "note": "Stops with the most to look at.",
+     "routes": [
+      [
+       "Day 1: Plaka and the Roman Agora",
+       [
+        "agiatriada-russian",
+        "littlemetropolis",
+        "kapnikarea",
+        "benizelos",
+        "hammam-abid",
+        "towerofwinds",
+        "fethiye-mosque"
+       ]
+      ],
+      [
+       "Day 1 afternoon: Monastiraki to Kerameikos",
+       [
+        "technopolis",
+        "minion-burnt",
+        "bluepolykatoikia",
+        "blue-block"
+       ]
+      ],
+      [
+       "Day 2: Filopappou and Koukaki",
+       [
+        "emst-fix",
+        "koile",
+        "asyrmatos",
+        "observatory",
+        "agdimitrios-loumbardiaris",
+        "pikionis-paths"
+       ]
+      ],
+      [
+       "Day 2 afternoon: Syntagma to Kolonaki",
+       [
+        "national-library",
+        "korai4",
+        "catholic-cathedral",
+        "unknown-soldier",
+        "conservatory-despotopoulos"
+       ]
+      ],
+      [
+       "Day 3: Mets, the Stadium and the First Cemetery",
+       [
+        "panathenaic-tunnel",
+        "weiler",
+        "karantinos-70school",
+        "acropolis-museum-dig"
+       ]
+      ],
+      [
+       "Day 3 afternoon: Exarchia and Patision",
+       [
+        "polytechnic",
+        "acropol-palace",
+        "aueb-main"
+       ]
+      ],
+      [
+       "Day 4: Piraeus",
+       [
+        "archmuseum",
+        "maritimemuseum",
+        "veakeio"
+       ]
+      ],
+      [
+       "Day 5: Alexandras and Kypseli",
+       [
+        "tobacco-factory",
+        "kypseli-market",
+        "pedion-areos",
+        "prosfygika"
+       ]
+      ]
+     ]
+    },
+    {
+     "id": "story",
+     "name": "Story",
+     "note": "Micro-history: plaques, scars, executions, relics and myths.",
+     "routes": [
+      [
+       "Day 1: Plaka and the Roman Agora",
+       [
+        "agiatriada-russian",
+        "agiadynami",
+        "littlemetropolis",
+        "vespasianae"
+       ]
+      ],
+      [
+       "Day 1 afternoon: Monastiraki to Kerameikos",
+       [
+        "technopolis",
+        "omonia-muses",
+        "minion-burnt",
+        "bluepolykatoikia"
+       ]
+      ],
+      [
+       "Day 2: Filopappou and Koukaki",
+       [
+        "emst-fix",
+        "koile",
+        "asyrmatos",
+        "observatory",
+        "agdimitrios-loumbardiaris",
+        "pikionis-paths"
+       ]
+      ],
+      [
+       "Day 2 afternoon: Syntagma to Kolonaki",
+       [
+        "korai4",
+        "bakoyannis-monument",
+        "merlin-gestapo",
+        "zenetos-irodou17",
+        "conservatory-despotopoulos"
+       ]
+      ],
+      [
+       "Day 3: Mets, the Stadium and the First Cemetery",
+       [
+        "hatzidakis-house",
+        "moralis-reliefs",
+        "panathenaic-tunnel",
+        "xydis-house",
+        "agiafotini-ilissos",
+        "karantinos-70school"
+       ]
+      ],
+      [
+       "Day 3 afternoon: Exarchia and Patision",
+       [
+        "grigoropoulos",
+        "polytechnic",
+        "turkish-cemetery"
+       ]
+      ],
+      [
+       "Day 4: Piraeus",
+       [
+        "paraskevascave",
+        "workers1923",
+        "neosoikoi",
+        "metrodt"
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d1",
+   "name": "1 day",
+   "short": "1 day",
+   "note": "The old centre in one day.",
+   "routes": [
+    [
+     "Day 1: Plaka and the Roman Agora",
+     [
+      "sotira-kottaki",
+      "agiatriada-russian",
+      "agiadynami",
+      "littlemetropolis",
+      "metropolis-crypt",
+      "kapnikarea",
+      "benizelos",
+      "hammam-abid",
+      "towerofwinds",
+      "vespasianae",
+      "fethiye-mosque",
+      "hadrians-library-church"
+     ]
+    ],
+    [
+     "Day 1 afternoon: Monastiraki to Kerameikos",
+     [
+      "technopolis",
+      "pireasave-slaughterhouses",
+      "konstantinidis-karaoli",
+      "pireasave-tannery74",
+      "dourouti-silk",
+      "sarfati-corner",
+      "lamirage",
+      "omonia-muses",
+      "minion-burnt",
+      "patision-abandoned",
+      "bluepolykatoikia",
+      "blue-block"
+     ]
+    ]
+   ],
+   "flavours": [
+    {
+     "id": "classic",
+     "name": "Classic",
+     "note": "The famous sights, each with its find-it detail.",
+     "routes": [
+      [
+       "Day 1: Plaka and the Roman Agora",
+       [
+        "agiatriada-russian",
+        "agiadynami",
+        "littlemetropolis",
+        "kapnikarea",
+        "benizelos",
+        "hammam-abid",
+        "towerofwinds",
+        "fethiye-mosque",
+        "hadrians-library-church"
+       ]
+      ],
+      [
+       "Day 1 afternoon: Monastiraki to Kerameikos",
+       [
+        "technopolis",
+        "omonia-muses",
+        "minion-burnt",
+        "bluepolykatoikia"
+       ]
+      ]
+     ]
+    },
+    {
+     "id": "uncommon",
+     "name": "Uncommon",
+     "note": "Lesser-known stops with high interest.",
+     "routes": [
+      [
+       "Day 1: Plaka and the Roman Agora",
+       [
+        "sotira-kottaki",
+        "metropolis-crypt",
+        "vespasianae"
+       ]
+      ],
+      [
+       "Day 1 afternoon: Monastiraki to Kerameikos",
+       [
+        "pireasave-slaughterhouses",
+        "konstantinidis-karaoli",
+        "pireasave-tannery74",
+        "dourouti-silk",
+        "sarfati-corner",
+        "lamirage"
+       ]
+      ]
+     ]
+    },
+    {
+     "id": "tosee",
+     "name": "To see",
+     "note": "Stops with the most to look at.",
+     "routes": [
+      [
+       "Day 1: Plaka and the Roman Agora",
+       [
+        "agiatriada-russian",
+        "littlemetropolis",
+        "kapnikarea",
+        "benizelos",
+        "hammam-abid",
+        "towerofwinds",
+        "fethiye-mosque"
+       ]
+      ],
+      [
+       "Day 1 afternoon: Monastiraki to Kerameikos",
+       [
+        "technopolis",
+        "minion-burnt",
+        "bluepolykatoikia",
+        "blue-block"
+       ]
+      ]
+     ]
+    },
+    {
+     "id": "story",
+     "name": "Story",
+     "note": "Micro-history: plaques, scars, executions, relics and myths.",
+     "routes": [
+      [
+       "Day 1: Plaka and the Roman Agora",
+       [
+        "agiatriada-russian",
+        "agiadynami",
+        "littlemetropolis",
+        "vespasianae"
+       ]
+      ],
+      [
+       "Day 1 afternoon: Monastiraki to Kerameikos",
+       [
+        "technopolis",
+        "omonia-muses",
+        "minion-burnt",
+        "bluepolykatoikia"
+       ]
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

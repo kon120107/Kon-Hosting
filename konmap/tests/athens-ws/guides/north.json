@@ -1,0 +1,1136 @@
+{
+ "sights": [
+  {
+   "id": "hadrian-chalandri",
+   "name": "Hadrian's Aqueduct, Chalandri section",
+   "main": true,
+   "opt": false,
+   "blurb": "Roman water tunnel with vertical shafts: start at the municipal well and reservoir on El Alamein St, then find shafts 78 and 79 on the Eptanisou plot.",
+   "when": "Shafts visible from the street; works ongoing and the Eptanisou plot is being developed.",
+   "nv": true,
+   "q": "El Alamein St, Chalandri (shafts 78-79 at Eptanisou/Chara St)",
+   "days": null,
+   "k": "under",
+   "v": "A",
+   "ip": [
+    5,
+    3
+   ],
+   "f": 3
+  },
+  {
+   "id": "rematia-chalandri",
+   "name": "Rematia ravine and theatre",
+   "main": false,
+   "opt": false,
+   "blurb": "Open stretch of a mostly culverted ancient stream, with 1930s stone houses on its banks and a theatre in the bowl.",
+   "when": "Open park; the theatre has a summer season.",
+   "nv": false,
+   "q": "Rematia, Leof. Penteli side, Chalandri",
+   "days": null,
+   "k": "land",
+   "v": "B",
+   "ip": [
+    4,
+    4
+   ],
+   "f": 3
+  },
+  {
+   "id": "zoodochos-pigi-chalandri",
+   "name": "Zoodochos Pigi, Chalandri",
+   "main": false,
+   "opt": false,
+   "blurb": "Parish church with ancient funerary stelae reused as wall stones; scan the outer walls.",
+   "when": "Open; address not confirmed, check on site.",
+   "nv": true,
+   "q": "Chalandri (address not confirmed)",
+   "days": null,
+   "k": "church",
+   "v": "B",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "bachauer-house-chalandri",
+   "name": "Gina Bachauer's ruined house",
+   "main": false,
+   "opt": false,
+   "blurb": "A ruined villa behind a fence, seen from the street, tied to the pianist Gina Bachauer.",
+   "when": "Ruin; view from the street only, do not enter.",
+   "nv": true,
+   "q": "Profitis Ilias x Markou Botsari, Chalandri",
+   "days": null,
+   "k": "arch",
+   "v": "A",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "vivliostatis-chalandri",
+   "name": "Vivliostatis book exchange",
+   "main": false,
+   "opt": false,
+   "blurb": "A first-floor space where you take books without paying. Ring the door.",
+   "when": "Open; check hours.",
+   "nv": true,
+   "q": "Chaimanta 17, 1st floor, Chalandri",
+   "days": null,
+   "k": "library",
+   "v": "C",
+   "ip": [
+    3,
+    2
+   ],
+   "f": 2
+  },
+  {
+   "id": "omorfokklisia-galatsi",
+   "name": "Omorfokklisia, St George, Galatsi",
+   "main": true,
+   "opt": false,
+   "blurb": "Small medieval-looking church beside Veikou Grove; look for Kontoglou's Pantokrator and the Agia Glykeria spring opposite.",
+   "when": "Closed except for the 23 April feast; the exterior is visible.",
+   "nv": false,
+   "q": "Beside Veikou Grove, Galatsi",
+   "days": null,
+   "k": "church",
+   "v": "B",
+   "ip": [
+    5,
+    3
+   ],
+   "f": 3
+  },
+  {
+   "id": "tourkovounia",
+   "name": "Tourkovounia ridge and Attiko Alsos",
+   "main": false,
+   "opt": false,
+   "blurb": "Forest-park ridge; climb to the Prophet Elias monastery on the 320 m hill for the view over the basin.",
+   "when": "Open.",
+   "nv": false,
+   "q": "Galatsi / Athens border, Attiko Alsos",
+   "days": null,
+   "k": "land",
+   "v": "B",
+   "ip": [
+    4,
+    4
+   ],
+   "f": 3
+  },
+  {
+   "id": "athens-college-psychiko",
+   "name": "Athens College campus and Benaki Building",
+   "main": false,
+   "opt": false,
+   "blurb": "Large private campus; walk the perimeter streets named for Delta, Benaki, Davis and Howland.",
+   "when": "Exterior only (private).",
+   "nv": false,
+   "q": "Stefanou Delta St, Psychiko",
+   "days": null,
+   "k": "library",
+   "v": "C",
+   "ip": [
+    4,
+    4
+   ],
+   "f": 3
+  },
+  {
+   "id": "psychiko-garden-city",
+   "name": "Old Psychiko garden city",
+   "main": false,
+   "opt": false,
+   "blurb": "Walk both squares of the 1920s garden city: the Blue Bell centre, the Faros arcade, Zongolopoulos Square nearby.",
+   "when": "Open, walkable.",
+   "nv": false,
+   "q": "Plateia Protis / First Square, Palaio Psychiko",
+   "days": null,
+   "k": "land",
+   "v": "B",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 3
+  },
+  {
+   "id": "filothei-garden-city",
+   "name": "Filothei garden city",
+   "main": false,
+   "opt": false,
+   "blurb": "Interwar villas by Ioannis Kremezis along a planned street grid.",
+   "when": "Residential, walkable.",
+   "nv": false,
+   "q": "Filothei (centre near Kifisias Av.)",
+   "days": null,
+   "k": "land",
+   "v": "B",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "podoniftis-filothei",
+   "name": "Podoniftis at Filothei",
+   "main": false,
+   "opt": false,
+   "blurb": "A buried river that comes up beside Kifisias Av. behind the Mint, then goes under again.",
+   "when": "Open.",
+   "nv": true,
+   "q": "Beside Leof. Kifisias, Filothei (behind the Mint)",
+   "days": null,
+   "k": "land",
+   "v": "B",
+   "ip": [
+    3,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "maneta-block-psychiko",
+   "name": "Maneta apartment block",
+   "main": false,
+   "opt": false,
+   "blurb": "An apartment block by Giorgos and Eleni Maneta at Mantzarou 3.",
+   "when": "Visible from the street.",
+   "nv": false,
+   "q": "Mantzarou 3, Palaio Psychiko",
+   "days": null,
+   "k": "arch",
+   "v": "A",
+   "ip": [
+    3,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "konstantinidis-nea-filadelfeia",
+   "name": "Konstantinidis workers' housing, Nea Filadelfeia",
+   "main": true,
+   "opt": false,
+   "blurb": "Low exposed-concrete workers' blocks by Aris Konstantinidis (1955-57) with shared public space. Exact blocks to be found.",
+   "when": "Residential; exterior only.",
+   "nv": true,
+   "q": "Nea Filadelfeia (exact block to be located)",
+   "days": null,
+   "k": "arch",
+   "v": "A",
+   "ip": [
+    5,
+    3
+   ],
+   "f": 3
+  },
+  {
+   "id": "refugee-settlement-nea-filadelfeia",
+   "name": "Nea Filadelfeia refugee settlement",
+   "main": false,
+   "opt": false,
+   "blurb": "Pedestrian lanes between low two-storey refugee houses of the 1920s-30s, a listed settlement.",
+   "when": "Residential.",
+   "nv": false,
+   "q": "West of Dekeleias Ave, Nea Filadelfeia (Kritis St area)",
+   "days": null,
+   "k": "arch",
+   "v": "A",
+   "ip": [
+    4,
+    4
+   ],
+   "f": 2
+  },
+  {
+   "id": "cypresses-nea-filadelfeia",
+   "name": "Cypress avenues of Dekeleias and Pindou",
+   "main": false,
+   "opt": false,
+   "blurb": "A late-1930s row of cypresses along Dekeleias, 211 trees over 2,262 m.",
+   "when": "Visible.",
+   "nv": false,
+   "q": "Dekeleias and Pindou, Nea Filadelfeia",
+   "days": null,
+   "k": "land",
+   "v": "B",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "podoniftis-bridge-nea-filadelfeia",
+   "name": "Podoniftis bridge, Nea Filadelfeia",
+   "main": false,
+   "opt": false,
+   "blurb": "A small stone bridge at the entry to the settlement over the largely buried Podoniftis.",
+   "when": "Partly visible.",
+   "nv": true,
+   "q": "Entry from Patisia into Nea Filadelfeia",
+   "days": null,
+   "k": "land",
+   "v": "B",
+   "ip": [
+    3,
+    2
+   ],
+   "f": 2
+  },
+  {
+   "id": "asia-minor-museum-nea-filadelfeia",
+   "name": "Asia Minor Museum and monument",
+   "main": false,
+   "opt": false,
+   "blurb": "Refugee museum named for Filio Chaidemenou; find the monument built from soil and stone she brought.",
+   "when": "Open; check hours.",
+   "nv": true,
+   "q": "Nea Filadelfeia (address to confirm)",
+   "days": null,
+   "k": "museum",
+   "v": "B",
+   "ip": [
+    3,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "simple-g-mural-nea-ionia",
+   "name": "Simple G mural, Nea Ionia",
+   "main": false,
+   "opt": false,
+   "blurb": "A mural some dozens of metres long of burning Smyrna and the refugees' separation.",
+   "when": "Visible from the street.",
+   "nv": true,
+   "q": "Entrance to Nea Ionia (exact street not given)",
+   "days": null,
+   "k": "plaque",
+   "v": "B",
+   "ip": [
+    3,
+    4
+   ],
+   "f": 2
+  },
+  {
+   "id": "eastern-carpet-nea-ionia",
+   "name": "Eastern Carpet Factory complex",
+   "main": false,
+   "opt": false,
+   "blurb": "Decaying refugee-era factory blocks beside the railway; the silk factory's Aphrodite cinema is at the south end.",
+   "when": "Visible from the street.",
+   "nv": false,
+   "q": "Patr. Ioakeim x Gymnasiou x Smyrnis, Nea Ionia, near ISAP",
+   "days": null,
+   "k": "arch",
+   "v": "A",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "columbia-factory-perissos",
+   "name": "Columbia record factory",
+   "main": true,
+   "opt": false,
+   "blurb": "Ruined gramophone-record plant of 1928-30; the listed parts are the main gate and Building A, with the 1935 Studio III.",
+   "when": "Ruin; access not stated, view from the street.",
+   "nv": true,
+   "q": "Leof. Irakleiou, Perissos (Nea Ionia / Rizoupoli border; no street number)",
+   "days": null,
+   "k": "arch",
+   "v": "A",
+   "ip": [
+    5,
+    3
+   ],
+   "f": 3
+  },
+  {
+   "id": "perissos-factories",
+   "name": "Perissos mill strip",
+   "main": false,
+   "opt": false,
+   "blurb": "Early-20th-century textile plants along Irakleiou Ave: wool mill (1908), cotton mill, silk factory (1924, partly demolished).",
+   "when": "Ruin or partial; visible from the street.",
+   "nv": true,
+   "q": "Leof. Irakleiou, Perissos",
+   "days": null,
+   "k": "arch",
+   "v": "A",
+   "ip": [
+    4,
+    2
+   ],
+   "f": 2
+  },
+  {
+   "id": "ionian-centre-relics",
+   "name": "Ionian Centre, St George of Neapolis",
+   "main": false,
+   "opt": false,
+   "blurb": "New church opened 2-3 Nov 2026 to hold the incorrupt relics of St George the Neomartyr of Neapolis, carried by refugees.",
+   "when": "Open.",
+   "nv": false,
+   "q": "Leof. Irakleiou 141, Nea Ionia",
+   "days": null,
+   "k": "church",
+   "v": "B",
+   "ip": [
+    4,
+    4
+   ],
+   "f": 2
+  },
+  {
+   "id": "roman-tomb-kifisia",
+   "name": "Roman tomb of the Herodes Atticus family",
+   "main": false,
+   "opt": false,
+   "blurb": "Four marble sarcophagi under a shelter at a busy junction.",
+   "when": "Visible from the street.",
+   "nv": false,
+   "q": "Leof. Kifisias x Kassaveti, Kifisia",
+   "days": null,
+   "k": "relic",
+   "v": "B",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 3
+  },
+  {
+   "id": "roman-baths-xydou-kifisia",
+   "name": "Roman baths and Panagia Xydou",
+   "main": false,
+   "opt": false,
+   "blurb": "Fenced hypocaust baths beside the oldest chapel of Kifisia; the legend says the wine turned to vinegar.",
+   "when": "Visible, fenced; the chapel is open.",
+   "nv": false,
+   "q": "Tatoiou 14, Kifisia, near Kifisia ISAP",
+   "days": null,
+   "k": "relic",
+   "v": "B",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "kifisia-station",
+   "name": "Kifisia railway station",
+   "main": false,
+   "opt": false,
+   "blurb": "The terminus of the 1885 steam line; the locomotive was nicknamed the Thirio.",
+   "when": "Open.",
+   "nv": false,
+   "q": "Kifisia ISAP station",
+   "days": null,
+   "k": "arch",
+   "v": "B",
+   "ip": [
+    3,
+    3
+   ],
+   "f": 3
+  },
+  {
+   "id": "villa-kazouli",
+   "name": "Villa Kazouli",
+   "main": false,
+   "opt": false,
+   "blurb": "A merchant villa with two Filippotis marble lions at the gate and a 1932 lotus dome.",
+   "when": "Grounds visible from the street.",
+   "nv": false,
+   "q": "Leof. Kifisias 241, Kifisia",
+   "days": null,
+   "k": "arch",
+   "v": "B",
+   "ip": [
+    4,
+    4
+   ],
+   "f": 3
+  },
+  {
+   "id": "varsos-kifisia",
+   "name": "Varsos patisserie",
+   "main": false,
+   "opt": false,
+   "blurb": "A sit-down patisserie since 1892 with period decor.",
+   "when": "Open.",
+   "nv": false,
+   "q": "Kassaveti 5, Kifisia",
+   "days": null,
+   "k": "cafe",
+   "v": "C",
+   "ip": [
+    3,
+    3
+   ],
+   "f": 3
+  },
+  {
+   "id": "tsichritzis-kifisia",
+   "name": "Tsichritzis Foundation building",
+   "main": false,
+   "opt": false,
+   "blurb": "A modernist block by the engineer Michalis Oros, now a visual-arts foundation.",
+   "when": "Open for exhibitions.",
+   "nv": false,
+   "q": "Kassaveti 18 x Gr. Avxentiou 1, Kifisia",
+   "days": null,
+   "k": "arch",
+   "v": "A",
+   "ip": [
+    3,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "kifisia-cemetery",
+   "name": "Kifisia cemetery",
+   "main": false,
+   "opt": false,
+   "blurb": "Founded 1890; a central alley of clipped round cypresses, Pentelic marble family tombs and Zongolopoulos's umbrella grave.",
+   "when": "Open.",
+   "nv": false,
+   "q": "Kifisia (Petraki monastery land)",
+   "days": null,
+   "k": "land",
+   "v": "B",
+   "ip": [
+    4,
+    4
+   ],
+   "f": 3
+  },
+  {
+   "id": "delta-house-kifisia",
+   "name": "Penelope Delta house",
+   "main": true,
+   "opt": false,
+   "blurb": "The writer's house, now the Benaki Historical Archives; Venizelos left it on the night of 6 June 1933.",
+   "when": "Archive; visible from the street.",
+   "nv": false,
+   "q": "Em. Benaki 38 x St. Delta, Kifisia",
+   "days": null,
+   "k": "plaque",
+   "v": "B",
+   "ip": [
+    5,
+    3
+   ],
+   "f": 3
+  },
+  {
+   "id": "chelidonou-kifisia",
+   "name": "Panagia Chelidonou cave chapel",
+   "main": true,
+   "opt": false,
+   "blurb": "A small Byzantine cave chapel on the slope of the Kifissos gorge.",
+   "when": "Open by walk; locate on site.",
+   "nv": true,
+   "q": "Kifissos gorge slope, Kifisia (coordinates approximate)",
+   "days": null,
+   "k": "church",
+   "v": "B",
+   "ip": [
+    5,
+    3
+   ],
+   "f": 3
+  },
+  {
+   "id": "agios-dimitrios-kifisia",
+   "name": "Agios Dimitrios and the moved chapel",
+   "main": false,
+   "opt": false,
+   "blurb": "A 16th-century chapel in the grove beside the church, moved in 1991-92.",
+   "when": "Open.",
+   "nv": false,
+   "q": "Leof. Kifisias, Kifisia",
+   "days": null,
+   "k": "church",
+   "v": "B",
+   "ip": [
+    4,
+    2
+   ],
+   "f": 2
+  },
+  {
+   "id": "kifisia-library-amaryllis",
+   "name": "Kifisia Municipal Library (Drosinis's villa Amaryllis)",
+   "main": false,
+   "opt": false,
+   "blurb": "Public library in the last home of the poet Georgios Drosinis.",
+   "when": "Open.",
+   "nv": false,
+   "q": "Ag. Theodorou x D. Kyriakou, Kifisia",
+   "days": null,
+   "k": "library",
+   "v": "C",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "ekali-garden-suburb",
+   "name": "Ekali garden suburb",
+   "main": false,
+   "opt": false,
+   "blurb": "Planned streets among pines, laid out in 1924 by Spilios Agapitos.",
+   "when": "Residential, walkable.",
+   "nv": false,
+   "q": "Ekali",
+   "days": null,
+   "k": "land",
+   "v": "B",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "oaka-marousi",
+   "name": "OAKA Olympic complex and Calatrava arches",
+   "main": true,
+   "opt": false,
+   "blurb": "Calatrava's arches over the velodrome, rusting pools, dry fountains and the Agora walkway.",
+   "when": "Grounds open; the velodrome is closed.",
+   "nv": true,
+   "q": "Kifisias x Spyrou Louis, Marousi",
+   "days": null,
+   "k": "arch",
+   "v": "A",
+   "ip": [
+    5,
+    5
+   ],
+   "f": 5
+  },
+  {
+   "id": "syngrou-estate-marousi",
+   "name": "Syngrou Estate",
+   "main": false,
+   "opt": false,
+   "blurb": "Pine forest with the rare Gothic Orthodox church of Agios Andreas and Ziller's Syngros mansion.",
+   "when": "Open (estate).",
+   "nv": false,
+   "q": "Leof. Kifisias, Marousi-Kifisia border",
+   "days": null,
+   "k": "land",
+   "v": "B",
+   "ip": [
+    4,
+    4
+   ],
+   "f": 3
+  },
+  {
+   "id": "dormition-marousi",
+   "name": "Dormition of the Theotokos, Marousi",
+   "main": false,
+   "opt": false,
+   "blurb": "Church with a big bell cracked in 1940, the icon Rodon to Amaranto and restored Nazarene-style frescoes.",
+   "when": "Open.",
+   "nv": false,
+   "q": "Old Marousi centre",
+   "days": null,
+   "k": "church",
+   "v": "B",
+   "ip": [
+    4,
+    4
+   ],
+   "f": 2
+  },
+  {
+   "id": "st-luke-irakleio",
+   "name": "Catholic St Luke, Irakleio",
+   "main": true,
+   "opt": false,
+   "blurb": "A Catholic church for Otto's Bavarian settlers with a bronze bust of King Otto in the forecourt.",
+   "when": "Open.",
+   "nv": false,
+   "q": "Plateia Agiou Louka, Irakleio",
+   "days": null,
+   "k": "church",
+   "v": "B",
+   "ip": [
+    5,
+    4
+   ],
+   "f": 3
+  },
+  {
+   "id": "fix-estate-irakleio",
+   "name": "Fix estate mansion and first brewery",
+   "main": false,
+   "opt": false,
+   "blurb": "A fenced eclectic mansion and the ruin of the 1858 brewery, guarded by a caretaker.",
+   "when": "Ruin (fenced); view from outside.",
+   "nv": true,
+   "q": "Irakleio / Lykovrysi-Pefki border",
+   "days": null,
+   "k": "arch",
+   "v": "A",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 3
+  },
+  {
+   "id": "patima-vrilissia",
+   "name": "Patima refugee settlement, Vrilissia",
+   "main": false,
+   "opt": false,
+   "blurb": "Orthogonal grid of allotments given by lot to landless refugee farmers in 1930.",
+   "when": "Residential.",
+   "nv": false,
+   "q": "Patima, Vrilissia",
+   "days": null,
+   "k": "arch",
+   "v": "A",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "ntamari-vrilissia",
+   "name": "Ntamari quarry theatre",
+   "main": false,
+   "opt": false,
+   "blurb": "A former quarry turned open-air theatre, still called Ntamari locally.",
+   "when": "Open in summer.",
+   "nv": false,
+   "q": "Patima, Vrilissia",
+   "days": null,
+   "k": "land",
+   "v": "A",
+   "ip": [
+    4,
+    4
+   ],
+   "f": 3
+  }
+ ],
+ "guide": {
+  "hadrian-chalandri": {
+   "t": "Hadrian's Aqueduct, Chalandri section",
+   "l": "main stop",
+   "p": [
+    "You see short stone-and-concrete shafts and a small reservoir in the middle of ordinary Chalandri streets. Start at the municipal historic well on El Alamein St, which marks the start of the walk, and look at the central reservoir next to it. Then go to the Eptanisou orchard plot, where shafts 78 and 79 stand. Shaft 79 is at the dead end of Chara St. This is the best place in the north to see Hadrian's tunnel without going underground.",
+    "The aqueduct dates from about 140 AD. It carried water from Parnitha to the Dexameni in central Athens. The tunnel runs underground and is lined with vertical maintenance shafts every 30 to 50 m, so the shafts are what you can actually see. Chalandri's stretch was out of service for about 60 years and was revived in the 2020s, under the Cultural Hydrant project, with pumping stations near Agia Varvara.",
+    "Practical status: works are ongoing, and the Eptanisou plot is being developed. Expect fences and building-site changes. Shaft 97 in a grove on Pylou St is likely fenced, so do not plan around it.",
+    "Shaft addresses come from municipal and NTUA documents, not from a field check. One press claim of Hadrian ruins in Nea Ionia is not in the NTUA report and looks doubtful. Check on the ground that each shaft is still where the documents say."
+   ],
+   "s": "iefimerida; in.gr; aftodioikisi.gr; travel.gr; Municipality of Chalandri (Eptanisou plan); NTUA Hadrian report. Shaft positions from documents, unverified on site"
+  },
+  "rematia-chalandri": {
+   "t": "Rematia ravine and theatre",
+   "l": "minor stop",
+   "p": [
+    "Walk the open stretch of the ravine. Look for the small stone houses on its banks and for the theatre sitting in the bowl. It is a green cut through dense suburb, and it is the nearest thing to the old river.",
+    "The Rematia is a remnant of the ancient Vrilissos stream, 6.6 km from Penteli to Chalandri. Most of it is culverted, and the Attiki Odos pushed part of it underground. Sixty-two small stone houses were built on the banks in 1934-36. Traces of the ancient marble-haul (lithagogia) road were found in 2009-10.",
+    "The Rematia Theatre opened in 1981. It burned in 2015 and was rebuilt within a month. It runs a summer programme; check dates before going."
+   ],
+   "s": "Municipality of Chalandri (Rematia study); travel.gr"
+  },
+  "zoodochos-pigi-chalandri": {
+   "t": "Zoodochos Pigi, Chalandri",
+   "l": "minor stop",
+   "p": [
+    "Walk round the outside and scan the lower walls for Greek funerary stelae built in as reused marble. They are easy to miss because they sit among ordinary stones. The church is open, but the register has no street address for it, so locate it on site.",
+    "Reusing ancient grave markers as building stone was common. Chalandri has several churches like this, including a St George chapel listed separately. I could not verify how many stelae are visible or their dates."
+   ],
+   "s": "Lifo. Map pin approximate"
+  },
+  "bachauer-house-chalandri": {
+   "t": "Gina Bachauer's ruined house",
+   "l": "minor stop",
+   "p": [
+    "A ruined villa stands behind its fence at the corner of Profitis Ilias and Markou Botsari. Look from the pavement only. It is in your own neighbourhood, so you can pass it on any walk.",
+    "The house is linked to the pianist Gina Bachauer. Local folklore adds ghosts, a piano heard and a woman in black, and CNN Greece lists it among Athens's haunted houses. These are stories, not facts. I could not verify the exact link to Bachauer or the current owner."
+   ],
+   "s": "CNN Greece. Map pin approximate"
+  },
+  "vivliostatis-chalandri": {
+   "t": "Vivliostatis book exchange",
+   "l": "minor stop",
+   "p": [
+    "Ring the first-floor door at Chaimanta 17 and go up. Take a book free. It runs as a family-library sharing space, not a shop.",
+    "To Vima named it among Athens's book cafés. Hours are not confirmed for 2026, so check before you go."
+   ],
+   "s": "To Vima"
+  },
+  "omorfokklisia-galatsi": {
+   "t": "Omorfokklisia, St George, Galatsi",
+   "l": "main stop",
+   "p": [
+    "A small cross-in-square church beside Veikou Grove. It is usually shut, so you see the outside. Inside, if you catch the feast, look for the Pantokrator by Kontoglou and the wheel-of-martyrdom image. Opposite stands the 1910 Agia Glykeria spring.",
+    "The press describes a 12th-century church on early Christian and ancient layers. It was rebuilt in 1590 by Osia Filothei and used as a girls' school and a secret school under Ottoman rule.",
+    "Sources conflict on the fabric. Wikipedia says the church was demolished in 1927 and rebuilt on the same site. The press speaks of medieval fabric. Treat the age as disputed.",
+    "It opens once a year, on 23 April, the feast of St George. Outside that day expect a closed door."
+   ],
+   "s": "Protothema; Wikipedia (Galatsi, via Wikiwand)"
+  },
+  "tourkovounia": {
+   "t": "Tourkovounia ridge and Attiko Alsos",
+   "l": "minor stop",
+   "p": [
+    "Climb through the pines to the Prophet Elias monastery on the 320 m hill. From the top you look over the Athens basin. The ridge is the highest hill inside the urban area, at 337 m.",
+    "It is a forest park on the Galatsi side. In 1971 the junta started a giant church here, the Temple of the Saviour, a national vow project. It is listed as a separate stop because nothing visible is confirmed.",
+    "Paths and the exact route up are not in my sources. Pin is approximate."
+   ],
+   "s": "Wikipedia (Galatsi, via Wikiwand). Map pin approximate"
+  },
+  "athens-college-psychiko": {
+   "t": "Athens College campus and Benaki Building",
+   "l": "minor stop",
+   "p": [
+    "You see the outside only. Walk the perimeter streets named for Delta, Benaki, Davis and Howland. Inside are the Benaki Building, the old school library and a small chapel, but they are private.",
+    "The school dates from 1925. The campus covers about 150 stremmata. Most of the street names are those of benefactors."
+   ],
+   "s": "Wikipedia (Psychiko, via Wikiwand)"
+  },
+  "psychiko-garden-city": {
+   "t": "Old Psychiko garden city",
+   "l": "minor stop",
+   "p": [
+    "Walk both the First and Second Squares. Look for the 1960s Blue Bell centre, the Faros arcade and, nearby, the sculptures of Zongolopoulos Square.",
+    "Psychiko was a private-company garden city of the 1920s, led by D. Diamandidis. Landmark villas, the Maneta block and the Colizeum site (1928) are within walking distance.",
+    "Many villas are private and behind walls. The squares are the part you can see freely."
+   ],
+   "s": "Bonflaneur; Wikipedia (Psychiko, via Wikiwand); Athens Voice"
+  },
+  "filothei-garden-city": {
+   "t": "Filothei garden city",
+   "l": "minor stop",
+   "p": [
+    "Walk the planned grid near Kifisias Av. and look for the interwar villas by Ioannis Kremezis. It was a settlement for National Bank of Greece staff.",
+    "The plan is by Zoumboulidis and the houses are by Kremezis. The foundation stone was laid on 6 February 1933. I could not check which individual villas survive."
+   ],
+   "s": "Benaki Museum Review (EKT); Cambridge Urban History article"
+  },
+  "podoniftis-filothei": {
+   "t": "Podoniftis at Filothei",
+   "l": "minor stop",
+   "p": [
+    "Look for the open stretch of stream beside the avenue, behind the Mint (Nomismatokopeio). It is brief. The stream goes underground again and is enclosed by Nea Ionia.",
+    "This is the same Podoniftis that gave Nea Filadelfeia its old name. Exact position is unverified; the source is an iefimerida article cited in the register. Pin approximate."
+   ],
+   "s": "iefimerida. Map pin approximate"
+  },
+  "maneta-block-psychiko": {
+   "t": "Maneta apartment block",
+   "l": "minor stop",
+   "p": [
+    "Find the block at Mantzarou 3 and look at it from the street. It is a block by the architects Giorgos and Eleni Maneta.",
+    "Lifo includes it in a list of 21 emblematic Athens apartment blocks. I have no details on its date or features beyond that, so look at it yourself."
+   ],
+   "s": "Lifo"
+  },
+  "konstantinidis-nea-filadelfeia": {
+   "t": "Konstantinidis workers' housing, Nea Filadelfeia",
+   "l": "main stop",
+   "p": [
+    "Look for two-storey exposed-concrete blocks with shared open space between them. These are workers' housing by Aris Konstantinidis, dated 1955-57. The exact blocks are not pinned yet, so you will need to look for them in the district.",
+    "Konstantinidis is one of the main figures of Greek postwar modernism. The Athens Voice also lists modernist worker apartment complexes with good public space in this area, so check which blocks it means.",
+    "This is a residential area. Look from the street and do not go into courtyards. I could not confirm the address; treat the pin as a search area."
+   ],
+   "s": "Greek Architects (Konstantinidis document); Athens Voice. Map pin approximate"
+  },
+  "refugee-settlement-nea-filadelfeia": {
+   "t": "Nea Filadelfeia refugee settlement",
+   "l": "minor stop",
+   "p": [
+    "Walk the pedestrian lanes west of Dekeleias Ave around Kritis St. The houses are low, two-storey and refugee-built, from the 1920s-30s. The settlement is listed.",
+    "The district was named Podoniftis until 1927, after the stream. Many houses are altered, so look for the survivors."
+   ],
+   "s": "Athens Voice"
+  },
+  "cypresses-nea-filadelfeia": {
+   "t": "Cypress avenues of Dekeleias and Pindou",
+   "l": "minor stop",
+   "p": [
+    "Follow the cypress rows along Dekeleias. There are 211 trees over 2,262 m, and every tree was registered in 2009.",
+    "They date from the late 1930s, the refugee era. The row possibly marks the old road to Tatoi. That last point is a suggestion in the source, not proven."
+   ],
+   "s": "Lifo"
+  },
+  "podoniftis-bridge-nea-filadelfeia": {
+   "t": "Podoniftis bridge, Nea Filadelfeia",
+   "l": "minor stop",
+   "p": [
+    "Look for the small stone bridge that marks the way into the settlement from Patisia. The stream beneath is mostly buried.",
+    "The stream gave the area its name until 1927. Open stretches can be reached on the Podoniftis walk from Ano Patisia to Nea Filadelfeia (a VoiceMap tour). I did not verify the bridge's exact spot."
+   ],
+   "s": "Lifo; VoiceMap. Map pin approximate"
+  },
+  "asia-minor-museum-nea-filadelfeia": {
+   "t": "Asia Minor Museum and monument",
+   "l": "minor stop",
+   "p": [
+    "Find the monument built with soil and stone brought from Asia Minor. The museum is named for Filio Chaidemenou, who brought the soil and stone.",
+    "Address and opening hours are not confirmed, so check before you go."
+   ],
+   "s": "Athens Voice. Map pin approximate"
+  },
+  "simple-g-mural-nea-ionia": {
+   "t": "Simple G mural, Nea Ionia",
+   "l": "plaque",
+   "p": [
+    "A mural by Simple G at the entrance to Nea Ionia shows burning Smyrna and the separation of refugees. It was commissioned by the Metropolitan and marks the 1923 refugee founding of the town. The exact street is not given in my source, so the pin is approximate."
+   ],
+   "s": "iefimerida. Map pin approximate"
+  },
+  "eastern-carpet-nea-ionia": {
+   "t": "Eastern Carpet Factory complex",
+   "l": "minor stop",
+   "p": [
+    "Spot the decaying factory blocks beside the railway, near ISAP. At the south end sits the Aphrodite cinema of the silk factory, now reused as a games hall.",
+    "It was a refugee carpet-factory complex (block O.T. 150). The council voted in 2001 to preserve it, but it is decaying. Look from the street."
+   ],
+   "s": "ELLET survey (repository.ellet.gr)"
+  },
+  "columbia-factory-perissos": {
+   "t": "Columbia record factory",
+   "l": "main stop",
+   "p": [
+    "A ruined industrial plant of eight buildings on Leof. Irakleiou. The main gate and Building A, the pressing hall, are the listed parts. Look also for the 1935 Studio III. Look from the street.",
+    "Columbia pressed gramophone records here. The first record came off the line on 20 December 1930. Studio III (Areteos) was added in 1935. It is central to the history of Greek recorded music.",
+    "In WWII it was used for tank repairs. It closed in 1991. The gate and Building A were protected in 2005.",
+    "Access is not stated in my source. Do not enter. The register has no street number, so the pin is approximate."
+   ],
+   "s": "Athens Voice. Map pin approximate"
+  },
+  "perissos-factories": {
+   "t": "Perissos mill strip",
+   "l": "minor stop",
+   "p": [
+    "Walk Irakleiou Ave from Columbia. In order you find the Hellenic Wool mill (1908), Kyrkinis cotton mill (now the Kleostiria site) and the Hellenic Silk factory (1924, partly demolished).",
+    "The wool mill had a laundry and a dye house. All of them neighbour Columbia. I could not check which buildings survive today."
+   ],
+   "s": "TUC industrial heritage database"
+  },
+  "ionian-centre-relics": {
+   "t": "Ionian Centre, St George of Neapolis",
+   "l": "minor stop",
+   "p": [
+    "Ask for the relics of St George the Neomartyr of Neapolis in Cappadocia. They were carried by refugees from Asia Minor.",
+    "The relics were kept 1924-2026 at St Eustathios in Perissos. The new church opened on 2-3 November 2026 to house them."
+   ],
+   "s": "Greek City Times; OrthoChristian"
+  },
+  "roman-tomb-kifisia": {
+   "t": "Roman tomb of the Herodes Atticus family",
+   "l": "minor stop",
+   "p": [
+    "Four marble sarcophagi stand under a shelter at the junction of Kifisias and Kassaveti. It is easy to pass without noticing.",
+    "It is a 2nd-century AD tomb chamber excavated in 1866, linked to the family of Herodes Atticus.",
+    "You look from the pavement. Traffic is heavy."
+   ],
+   "s": "Municipality of Kifisia tourist guide"
+  },
+  "roman-baths-xydou-kifisia": {
+   "t": "Roman baths and Panagia Xydou",
+   "l": "minor stop",
+   "p": [
+    "Fenced Roman baths with hypocausts sit beside the chapel of the Genesis of the Theotokos, the oldest chapel in Kifisia. The legend says the wine turned to vinegar (xydi), hence the name Xydou.",
+    "The baths are thought to be part of the villa of Herodes Atticus. That attribution is from the guide and is not proved."
+   ],
+   "s": "Municipality of Kifisia tourist guide"
+  },
+  "kifisia-station": {
+   "t": "Kifisia railway station",
+   "l": "minor stop",
+   "p": [
+    "Look for the 1885 terminus buildings. The steam locomotive known as the Thirio ran here.",
+    "It was the end of the Athens-Kifisia steam line, later taken over by ISAP. I could not check which parts of the 1885 fabric survive."
+   ],
+   "s": "Municipality of Kifisia tourist guide"
+  },
+  "villa-kazouli": {
+   "t": "Villa Kazouli",
+   "l": "minor stop",
+   "p": [
+    "Two marble lions by Filippotis guard the gate. Look for the lotus dome of 1932. The grounds can be seen from the street.",
+    "It is a merchant villa of the 1890s, now the Green Fund. Scenes of Vougiouklaki's film Lieutenant Natasha were shot here.",
+    "In 1945-49 it was the ELAS garrison HQ and then the first rehabilitation centre for the wounded."
+   ],
+   "s": "Municipality of Kifisia tourist guide; travel.gr"
+  },
+  "varsos-kifisia": {
+   "t": "Varsos patisserie",
+   "l": "minor stop",
+   "p": [
+    "Sit inside. The period decor is intact.",
+    "It has run as an old-style sit-down patisserie since 1892. I did not check the current opening hours."
+   ],
+   "s": "Municipality of Kifisia tourist guide"
+  },
+  "tsichritzis-kifisia": {
+   "t": "Tsichritzis Foundation building",
+   "l": "minor stop",
+   "p": [
+    "A modernist block by the engineer Michalis Oros, at the corner of Kassaveti and Gr. Avxentiou.",
+    "It is now a visual-arts foundation and holds exhibitions. Check the current programme."
+   ],
+   "s": "Municipality of Kifisia tourist guide"
+  },
+  "kifisia-cemetery": {
+   "t": "Kifisia cemetery",
+   "l": "minor stop",
+   "p": [
+    "Walk the central alley of spherical clipped Cupressus arizonica. Look for the Pentelic marble family tombs and the umbrella grave of Zongolopoulos.",
+    "It was founded in 1890 on 22,000 m2 and has about 1,000 family monuments. The patron saint is St Tryphon. It has been a member of the Association of Significant Cemeteries in Europe since 2017.",
+    "Graves include Drosinis, Mourselas, Tzannetakis, Kyriakou, Soureli, Korachais and Zirinis."
+   ],
+   "s": "Significant Cemeteries in Europe (ASCE)"
+  },
+  "delta-house-kifisia": {
+   "t": "Penelope Delta house",
+   "l": "main stop",
+   "p": [
+    "The house of the writer Penelope Delta stands at Em. Benaki 38, at the corner with St. Delta. It is now the Benaki Historical Archives. You look at it from the street.",
+    "On the night of 6 June 1933, Eleftherios Venizelos left this house before the assassination attempt on him on Kifisias Ave.",
+    "Delta took her own life here as the Germans entered Athens in May 1941.",
+    "This is an archive, not a house museum. I did not check public access."
+   ],
+   "s": "Municipality of Kifisia tourist guide"
+  },
+  "chelidonou-kifisia": {
+   "t": "Panagia Chelidonou cave chapel",
+   "l": "main stop",
+   "p": [
+    "A small cave chapel on the valley slope. You have to walk to it. The pin is approximate, so you need to find the exact spot on the ground.",
+    "The guide calls it the second Byzantine monument of Kifisia, after the chapel beside the Roman baths.",
+    "It is dedicated to the Zoodochos Pigi. I have no further source on its date or interior. Treat it as a find-it walk and not a sure thing."
+   ],
+   "s": "Municipality of Kifisia tourist guide. Map pin approximate"
+  },
+  "agios-dimitrios-kifisia": {
+   "t": "Agios Dimitrios and the moved chapel",
+   "l": "minor stop",
+   "p": [
+    "Find the small chapel in the grove beside the church. It was physically moved in 1991-92.",
+    "It was moved to widen Kifisias Avenue. It dates from the 16th century."
+   ],
+   "s": "Municipality of Kifisia tourist guide"
+  },
+  "kifisia-library-amaryllis": {
+   "t": "Kifisia Municipal Library (Drosinis's villa Amaryllis)",
+   "l": "minor stop",
+   "p": [
+    "The public library shares the building with the last home of the poet Georgios Drosinis, the villa Amaryllis.",
+    "Free University lectures are held here. Check the current hours."
+   ],
+   "s": "Municipality of Kifisia tourist guide"
+  },
+  "ekali-garden-suburb": {
+   "t": "Ekali garden suburb",
+   "l": "minor stop",
+   "p": [
+    "Walk the planned streets among the pines. Most of what you see is private villa walls.",
+    "Spilios Agapitos designed it as a garden settlement in 1924. The interwar hotels Diana (demolished 1991) and Ariadni are gone."
+   ],
+   "s": "Municipality of Kifisia tourist guide; Wikipedia (Ekali)"
+  },
+  "oaka-marousi": {
+   "t": "OAKA Olympic complex and Calatrava arches",
+   "l": "main stop",
+   "p": [
+    "Calatrava's arches rise over the velodrome. Around them you see rusting pools and dry fountains, and you can walk the Agora walkway. This is the most visible Olympic leftover in the north.",
+    "The complex dates from 1982. Calatrava's roof was added for the 2004 Games. There were later problems with the stadium roof, and the velodrome closed in 2023.",
+    "Streets nearby are named for the disgraced medallists Kenteris and Halkia.",
+    "Grounds are open and the velodrome is closed. Opening of individual venues varies; check before you go."
+   ],
+   "s": "Atlas Obscura; Protothema English (2023)"
+  },
+  "syngrou-estate-marousi": {
+   "t": "Syngrou Estate",
+   "l": "minor stop",
+   "p": [
+    "Find the neo-Gothic church of Agios Andreas, a rare Gothic Orthodox church, and Ziller's Syngros mansion inside the pine forest.",
+    "The estate has about 1,000 stremmata of Aleppo pine, an agricultural institute and a forest amphitheatre.",
+    "Check which parts of the estate are open on the day."
+   ],
+   "s": "Athens Voice; travel.gr"
+  },
+  "dormition-marousi": {
+   "t": "Dormition of the Theotokos, Marousi",
+   "l": "minor stop",
+   "p": [
+    "Look for the big bell, cracked in 1940 when Korçë fell. Inside, look for the icon Rodon to Amaranto and the restored Nazarene-style frescoes.",
+    "The bell tower is by A. Orlandos. Painters worked here from 1622 up to Kontoglou. Source is a local article; details were not independently checked."
+   ],
+   "s": "amarysia.gr (Masouris article)"
+  },
+  "st-luke-irakleio": {
+   "t": "Catholic St Luke, Irakleio",
+   "l": "main stop",
+   "p": [
+    "In the forecourt stands a bronze bust of King Otto, by Maltezos, 1968. It may be the only one left in Athens. In the square a war memorial lists names of Bavarian descent.",
+    "The church was founded in 1842 for the Bavarian settlers of Otto. The altar icon shows St Luke with the Acropolis behind him. A plaque of 1933 credits the Fix brothers. The old name of the street, now Pindou, was Bavarians' Street.",
+    "The claim that it is the only Otto bust in Athens is reported in the sources; I could not verify it.",
+    "The church is open; check Mass times before entering."
+   ],
+   "s": "Lifo; athensattica.com"
+  },
+  "fix-estate-irakleio": {
+   "t": "Fix estate mansion and first brewery",
+   "l": "minor stop",
+   "p": [
+    "A fenced eclectic mansion and the ruin of the first Fix brewery, from 1858. A caretaker guards the site. View from outside.",
+    "It is a 27-stremma estate. Fix's first brewery in Greece ran from 1858 to about 1864. The mansion is ruined.",
+    "The brothers also appear on the 1933 plaque at St Luke church. The exact position is approximate in my source."
+   ],
+   "s": "Lifo. Map pin approximate"
+  },
+  "patima-vrilissia": {
+   "t": "Patima refugee settlement, Vrilissia",
+   "l": "minor stop",
+   "p": [
+    "Walk the orthogonal grid of the settlement. The plots were given by lot.",
+    "It was founded in 1930 for landless refugee farmers on a Hippodamian plan. How much of the original fabric remains was not checked."
+   ],
+   "s": "Wikipedia (Vrilissia, via Wikiwand)"
+  },
+  "ntamari-vrilissia": {
+   "t": "Ntamari quarry theatre",
+   "l": "minor stop",
+   "p": [
+    "Look for the former quarry face behind the open-air stage. It is the theatre named for Aliki Vougiouklaki.",
+    "Locals still call it Ntamari, the quarry. It runs a summer programme."
+   ],
+   "s": "Lifo; Wikipedia (Vrilissia, via Wikiwand)"
+  }
+ },
+ "offmap": [],
+ "offguide": {}
+}

@@ -1,0 +1,1134 @@
+{
+ "sights": [
+  {
+   "id": "piraeustower",
+   "name": "Piraeus Tower",
+   "main": true,
+   "opt": false,
+   "blurb": "An 84 m concrete tower from the 1970s, empty for decades and reopened in 2024 behind a new facade; the old concrete frame still shows from Karaiskaki Square.",
+   "when": "Offices and shops since the 2024 reopening; exterior always visible.",
+   "nv": false,
+   "q": "Akti Tzelepi, Karaiskaki Sq, 185 38 Piraeus",
+   "days": null,
+   "k": "arch",
+   "v": "A",
+   "ip": [
+    4,
+    4
+   ],
+   "f": 4
+  },
+  {
+   "id": "papastratos",
+   "name": "Papastratos tobacco factory",
+   "main": false,
+   "opt": false,
+   "blurb": "A 1931 tobacco factory block with a metal silo, now offices; walk the street side to see the whole length.",
+   "when": "Offices; exterior visible from the street.",
+   "nv": false,
+   "q": "Mavromichali / Gravias, Agios Dionysios, 185 40 Piraeus",
+   "days": null,
+   "k": "arch",
+   "v": "A",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 3
+  },
+  {
+   "id": "retsina",
+   "name": "Retsina Bros textile mill",
+   "main": true,
+   "opt": false,
+   "blurb": "The brick mill hall of the Retsina brothers, built in 1872 and said to be the oldest surviving factory building in Piraeus.",
+   "when": "Closed; visible from the street. Reuse plans are not confirmed.",
+   "nv": true,
+   "q": "Retsina St, Agios Dionysios / Tampouria edge, Piraeus",
+   "days": null,
+   "k": "arch",
+   "v": "A",
+   "ip": [
+    5,
+    4
+   ],
+   "f": 3
+  },
+  {
+   "id": "yarnquarter",
+   "name": "Agios Dionysios yarn-mill and foundry quarter",
+   "main": false,
+   "opt": false,
+   "blurb": "A few streets of old mills, machine shops and foundries, some now galleries; walk Kastoros Street towards Retsina Street.",
+   "when": "Mixed: some galleries open, mills closed or under works.",
+   "nv": true,
+   "q": "Kastoros / Mesologgiou / Gravias / Dragatsaniou / Polydefkous streets, Piraeus",
+   "days": null,
+   "k": "arch",
+   "v": "A",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 3
+  },
+  {
+   "id": "peloponnisos",
+   "name": "Peloponnese (Emigrants) Station",
+   "main": true,
+   "opt": false,
+   "blurb": "The old metre-gauge terminus where people left Piraeus by train, closed in 2004; a rebetiko house is planned.",
+   "when": "Closed; visible from the street.",
+   "nv": true,
+   "q": "Akti Kondyli, Agios Dionysios, Piraeus",
+   "days": null,
+   "k": "arch",
+   "v": "A",
+   "ip": [
+    5,
+    3
+   ],
+   "f": 3
+  },
+  {
+   "id": "silo",
+   "name": "Port grain silo",
+   "main": false,
+   "opt": false,
+   "blurb": "A mid-1930s concrete grain silo on the central quay, being converted into a museum of underwater antiquities.",
+   "when": "Building works; visible from the quay. No opening date confirmed.",
+   "nv": true,
+   "q": "Akti Miaouli (central port), Piraeus",
+   "days": null,
+   "k": "arch",
+   "v": "A",
+   "ip": [
+    4,
+    4
+   ],
+   "f": 3
+  },
+  {
+   "id": "isap",
+   "name": "Piraeus Electric Railway terminus (ISAP)",
+   "main": true,
+   "opt": false,
+   "blurb": "The 1926-29 terminus of the Athens-Piraeus line: an arched iron-and-glass hall with the old \"Πειραιεύς\" sign and a clock.",
+   "when": "Open as metro line 1 station.",
+   "nv": false,
+   "q": "Akti Kalimassioti / Odessos Sq, Piraeus",
+   "days": null,
+   "k": "arch",
+   "v": "B",
+   "ip": [
+    3,
+    4
+   ],
+   "f": 4
+  },
+  {
+   "id": "faliropower",
+   "name": "Faliro steam power station",
+   "main": true,
+   "opt": false,
+   "blurb": "A 1903 coal-fired power plant, closed 1972 and listed 1986; the main hall is sealed, but a restored substation and the chimneys show from outside.",
+   "when": "Closed; event-only exhibitions; visible from outside.",
+   "nv": true,
+   "q": "Neo Faliro (by Karaiskakis Stadium), 185 47 Piraeus",
+   "days": null,
+   "k": "arch",
+   "v": "A",
+   "ip": [
+    5,
+    4
+   ],
+   "f": 3
+  },
+  {
+   "id": "sef",
+   "name": "Peace and Friendship Stadium (SEF)",
+   "main": true,
+   "opt": false,
+   "blurb": "A 1980s indoor arena with a distinctive roof, a 2004 Olympic venue, seen best from the Neo Faliro waterfront.",
+   "when": "Open for events; exterior always visible.",
+   "nv": false,
+   "q": "Ethnarchou Makariou, Neo Faliro, 185 47 Piraeus",
+   "days": null,
+   "k": "arch",
+   "v": "A",
+   "ip": [
+    4,
+    4
+   ],
+   "f": 4
+  },
+  {
+   "id": "gate7",
+   "name": "Gate 7 memorial",
+   "main": true,
+   "opt": false,
+   "blurb": "A memorial outside the Karaiskakis Stadium to the supporters killed in the Gate 7 disaster of February 1981.",
+   "when": "Visible from the street at any time.",
+   "nv": false,
+   "q": "Karaiskakis Stadium, Karaoli & Dimitriou, Neo Faliro",
+   "days": null,
+   "k": "plaque",
+   "v": "B",
+   "ip": [
+    3,
+    3
+   ],
+   "f": 4
+  },
+  {
+   "id": "chropei",
+   "name": "Chropei chemical works (ruin)",
+   "main": true,
+   "opt": false,
+   "blurb": "A ruined chemical factory hall visible from Pireos Avenue; the site ran 1899-1989 and is private.",
+   "when": "Ruin; private land. Look from the street only.",
+   "nv": true,
+   "q": "Pireos Ave, Kaminia / Neo Faliro edge, Piraeus",
+   "days": null,
+   "k": "arch",
+   "v": "A",
+   "ip": [
+    5,
+    4
+   ],
+   "f": 3
+  },
+  {
+   "id": "sarantopoulos",
+   "name": "Sarantopoulos flour mill",
+   "main": false,
+   "opt": false,
+   "blurb": "A blackened older mill block still standing on Pireos Avenue in Kaminia, beside where the biggest mills of c.1900 stood.",
+   "when": "Visible from the street.",
+   "nv": true,
+   "q": "Pireos Ave, Kaminia, Piraeus",
+   "days": null,
+   "k": "arch",
+   "v": "A",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "pillboxes",
+   "name": "German pillboxes on Piraiki",
+   "main": true,
+   "opt": false,
+   "blurb": "WWII concrete pillboxes built into the ancient wall line on the Peiraiki shore walk; look for the machine-gun slits.",
+   "when": "Visible on the shore walk at any time.",
+   "nv": true,
+   "q": "Akti Themistokleous, Peiraiki, Piraeus",
+   "days": null,
+   "k": "scar",
+   "v": "A",
+   "ip": [
+    5,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "kononian",
+   "name": "Kononian wall remains",
+   "main": false,
+   "opt": false,
+   "blurb": "Blocks of the 4th-century BC wall along the shore rocks of Peiraiki, rebuilt by the Athenian general Konon.",
+   "when": "Visible at any time on the coastal walk.",
+   "nv": false,
+   "q": "Akti Themistokleous, Peiraiki, Piraeus",
+   "days": null,
+   "k": "relic",
+   "v": "B",
+   "ip": [
+    3,
+    4
+   ],
+   "f": 3
+  },
+  {
+   "id": "navalacademy",
+   "name": "Naval Academy (Ziller)",
+   "main": false,
+   "opt": false,
+   "blurb": "A neoclassical building by Ernst Ziller, 1904-05, at the tip of the Peiraiki peninsula.",
+   "when": "Military site; exterior only.",
+   "nv": false,
+   "q": "Chatzikyriakou 48, Peiraiki, 185 38 Piraeus",
+   "days": null,
+   "k": "arch",
+   "v": "B",
+   "ip": [
+    3,
+    3
+   ],
+   "f": 3
+  },
+  {
+   "id": "themistoklispeir",
+   "name": "\"Tomb of Themistocles\" candidates, Peiraiki (disputed)",
+   "main": false,
+   "opt": false,
+   "blurb": "A rock-cut base and fallen column drums near the Naval Command area, long labelled the tomb of Themistocles and now argued to be something else.",
+   "when": "Visible rock cuttings; disputed identification.",
+   "nv": true,
+   "q": "Xylofanaro tip, Peiraiki / near Naval Academy",
+   "days": null,
+   "k": "relic",
+   "v": "B",
+   "ip": [
+    4,
+    2
+   ],
+   "f": 3
+  },
+  {
+   "id": "veakeio",
+   "name": "Veakeio open-air theatre and Prophet Elias hilltop",
+   "main": false,
+   "opt": false,
+   "blurb": "A hilltop amphitheatre opened in 1969 with a performance of Nabucco, with a harbour view from the top of the hill.",
+   "when": "Open for summer events; the hill is open to walk.",
+   "nv": true,
+   "q": "Profitis Ilias hill, Kastella, Piraeus",
+   "days": null,
+   "k": "land",
+   "v": "B",
+   "ip": [
+    4,
+    4
+   ],
+   "f": 3
+  },
+  {
+   "id": "profilias",
+   "name": "Prophet Elias church, Kastella",
+   "main": false,
+   "opt": false,
+   "blurb": "A hilltop church rebuilt after the February 1981 Alkyonides earthquake; filming of a 1971 caper interrupted a service here.",
+   "when": "Open.",
+   "nv": false,
+   "q": "Hilltop, Kastella, Piraeus",
+   "days": null,
+   "k": "church",
+   "v": "B",
+   "ip": [
+    3,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "zillervillas",
+   "name": "Kastella Ziller villa quarter",
+   "main": false,
+   "opt": false,
+   "blurb": "Mansions of the quarter begun in 1877, including the Tzivaniotis house and a circular Ziller villa with fading frescoes.",
+   "when": "Visible from the street; mansions are private.",
+   "nv": true,
+   "q": "Akti Moutsopoulou / Kanigos / Siraggiou, Kastella",
+   "days": null,
+   "k": "arch",
+   "v": "B",
+   "ip": [
+    3,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "paraskevascave",
+   "name": "Paraskevas cave, Votsalakia",
+   "main": false,
+   "opt": false,
+   "blurb": "A rock cave on the Kastella shore, once a bath and nightlife spot, where Sophia Loren filmed Boy on a Dolphin in 1957; now fenced.",
+   "when": "Closed; view from the beach at Votsalakia.",
+   "nv": true,
+   "q": "Papanastasiou 11, Kastella seafront",
+   "days": null,
+   "k": "relic",
+   "v": "B",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 3
+  },
+  {
+   "id": "kastellaruins",
+   "name": "Abandoned mansions on Papanastasiou",
+   "main": false,
+   "opt": false,
+   "blurb": "A derelict tall mansion at no. 19 beside the Cavo Doro hotel, and the Black Light mansion behind a high wall, a club until the 1980s.",
+   "when": "Ruins visible from the street; private.",
+   "nv": false,
+   "q": "Papanastasiou 19, Kastella",
+   "days": null,
+   "k": "arch",
+   "v": "A",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "workers1923",
+   "name": "1923 Piraeus general strike memorial",
+   "main": false,
+   "opt": false,
+   "blurb": "A memorial in front of an earlier one at the spot where 11 workers were killed in August 1923.",
+   "when": "Visible from the street.",
+   "nv": true,
+   "q": "Bay of Zea / Pasalimani waterfront",
+   "days": null,
+   "k": "plaque",
+   "v": "B",
+   "ip": [
+    3,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "neosoikoi",
+   "name": "Zea shipsheds (Neosoikoi)",
+   "main": false,
+   "opt": false,
+   "blurb": "Ancient Athenian naval sheds preserved inside the modern city block, partly visible.",
+   "when": "Partly visible; check for access.",
+   "nv": true,
+   "q": "Thrasyvoulou / Siraggiou / Moutsopoulou, Zea",
+   "days": null,
+   "k": "relic",
+   "v": "B",
+   "ip": [
+    3,
+    3
+   ],
+   "f": 3
+  },
+  {
+   "id": "archmuseum",
+   "name": "Archaeological Museum of Piraeus",
+   "main": false,
+   "opt": false,
+   "blurb": "The museum building of 1966, with the ruins of the Hellenistic Zea theatre beside it.",
+   "when": "Open; check current hours and ticket price.",
+   "nv": true,
+   "q": "Char. Trikoupi 31, 185 36 Piraeus",
+   "days": null,
+   "k": "museum",
+   "v": "B",
+   "ip": [
+    3,
+    4
+   ],
+   "f": 3
+  },
+  {
+   "id": "maritimemuseum",
+   "name": "Hellenic Maritime Museum",
+   "main": false,
+   "opt": false,
+   "blurb": "A 1969 museum on Zea Marina, with a stretch of the Themistoclean wall running through the grounds.",
+   "when": "Open; check current hours.",
+   "nv": true,
+   "q": "Zea Marina, Akti Themistokleous",
+   "days": null,
+   "k": "museum",
+   "v": "B",
+   "ip": [
+    3,
+    4
+   ],
+   "f": 3
+  },
+  {
+   "id": "lion",
+   "name": "Lion of Piraeus (copy)",
+   "main": false,
+   "opt": false,
+   "blurb": "A copy of the marble lion taken to Venice in 1687; the original carries Norse runes.",
+   "when": "Visible; position uncertain (see text).",
+   "nv": true,
+   "q": "End of Akti Xaveriou by St Spyridon, central port",
+   "days": null,
+   "k": "relic",
+   "v": "B",
+   "ip": [
+    3,
+    3
+   ],
+   "f": 3
+  },
+  {
+   "id": "eetioneia",
+   "name": "Eetioneia Gate",
+   "main": false,
+   "opt": false,
+   "blurb": "The twin round towers of the ancient harbour wall on the north side of the Kantharos, damaged in 1944 and under restoration.",
+   "when": "Visible; under restoration.",
+   "nv": true,
+   "q": "North side of Kantharos harbour",
+   "days": null,
+   "k": "relic",
+   "v": "B",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "stspyridon",
+   "name": "St Spyridon church",
+   "main": false,
+   "opt": false,
+   "blurb": "A fortified monastery church with arrow slits and boiling-oil openings, and the site of the Miaoulis mansion opposite.",
+   "when": "Open.",
+   "nv": true,
+   "q": "Akti Miaouli 1, by the central harbour",
+   "days": null,
+   "k": "church",
+   "v": "B",
+   "ip": [
+    4,
+    4
+   ],
+   "f": 3
+  },
+  {
+   "id": "holytrinity",
+   "name": "Holy Trinity Cathedral and 1944 bombing walk",
+   "main": false,
+   "opt": false,
+   "blurb": "A cathedral rebuilt in Byzantine style after the 1944 raid, with wrought bronze doors; the municipal bombing walk starts here.",
+   "when": "Open.",
+   "nv": false,
+   "q": "Ethnikis Antistaseos & Vasileos Georgiou",
+   "days": null,
+   "k": "church",
+   "v": "B",
+   "ip": [
+    4,
+    4
+   ],
+   "f": 3
+  },
+  {
+   "id": "stnicholas",
+   "name": "St Nicholas, Hydriot quarter",
+   "main": false,
+   "opt": false,
+   "blurb": "The largest church in Piraeus, 1879, with three Corinthian porches; ships sound their horns for the 6 December procession.",
+   "when": "Open.",
+   "nv": true,
+   "q": "Akti Poseidonos, Plateia Melina Merkouri",
+   "days": null,
+   "k": "church",
+   "v": "B",
+   "ip": [
+    3,
+    4
+   ],
+   "f": 3
+  },
+  {
+   "id": "stpaul",
+   "name": "Catholic Church of St Paul",
+   "main": false,
+   "opt": false,
+   "blurb": "One of the four oldest churches of Piraeus, designed in 1838 by Schaubert, with its original facade kept.",
+   "when": "Open; check Mass times.",
+   "nv": true,
+   "q": "Kolokotroni area, Piraeus",
+   "days": null,
+   "k": "church",
+   "v": "B",
+   "ip": [
+    3,
+    2
+   ],
+   "f": 2
+  },
+  {
+   "id": "troumba",
+   "name": "Troumba, former red-light and rebetiko quarter",
+   "main": false,
+   "opt": false,
+   "blurb": "A grid of streets around Filonos and 2as Merarchias where brothels ran until 1968; the Cine Olympik and the old Moulin Rouge corner still stand.",
+   "when": "Street; some venues open.",
+   "nv": true,
+   "q": "Notara / Filonos / 2as Merarchias / Skouze, Piraeus",
+   "days": null,
+   "k": "land",
+   "v": "B",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 3
+  },
+  {
+   "id": "beluga",
+   "name": "Beluga bar over the Stoa foundations",
+   "main": false,
+   "opt": false,
+   "blurb": "A bar with ancient foundations visible through a glass floor.",
+   "when": "Open as a bar; check hours.",
+   "nv": true,
+   "q": "2as Merarchias 8-10, Troumba",
+   "days": null,
+   "k": "cafe",
+   "v": "B",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "lemonadika",
+   "name": "Lemonadika rebetiko quarter",
+   "main": false,
+   "opt": false,
+   "blurb": "The old fruit-market quarter by Karaiskaki Square where early rebetiko musicians, refugees from Asia Minor, lived and played.",
+   "when": "Visible from the street; nothing signposted.",
+   "nv": true,
+   "q": "Old fruit market by Plateia Karaiskaki, Akti Poseidonos",
+   "days": null,
+   "k": "land",
+   "v": "C",
+   "ip": [
+    4,
+    2
+   ],
+   "f": 2
+  },
+  {
+   "id": "munlibrary",
+   "name": "Central Municipal Library of Piraeus",
+   "main": false,
+   "opt": false,
+   "blurb": "A municipal library reopened on 2 April 2024, with an archive of 16th-century prints, about 600 maps and early government gazettes.",
+   "when": "Mon-Wed, Fri 8:30-14:30, Thu 11-19 (2024 hours; older source says 8-19). Check.",
+   "nv": true,
+   "q": "El. Venizelou 22 & Kolokotroni, Piraeus",
+   "days": null,
+   "k": "library",
+   "v": "C",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "laskaridis",
+   "name": "Aikaterini Laskaridis Library",
+   "main": false,
+   "opt": false,
+   "blurb": "A private foundation library in a three-storey neoclassical building, with a literary and historical archive.",
+   "when": "Open; check hours.",
+   "nv": true,
+   "q": "Praxitelous & Boumboulinas, Piraeus",
+   "days": null,
+   "k": "library",
+   "v": "C",
+   "ip": [
+    3,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "metrodt",
+   "name": "Dimotiko Theatro metro station finds",
+   "main": false,
+   "opt": false,
+   "blurb": "A metro station with a replica cistern and a display of a 55 m Hadrianic aqueduct tunnel found in the metro works.",
+   "when": "Open as a metro station.",
+   "nv": true,
+   "q": "Plateia Korai, Municipal Theatre",
+   "days": null,
+   "k": "under",
+   "v": "B",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "cwgc",
+   "name": "Piraeus Naval and Consular Cemetery (CWGC)",
+   "main": false,
+   "opt": false,
+   "blurb": "A fenced CWGC plot inside Anastasis cemetery with 23 WWI graves and a monument to 10 men of HMS Exmouth and Duncan.",
+   "when": "Open as a municipal cemetery.",
+   "nv": true,
+   "q": "Anastasis municipal cemetery, Drapetsona edge",
+   "days": null,
+   "k": "land",
+   "v": "B",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "drapblocks",
+   "name": "Four 1930s refugee blocks, Drapetsona",
+   "main": true,
+   "opt": false,
+   "blurb": "Four red-tagged 1930s apartment blocks built for Asia Minor refugees, closed since the 1999 earthquake.",
+   "when": "Closed; visible from the street.",
+   "nv": true,
+   "q": "Drapetsona, Piraeus (street not given)",
+   "days": null,
+   "k": "arch",
+   "v": "A",
+   "ip": [
+    5,
+    4
+   ],
+   "f": 2
+  },
+  {
+   "id": "agiosgeorgios",
+   "name": "Agios Georgios power station, Keratsini",
+   "main": true,
+   "opt": false,
+   "blurb": "A power plant from 1926, in service from 1929 and central to the Piraeus basin, with plans for a cultural cluster.",
+   "when": "Closed; reuse planned; visible from outside.",
+   "nv": true,
+   "q": "Keratsini coast, Piraeus",
+   "days": null,
+   "k": "arch",
+   "v": "A",
+   "ip": [
+    5,
+    4
+   ],
+   "f": 3
+  }
+ ],
+ "guide": {
+  "piraeustower": {
+   "t": "Piraeus Tower",
+   "l": "main stop",
+   "p": [
+    "Stand on Karaiskaki Square and look up at the slab tower on the quay. It is 84 m tall, built in the 1970s in a plain modernist style: a concrete frame, repeated floors, no decoration. The new glass skin from the 2024 reopening covers most of it, but the original structure can still be read from the square side.",
+    "For decades it stood empty and unfinished-looking, a landmark of the port that nobody used. Greek architecture sites called it a \"sleeping giant\" for that reason. It was one of the first high-rises in Piraeus and shows how the 1970s imagined a modern port city.",
+    "The 2024 works turned it into offices and shops. Go for the exterior and the view of the frame against the harbour; there is little reason to go inside unless a shop interests you.",
+    "Details of the original architect and construction dates are not in the register sources, so treat anything beyond \"1970s\" as unverified."
+   ],
+   "s": "Wikipedia; greekarchitects.gr"
+  },
+  "papastratos": {
+   "t": "Papastratos tobacco factory",
+   "l": "minor stop",
+   "p": [
+    "Walk along Mavromichali and Gravias streets and you meet a long 1931 factory block with a metal silo standing up from it. It is a working office building today, reused to green-building (LEED) standards, but the factory shape, the long facade and the silo are all intact.",
+    "Papastratos was one of the big Greek cigarette makers, and the factory sat inside the industrial belt of Agios Dionysios, where Piraeus made thread, tobacco, soap and iron. It is a good example of reuse that kept the outside instead of replacing it.",
+    "The register also notes a listed Papastratos house nearby that later became the home of Melina Mercouri. I did not confirm its address, so it is not a separate stop."
+   ],
+   "s": "iefimerida"
+  },
+  "retsina": {
+   "t": "Retsina Bros textile mill",
+   "l": "main stop",
+   "p": [
+    "At the end of the Retsina Street factory walk you reach a tall brick mill hall with rows of arched windows. It is closed and fenced, but you can see the whole shape from the street. Brick like this is rare in a city that mostly rebuilt in concrete.",
+    "It dates from 1872 and is described as the oldest factory building still standing in Piraeus. It is listed. The Retsina brothers ran a spinning and weaving mill here when Piraeus was growing into the main industrial port of Greece.",
+    "The National Bank of Greece is reported to own it, and the municipality has talked about reusing it as part of an industrial-heritage cluster. I found no firm opening date.",
+    "Status and ownership come from one newspaper feature (To Vima) and are flagged as probable."
+   ],
+   "s": "To Vima"
+  },
+  "yarnquarter": {
+   "t": "Agios Dionysios yarn-mill and foundry quarter",
+   "l": "minor stop",
+   "p": [
+    "Walk Kastoros Street towards Retsina Street and read the buildings. Long shed roofs, tall brick walls, loading doors and stacks show where thread and iron were made. A few former machine shops and foundries are now art galleries, so you can step inside one.",
+    "The Perdikis yarn mill dates from 1873 and later became the Peiraiki-Patraiki mill; it is now municipal. The Delaveris ceramics works, with its kilns, sat in the same cluster. The streets involved are Kastoros, Mesologgiou, Gravias, Dragatsaniou and Polydefkous.",
+    "The municipality wants to join these buildings into an industrial-heritage route. Today the state is mixed, with some doors open, some under repair, some shut. Check the galleries' own pages before a visit."
+   ],
+   "s": "To Vima; Destination Piraeus; VisitGreece"
+  },
+  "peloponnisos": {
+   "t": "Peloponnese (Emigrants) Station",
+   "l": "main stop",
+   "p": [
+    "The old Peloponnese railway station stands near the end of the metre-gauge line at Akti Kondyli. You see a low terminus building with its platform sheds and the dead end of the tracks. It is closed, but the shape is easy to read from outside.",
+    "It served from 1904 to 2004. It is called the station \"of exile\" (\"tis Xenitias\") because emigrants boarded trains here; I did not find the full story of the nickname. The line stopped in 2004 and the building has been empty since.",
+    "Plans have mentioned a Rebetiko House here, in keeping with the refugee and song history of the quarter. I could not confirm any start date."
+   ],
+   "s": "To Vima; Archaiologia"
+  },
+  "silo": {
+   "t": "Port grain silo",
+   "l": "minor stop",
+   "p": [
+    "Look across the central harbour from near the Eetioneia Gate and you see a tall concrete block on the quay with the repeating vertical bins of a grain silo. It is a plain modernist industrial form, built in the mid-1930s to store imported grain for the port.",
+    "It is being converted into a Museum of Underwater Antiquities, a long-announced state project. The conversion has been repeatedly delayed, so what you can see today is a closed building and works.",
+    "Access to the quay edge near it may be restricted because it is port land. View it from outside the fence."
+   ],
+   "s": "To Vima"
+  },
+  "isap": {
+   "t": "Piraeus Electric Railway terminus (ISAP)",
+   "l": "main stop",
+   "p": [
+    "Walk into the Piraeus metro station and look up at the arched iron-and-glass roof. Above the platforms is the old spelling in katharevousa, \"Πειραιεύς\", and an old clock. You are standing in the 1920s station that is still used every day.",
+    "It was built 1926-29 to designs by Miltiadis and Iason Axelos, with a roof said to be inspired by Milan Central Station. It is the terminus of the line that opened in 1869 as the first railway in Athens, now metro line 1.",
+    "Entry costs only a metro ticket. Go outside the rush hours if you want to stand and look."
+   ],
+   "s": "Athens Voice"
+  },
+  "faliropower": {
+   "t": "Faliro steam power station",
+   "l": "main stop",
+   "p": [
+    "From the Neo Faliro side, look for the restored \"T\"-shaped substation and the large main hall behind it. The hall is still sealed. Even from the fence you see tall brick walls, arched windows and the scale of an early power plant.",
+    "The plant started in 1903 to supply the Athens-Piraeus electric railway and lighting. Workers here took part in what is described as the first electricity strike in 1916. It closed in 1972 and was listed in 1986. Costas Katsouridis shot a film here in 1971.",
+    "Asbestos has sealed the main building. The Public Power Corporation has a plan for a cultural cluster, and a metro stop has been mentioned. Entry only comes during exhibitions such as \"This Current Between Us\"; check dates before going.",
+    "Restoration plans have shifted for years, so do not count on a visit."
+   ],
+   "s": "in.gr; This is Athens; To Vima"
+  },
+  "sef": {
+   "t": "Peace and Friendship Stadium (SEF)",
+   "l": "main stop",
+   "p": [
+    "From the waterfront at Neo Faliro, look at the roof of the arena. The big covered shape with its exposed structure is the Peace and Friendship Stadium, called SEF. It looks like a spaceship dropped between the sea and the stadium.",
+    "It was built 1981-84 as an indoor arena, hosted Olympic events in 2004 and is still used for concerts and basketball. It stands next to the Karaiskakis Stadium and the old power station, so you can see three eras of the district in one view.",
+    "You can walk around the outside at any time. Interior access depends on event tickets."
+   ],
+   "s": "Destination Piraeus"
+  },
+  "gate7": {
+   "t": "Gate 7 memorial",
+   "l": "main stop",
+   "p": [
+    "Outside the Karaiskakis Stadium, find the memorial to the Gate 7 disaster. It is a modest monument, often with scarves and flowers left by Olympiacos supporters. It stands on the stadium's edge.",
+    "On 8 February 1981, after an Olympiacos match, a crowd crush at Gate 7 killed supporters. The number commonly given is 21. The register source does not state the figure, so confirm it before quoting it.",
+    "The stadium itself stands on the site of the 1896 Olympic velodrome, so the ground carries two different pieces of Greek sports history. The memorial is a place to stop, not a sight to photograph."
+   ],
+   "s": "LiFO"
+  },
+  "chropei": {
+   "t": "Chropei chemical works (ruin)",
+   "l": "main stop",
+   "p": [
+    "Along Pireos Avenue, between Kaminia and Neo Faliro, you pass a roofless industrial hall with brick walls and empty window openings. This is what is left of the Chropei chemical works. Stay on the street side; it is private.",
+    "The factory ran from 1899 until 1989 and made chemicals, a trade that grew up along this part of the coast. It was one of the plants that made Piraeus an industrial city.",
+    "A plan called \"Innovation City\" proposes redeveloping the site. How far this has gone is unclear to me, so treat the ruin's survival as uncertain.",
+    "The register marks this as probable; check from the street that the hall still stands before walking out."
+   ],
+   "s": "efsyn; To Vima"
+  },
+  "sarantopoulos": {
+   "t": "Sarantopoulos flour mill",
+   "l": "minor stop",
+   "p": [
+    "On Pireos Avenue in Kaminia, look for an older, blackened block among newer buildings. This is the Sarantopoulos mill. The dark stone and the tall plain walls are what survive of a flour industry that once filled the area.",
+    "Around 1900 the nearby Konstantopoulos mills were the biggest in the country. Wheat came in by ship and the flour went out the same way, which is why mills lined this part of the shore.",
+    "Only the exterior is open to view. Current ownership and use were not confirmed."
+   ],
+   "s": "Athens Voice"
+  },
+  "pillboxes": {
+   "t": "German pillboxes on Piraiki",
+   "l": "main stop",
+   "p": [
+    "Walk the shore path along Akti Themistokleous on the Peiraiki peninsula and look at the rock line by the water. Low concrete boxes with narrow firing slits sit set into and on top of the old wall. These are German pillboxes from the occupation.",
+    "The Germans fortified the harbour mouth in 1941-44 and used the ancient wall line because it already made a strong edge facing the sea. So one stretch of shore holds two defensive systems from 2,400 years apart.",
+    "Check the concrete for chips and gouges; some sources say machine-gun marks survive, which I could not confirm. The path is public, but the surface is rough, so wear shoes with grip.",
+    "The register marks this as probable and the pin is approximate."
+   ],
+   "s": "Bonflaneur. Map pin approximate"
+  },
+  "kononian": {
+   "t": "Kononian wall remains",
+   "l": "minor stop",
+   "p": [
+    "Along the Peiraiki coastal walk, look at the rocks by the water for neat rectangular blocks laid in courses. These are the remains of the wall rebuilt after 394 BC by the Athenian general Konon.",
+    "The Long Walls linking Athens to Piraeus had been torn down in 404 BC after the defeat in the Peloponnesian War. Konon, using Persian money, brought the city's defences back. The Piraeus circuit, first built by Themistocles, was repaired in the same effort.",
+    "It is hard to say which blocks belong to which phase without a guide. Enjoy the line of stone at the water's edge and the pillboxes sitting on it."
+   ],
+   "s": "Destination Piraeus"
+  },
+  "navalacademy": {
+   "t": "Naval Academy (Ziller)",
+   "l": "minor stop",
+   "p": [
+    "At the end of the Peiraiki peninsula stands the Naval Academy, a neoclassical block by Ernst Ziller. You see it from the road. The pale facade and the regular windows match the style of Ziller's other public buildings in Athens.",
+    "It dates from 1904-05. The Academy is active, so the gates are shut to visitors and photographing the entrance may be discouraged. Stay on the public side.",
+    "The Themistocles tomb candidates lie close by; see that stop for the dispute."
+   ],
+   "s": "Destination Piraeus; Piraeus University sightseeing page; navalhistory.gr"
+  },
+  "themistoklispeir": {
+   "t": "\"Tomb of Themistocles\" candidates, Peiraiki (disputed)",
+   "l": "minor stop",
+   "p": [
+    "Near the Xylofanaro tip, by the Naval Command area, look for a rock-cut platform and a few fallen column drums at the water's edge. Guidebooks have long called this the tomb of Themistocles.",
+    "The ancient source is Thucydides, who says the bones of Themistocles were brought secretly to Attica and buried, without saying where. Later writers placed the tomb at the Piraeus headland. The naval-history site navalhistory.gr argues that the Peiraiki cuttings are family tombs and that the better candidate is at Drapetsona.",
+    "So treat the label as unproven. What you can safely say is that these are ancient cut-rock graves or monuments on the shore. The pin is approximate."
+   ],
+   "s": "Thucydides via navalhistory.gr. Map pin approximate"
+  },
+  "veakeio": {
+   "t": "Veakeio open-air theatre and Prophet Elias hilltop",
+   "l": "minor stop",
+   "p": [
+    "Climb Prophet Elias hill in Kastella and come out onto the Veakeio, a stone-seated open-air theatre built into the hillside. From the top rows you look down over the harbour and out to the islands.",
+    "The theatre opened in 1969 with Verdi's Nabucco. The summer programme runs in the warm months; outside events the hill is usually open in daytime (unverified).",
+    "The same hill carries the church of Prophet Elias, covered in its own stop."
+   ],
+   "s": "Destination Piraeus; Athens Voice; Piraeus University"
+  },
+  "profilias": {
+   "t": "Prophet Elias church, Kastella",
+   "l": "minor stop",
+   "p": [
+    "At the top of Kastella hill stands the church of Prophet Elias, with the harbour below. It looks like a modern rebuild, which it is: the original was wrecked in the earthquake of 24 February 1981 and rebuilt afterwards.",
+    "The 1948 church was first dedicated to three saints. Film crews working on Le Casse (The Burglars, 1971) reportedly disturbed a service here; I could not confirm this beyond the register note.",
+    "Open for services; go outside service hours to see the interior. The view is the main reason to come."
+   ],
+   "s": "SlideShare (Churches of Piraeus); Destination Piraeus"
+  },
+  "zillervillas": {
+   "t": "Kastella Ziller villa quarter",
+   "l": "minor stop",
+   "p": [
+    "Walk the streets of Kastella, near the junction of Kanigos and Siraggiou, and look for the surviving mansion with palm trees in front. A little further on, along Akti Moutsopoulou, is the Ziller circular villa with frescoes said to be by Yannis Tsarouchis, in bad repair.",
+    "The quarter was laid out from 1877 for shipowners and merchants, many of them from Hydra and the islands, and Ernst Ziller drew several of the houses. It stands next to the Zea shipsheds, so a short walk joins the ancient and the nineteenth-century harbour.",
+    "Most of the houses are private or empty. The frescoes are an attribution, not proven. View from the pavement."
+   ],
+   "s": "VisitGreece; Athens Voice; Destination Piraeus"
+  },
+  "paraskevascave": {
+   "t": "Paraskevas cave, Votsalakia",
+   "l": "minor stop",
+   "p": [
+    "Walk down to the Votsalakia shore in Kastella and look for the fenced rock cave in the cliff by the water. You cannot go in; you look through the fence from the beach.",
+    "The cave was used for baths, then as a nightlife venue. Sophia Loren filmed scenes of Boy on a Dolphin (1957) in this area. The register and the sources place the film near here; the exact shot is not confirmed.",
+    "The pin is approximate and the address is Papanastasiou 11. The state of the fence may change, so check from the beach rather than the road."
+   ],
+   "s": "Athens Voice; Destination Piraeus"
+  },
+  "kastellaruins": {
+   "t": "Abandoned mansions on Papanastasiou",
+   "l": "minor stop",
+   "p": [
+    "On Papanastasiou Street look for a tall derelict mansion at no. 19, next to the Cavo Doro hotel. Behind a high wall nearby is the four-storey protected mansion that housed the Black Light club until the 1980s.",
+    "These are what remains of the mansion row of Kastella, left to decay while hotels and apartments went up around them. The contrast makes the point better than any plaque.",
+    "Both are private and unsafe; look from the pavement."
+   ],
+   "s": "Athens Voice"
+  },
+  "workers1923": {
+   "t": "1923 Piraeus general strike memorial",
+   "l": "plaque",
+   "p": [
+    "On the Pasalimani waterfront at the Bay of Zea, find the labour memorial set in front of an older one. It marks the spot where eleven workers were killed during the August 1923 strike.",
+    "The memorial was put up by the Piraeus Labour Centre. Piraeus was then a city of dockers and factory hands, many of them recent refugees, and strikes were common.",
+    "The register marks the exact position as probable; check for the plaque text when you arrive."
+   ],
+   "s": "Simon Fraser University union memory page"
+  },
+  "neosoikoi": {
+   "t": "Zea shipsheds (Neosoikoi)",
+   "l": "minor stop",
+   "p": [
+    "Between Thrasyvoulou, Siraggiou and Moutsopoulou streets, look for the excavated slots inside the city block. These are the ship sheds where Athenian triremes were hauled out of the water.",
+    "The harbours of ancient Piraeus held many such sheds. They were long ramps sloping to the sea, roofed so wooden hulls stayed dry. Zea is one of the best-known groups.",
+    "The site sits among apartments and the museum area, so it is easy to miss. Hours and access were not confirmed."
+   ],
+   "s": "Destination Piraeus"
+  },
+  "archmuseum": {
+   "t": "Archaeological Museum of Piraeus",
+   "l": "minor stop",
+   "p": [
+    "Look for the ruined seating of the Hellenistic Zea theatre beside the museum on Charilaou Trikoupi Street. It is an open ruin you can see from the pavement before you go in.",
+    "The museum building dates from 1966. Its best-known exhibits include bronze statues found in 1959 during building work in Piraeus (the Piraeus Athena and others), which I list from general knowledge, not from the register.",
+    "Check opening days before going; museums in Greece change hours with the season."
+   ],
+   "s": "Destination Piraeus"
+  },
+  "maritimemuseum": {
+   "t": "Hellenic Maritime Museum",
+   "l": "minor stop",
+   "p": [
+    "On the Zea Marina front, look in the museum grounds for a run of ancient wall. It is the line of the Themistoclean wall that circled Piraeus, and you can see it with the yachts behind.",
+    "The building dates from 1969 and holds models and objects of Greek sea history. I did not verify the collection details.",
+    "Check opening days before going."
+   ],
+   "s": "Destination Piraeus"
+  },
+  "lion": {
+   "t": "Lion of Piraeus (copy)",
+   "l": "minor stop",
+   "p": [
+    "Look for the marble lion near St Spyridon at the end of Akti Xaveriou. It is a copy. The original was carried off to Venice in 1687 by Francesco Morosini and now sits at the Arsenal gate.",
+    "The runic inscriptions on the original were carved by Scandinavian soldiers of the Varangian guard, reportedly in the 11th century. The harbour took Italian and Turkish names after the lion, such as Porto Leone and Aslan Liman.",
+    "One source places the lion in a restricted port zone, another by the church at the end of the road. I used the second; confirm from the street."
+   ],
+   "s": "Destination Piraeus; Piraeus University; OT.gr"
+  },
+  "eetioneia": {
+   "t": "Eetioneia Gate",
+   "l": "minor stop",
+   "p": [
+    "On the north side of the Kantharos harbour, look for two round stone towers with a passage between. They are the Eetioneia Gate, once the main entrance to ancient Piraeus from the harbour side.",
+    "The towers belong to the Themistoclean and Kononian wall circuit. They were damaged in the 1944 bombing. Lighting was installed in 2024 and restoration continues.",
+    "Funerary stelae from the cemetery beside the gate are mentioned by the register but I did not check where they are kept."
+   ],
+   "s": "Greek Herald; Pergamos UoA"
+  },
+  "stspyridon": {
+   "t": "St Spyridon church",
+   "l": "minor stop",
+   "p": [
+    "Look at the walls of St Spyridon at the harbour end of Akti Miaouli: arrow slits and openings for pouring hot oil on attackers show that this monastery was built as a fort. Excavated narthex ruins from 2016 are visible too.",
+    "The first municipal council of Piraeus met here in 1835. Opposite the church once stood the mansion of Andreas Miaoulis, demolished in 1972. A legend says a black-robed monk warned the builders of the mansion not to build; the register source does not say what followed.",
+    "Open as a church; check hours."
+   ],
+   "s": "Destination Piraeus; Travel.gr"
+  },
+  "holytrinity": {
+   "t": "Holy Trinity Cathedral and 1944 bombing walk",
+   "l": "minor stop",
+   "p": [
+    "Look at the wrought bronze outer doors of the Holy Trinity Cathedral on Ethnikis Antistaseos. They are the first thing worth stopping for before you go in.",
+    "The first cathedral, 1839-45, was destroyed in the Allied air raid of 11 January 1944. The present one was built in 1956-64 in Byzantine revival style.",
+    "The municipality's bombing-traces walk starts here and follows streets where bomb damage shaped the rebuilt city.",
+    "Open as a cathedral; dress and hours as for any Orthodox church."
+   ],
+   "s": "Parapolitika; Destination Piraeus; Travel.gr; Wikipedia"
+  },
+  "stnicholas": {
+   "t": "St Nicholas, Hydriot quarter",
+   "l": "minor stop",
+   "p": [
+    "On Plateia Melina Merkouri on Akti Poseidonos, look for the three Corinthian porches of St Nicholas. It is the largest church in Piraeus and stands over the harbour.",
+    "The 1879 building is the third on the site and is listed. The quarter around it was settled by Hydriots. On 6 December, the saint's day, there is a procession to the sea and ships sound their horns.",
+    "The saint is the patron of sailors, which explains the link to the port. Open for services."
+   ],
+   "s": "Travel.gr; Destination Piraeus"
+  },
+  "stpaul": {
+   "t": "Catholic Church of St Paul",
+   "l": "minor stop",
+   "p": [
+    "Near Kolokotroni Street, look for the plain neoclassical facade of the Catholic St Paul. It dates from the original 1838 design and survived later works in 1896 and 1971.",
+    "It is one of the four oldest churches of Piraeus. Eduard Schaubert drew the first plan of the new town.",
+    "Check Mass times before going."
+   ],
+   "s": "Travel.gr; GPSmyCity"
+  },
+  "troumba": {
+   "t": "Troumba, former red-light and rebetiko quarter",
+   "l": "minor stop",
+   "p": [
+    "Walk Filonos Street to find the Cine Olympik, the last adult cinema, then turn to the corner of 2as Merarchias and Notara where the Moulin Rouge cabaret stood. The quarter is small and the streets are still the narrow ones of the old red-light district.",
+    "The brothels were closed in 1968 by the junta-appointed mayor Skylitsis. The area was recreated in film studios for the films Lola and Kokkina Fanaria. The book by Sperantza Vrana is the usual source for local stories.",
+    "Some bars and venues keep a rebetiko link; opening hours vary, so ask locally."
+   ],
+   "s": "Destination Piraeus; Athens Voice; in.gr; This is Athens"
+  },
+  "beluga": {
+   "t": "Beluga bar over the Stoa foundations",
+   "l": "minor stop",
+   "p": [
+    "Go into Beluga on 2as Merarchias and look down: through a glass floor you see the foundations of an ancient stoa.",
+    "Piraeus was laid out on a grid by Hippodamus in the 5th century BC, and the agora and its stoas lay near this district. Exact identification of the building is not confirmed.",
+    "It is an all-day bar, so you can have coffee on top of it."
+   ],
+   "s": "LiFO"
+  },
+  "lemonadika": {
+   "t": "Lemonadika rebetiko quarter",
+   "l": "minor stop",
+   "p": [
+    "Walk to the old fruit-market area by Plateia Karaiskaki on Akti Poseidonos. There is little to see except the streets, and the point is the story.",
+    "Vamvakaris, Delias, Genitsaris and Papaioannou are named by the source as living here. The song \"Kato sta Lemonadika\" by Papazoglou is the quarter's song. The Batis cafe where the musicians met is gone.",
+    "Only the street grid and the memory remain; pair this stop with Troumba."
+   ],
+   "s": "Destination Piraeus"
+  },
+  "munlibrary": {
+   "t": "Central Municipal Library of Piraeus",
+   "l": "minor stop",
+   "p": [
+    "On El. Venizelou at Kolokotroni, look for the library entrance and ask about the archive of 16th-century prints, around 600 maps, manuscripts and early government gazettes.",
+    "It reopened on 2 April 2024 after an energy renovation and holds about 100,000 volumes. The reading rooms are open to anyone.",
+    "Hours differ between sources; the 2024 ones are used here."
+   ],
+   "s": "iefimerida; Parapolitika"
+  },
+  "laskaridis": {
+   "t": "Aikaterini Laskaridis Library",
+   "l": "minor stop",
+   "p": [
+    "At Praxitelous and Boumboulinas, find the three-storey neoclassical building of the Laskaridis Foundation library.",
+    "It is a private foundation holding a literary and historical archive. One source claims about 600,000 items, which I could not verify and which seems high.",
+    "Check opening hours and any access rules before going."
+   ],
+   "s": "Destination Piraeus; LiFO"
+  },
+  "metrodt": {
+   "t": "Dimotiko Theatro metro station finds",
+   "l": "minor stop",
+   "p": [
+    "In the station at Plateia Korai, look for the display of the Roman aqueduct tunnel and the replica cistern.",
+    "Excavation for the metro extension found wells 17-18 m deep and a headless wooden Hellenistic Hermes in one of them. The tunnel is described as Hadrianic and 55 m long.",
+    "Only a metro ticket is needed. The register marks this as probable."
+   ],
+   "s": "CNN Greece"
+  },
+  "cwgc": {
+   "t": "Piraeus Naval and Consular Cemetery (CWGC)",
+   "l": "minor stop",
+   "p": [
+    "Inside Anastasis cemetery look for the fenced plot of the Commonwealth War Graves Commission. It holds 23 WWI burials and a monument to ten men of HMS Exmouth and Duncan.",
+    "Several graves relate to the Allied-royalist clash of 1 December 1916, the Noemvriana, when French and British forces landed in Athens.",
+    "The cemetery itself made news in 2022 when 14 bodies were reported unburied for years. Respect the site; it is a working cemetery."
+   ],
+   "s": "CWGC; CNN Greece"
+  },
+  "drapblocks": {
+   "t": "Four 1930s refugee blocks, Drapetsona",
+   "l": "main stop",
+   "p": [
+    "In Drapetsona look for four brick apartment blocks with boarded windows and a red tag. They are third-generation refugee housing from the 1930s, the kind of public housing the state built for people from Asia Minor.",
+    "They have been closed since the 1999 earthquake. The mayor has proposed guesthouses and artist or student use, but nothing is confirmed.",
+    "The pin is approximate and the street is not known. Ask locally for the blocks before walking out."
+   ],
+   "s": "Vice Greece. Map pin approximate"
+  },
+  "agiosgeorgios": {
+   "t": "Agios Georgios power station, Keratsini",
+   "l": "main stop",
+   "p": [
+    "On the Keratsini coast look for the large brick hall and stacks of the old power station. It dates from 1926 and went into service in 1929, supplying the industrial area.",
+    "The Public Power Corporation plans a cultural and innovation cluster here, as at Faliro. No opening date is known to me.",
+    "Look from outside; the site is closed."
+   ],
+   "s": "in.gr"
+  }
+ },
+ "offmap": [],
+ "offguide": {}
+}

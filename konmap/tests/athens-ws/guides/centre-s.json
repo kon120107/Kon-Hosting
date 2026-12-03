@@ -1,0 +1,1424 @@
+{
+ "sights": [
+  {
+   "id": "agiossostis",
+   "name": "Agios Sostis, the church from Paris",
+   "main": false,
+   "opt": false,
+   "blurb": "An octagonal church with a pink and blue tiled dome on Syngrou Avenue, built for Greece's pavilion at the 1900 Paris Exposition and rebuilt here.",
+   "when": "Visible from the street; open irregularly.",
+   "nv": true,
+   "q": "Leof. Andrea Syngrou 145",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    4,
+    4
+   ],
+   "f": 3
+  },
+  {
+   "id": "firstcem-propylaia",
+   "name": "First Cemetery gate (Konstantinidis, 1939)",
+   "main": false,
+   "opt": false,
+   "blurb": "The 1939 monumental entrance of the First Cemetery, by Aris Konstantinidis with Ploumistos.",
+   "when": "Cemetery gate; cemetery hours not confirmed.",
+   "nv": true,
+   "q": "Anapafseos, Mets",
+   "days": null,
+   "k": "core",
+   "v": "A",
+   "ip": [
+    4,
+    4
+   ],
+   "f": 2
+  },
+  {
+   "id": "theodoraki-house",
+   "name": "Tile-covered house, Koukaki",
+   "main": false,
+   "opt": false,
+   "blurb": "A private house at Tsami Karatasou 62 covered in tiles, with an odd mailbox and a clock on the side.",
+   "when": "Always visible from the street.",
+   "nv": false,
+   "q": "Tsami Karatasou 62",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    3,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "firstcemetery",
+   "name": "First Cemetery of Athens",
+   "main": true,
+   "opt": false,
+   "blurb": "The 19th-century cemetery behind the Panathenaic Stadium: walk the central avenue past the sculpture, from Chalepas's Sleeping Girl to Schliemann's temple tomb.",
+   "when": "Open daily in daylight; hours not confirmed for 2026.",
+   "nv": true,
+   "q": "Anapafseos, Mets",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    5,
+    5
+   ],
+   "f": 4
+  },
+  {
+   "id": "firstcem-sleepinggirl",
+   "name": "\"Sleeping Girl\" by Chalepas (Afentaki tomb)",
+   "main": true,
+   "opt": false,
+   "blurb": "A marble girl lying as if asleep on the Afentaki tomb, the best known work in the cemetery; Chalepas's own grave is a few metres away.",
+   "when": "Open with the cemetery; hours not confirmed for 2026.",
+   "nv": true,
+   "q": "First Cemetery, central avenue",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    5,
+    4
+   ],
+   "f": 4
+  },
+  {
+   "id": "firstcem-schliemann",
+   "name": "Schliemann mausoleum",
+   "main": true,
+   "opt": false,
+   "blurb": "A small Doric temple on a podium, with relief friezes of the Iliad, the Odyssey and Tiryns.",
+   "when": "Open with the cemetery; hours not confirmed for 2026.",
+   "nv": true,
+   "q": "First Cemetery",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    4,
+    5
+   ],
+   "f": 4
+  },
+  {
+   "id": "firstcem-ossuary",
+   "name": "Ossuary of the First Cemetery",
+   "main": false,
+   "opt": false,
+   "blurb": "Where the cemetery keeps exhumed bones in hand-labelled boxes; they are washed in wine first.",
+   "when": "Open via the cemetery; hours not confirmed for 2026.",
+   "nv": true,
+   "q": "First Cemetery",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "emst-fix",
+   "name": "EMST in the former Fix brewery",
+   "main": true,
+   "opt": false,
+   "blurb": "The National Museum of Contemporary Art, in Takis Zenetos's 1957-61 Fix brewery.",
+   "when": "Museum hours not confirmed for 2026.",
+   "nv": true,
+   "q": "Kallirrois & Amvr. Frantzi",
+   "days": null,
+   "k": "core",
+   "v": "A",
+   "ip": [
+    5,
+    5
+   ],
+   "f": 3
+  },
+  {
+   "id": "xydis-house",
+   "name": "Xydis house by Aris Konstantinidis (1961)",
+   "main": true,
+   "opt": false,
+   "blurb": "A private house of 1961 by Konstantinidis for the art critic Alexandros Xydis, restored in 2023.",
+   "when": "Private; always visible from the street.",
+   "nv": false,
+   "q": "Archimidous & Kleitomachou, Mets",
+   "days": null,
+   "k": "core",
+   "v": "A",
+   "ip": [
+    5,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "filopappou-workers-block",
+   "name": "Workers' block on Perifereiakos Filopappou",
+   "main": false,
+   "opt": false,
+   "blurb": "A curved low-income apartment block with 55 flats and 8 shops, on a steep plot at the Petralona edge.",
+   "when": "Always visible from the street.",
+   "nv": false,
+   "q": "Perifereiakos Filopappou, Petralona edge",
+   "days": null,
+   "k": "core",
+   "v": "A",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "agiafotini-ilissos",
+   "name": "Agia Fotini and the Ilissos arched bridge",
+   "main": true,
+   "opt": false,
+   "blurb": "A Mets church with murals, beside the only preserved arched-bridge section over the buried Ilissos.",
+   "when": "Church hours not confirmed for 2026.",
+   "nv": true,
+   "q": "Ardittou 3, Mets",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    5,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "karantinos-70school",
+   "name": "70th Primary School (Karantinos, 1932)",
+   "main": true,
+   "opt": false,
+   "blurb": "A 1932 modernist school below the Acropolis, working today, with a 1970s annex.",
+   "when": "Working school; visible from the street.",
+   "nv": false,
+   "q": "Kallisperi at Karyatidon",
+   "days": null,
+   "k": "core",
+   "v": "A",
+   "ip": [
+    5,
+    4
+   ],
+   "f": 2
+  },
+  {
+   "id": "panathenaic-tunnel",
+   "name": "Panathenaic Stadium passage",
+   "main": true,
+   "opt": false,
+   "blurb": "A vaulted ancient tunnel under the east end of the stadium, called the Hole of Fate, with a display of Olympic torches.",
+   "when": "Ticketed with the stadium; hours not confirmed for 2026.",
+   "nv": true,
+   "q": "Vas. Konstantinou, Mets edge",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    5,
+    4
+   ],
+   "f": 5
+  },
+  {
+   "id": "acropolis-museum-dig",
+   "name": "Excavation under the Acropolis Museum",
+   "main": true,
+   "opt": false,
+   "blurb": "Under the museum, a glass floor looks onto a late-antique neighbourhood; a round 7th-century hall and a pool at the entrance.",
+   "when": "Part of the museum visit; ticket; hours not confirmed for 2026.",
+   "nv": true,
+   "q": "Dionysiou Areopagitou 15",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    4,
+    5
+   ],
+   "f": 5
+  },
+  {
+   "id": "koile",
+   "name": "Koile: ancient road with wagon ruts",
+   "main": true,
+   "opt": false,
+   "blurb": "A rock-cut ancient road on the west side of Filopappou hill, with wagon-wheel grooves, a water channel and house cuttings.",
+   "when": "Open air; free; always accessible, not confirmed for 2026.",
+   "nv": true,
+   "q": "Filopappou hill, west side",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    5,
+    4
+   ],
+   "f": 3
+  },
+  {
+   "id": "weiler",
+   "name": "Weiler Building and the Makrygianni barracks",
+   "main": false,
+   "opt": false,
+   "blurb": "An 1836 military hospital, later gendarmerie barracks, fought over by ELAS in December 1944; now the Acropolis Study Centre.",
+   "when": "Always visible from the street.",
+   "nv": false,
+   "q": "Makrygianni 2–4",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    4,
+    4
+   ],
+   "f": 3
+  },
+  {
+   "id": "socrates-prison",
+   "name": "\"Prison of Socrates\" (a myth)",
+   "main": false,
+   "opt": false,
+   "blurb": "Three rock-cut chambers behind bars, with square beam sockets in the facade, traditionally called Socrates' prison.",
+   "when": "Visible from the outside; the interior is closed.",
+   "nv": true,
+   "q": "Filopappou hill, Dionysiou Areopagitou side",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 3
+  },
+  {
+   "id": "pikionis-paths",
+   "name": "Pikionis paths on Filopappou and the Areopagus",
+   "main": true,
+   "opt": false,
+   "blurb": "A 1954-57 landscape of stone paths by Dimitris Pikionis, paved with reused fragments and a small stone pavilion.",
+   "when": "Open air; free; always accessible.",
+   "nv": false,
+   "q": "Filopappou, opposite the Acropolis",
+   "days": null,
+   "k": "core",
+   "v": "A",
+   "ip": [
+    5,
+    5
+   ],
+   "f": 3
+  },
+  {
+   "id": "hadrians-arch",
+   "name": "Hadrian's Arch and its two inscriptions",
+   "main": true,
+   "opt": false,
+   "blurb": "A Roman arch of Hadrian with two inscriptions: \"This is Athens, the ancient city of Theseus\" on one face, Hadrian's city on the other.",
+   "when": "Always visible from the street (Amalias).",
+   "nv": false,
+   "q": "Amalias 50",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    4,
+    4
+   ],
+   "f": 5
+  },
+  {
+   "id": "agdimitrios-loumbardiaris",
+   "name": "Agios Dimitrios Loumbardiaris",
+   "main": true,
+   "opt": false,
+   "blurb": "A white church on Filopappou restored by Pikionis in 1955, with a legend about a cannonball or lightning.",
+   "when": "Open at times; not confirmed for 2026.",
+   "nv": true,
+   "q": "Filopappou hill",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    5,
+    4
+   ],
+   "f": 3
+  },
+  {
+   "id": "palamas-house",
+   "name": "Palamas house (abandoned)",
+   "main": false,
+   "opt": false,
+   "blurb": "The run-down house at Periandrou 5 where the national poet Kostis Palamas lived from 1935 and died in 1943.",
+   "when": "Always visible from the street.",
+   "nv": false,
+   "q": "Periandrou 5, Plaka",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    4,
+    2
+   ],
+   "f": 2
+  },
+  {
+   "id": "tripodon32",
+   "name": "Tripodon 32, the Kadi's house (Kokovikos)",
+   "main": true,
+   "opt": false,
+   "blurb": "A fenced-off Ottoman house of about 1800, once the home of the last Ottoman judge, closed for excavation.",
+   "when": "Closed; fenced; visible from the street.",
+   "nv": true,
+   "q": "Tripodon 32, Plaka",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    5,
+    3
+   ],
+   "f": 3
+  },
+  {
+   "id": "zenetos-amalias34",
+   "name": "Zenetos apartment block, Amalias 34",
+   "main": false,
+   "opt": false,
+   "blurb": "A mid-1950s apartment block by Takis Zenetos on Amalias Avenue.",
+   "when": "Always visible from the street.",
+   "nv": false,
+   "q": "Amalias 34",
+   "days": null,
+   "k": "core",
+   "v": "A",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "sotira-kottaki",
+   "name": "Sotira Kottaki church",
+   "main": false,
+   "opt": false,
+   "blurb": "A church in Plaka where, per the register, Seferis married in 1941 and was buried from in 1971.",
+   "when": "Open at service times; not confirmed for 2026.",
+   "nv": true,
+   "q": "Kydathineon, Plaka",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "cineparis",
+   "name": "Cine Paris rooftop cinema",
+   "main": false,
+   "opt": false,
+   "blurb": "A rooftop summer cinema on Kydathineon with the screen facing the Acropolis.",
+   "when": "Open in summer; programme and hours not confirmed for 2026.",
+   "nv": true,
+   "q": "Kydathinaion 22, Plaka",
+   "days": null,
+   "k": "core",
+   "v": "C",
+   "ip": [
+    3,
+    3
+   ],
+   "f": 3
+  },
+  {
+   "id": "pnyx",
+   "name": "Pnyx speaker's platform",
+   "main": false,
+   "opt": false,
+   "blurb": "The rock-cut platform (bema) with steps where speakers addressed the Athenian assembly.",
+   "when": "Open air; free; not confirmed for 2026.",
+   "nv": true,
+   "q": "Pnyx hill",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 3
+  },
+  {
+   "id": "metamorfosi-sotiros",
+   "name": "Metamorfosi Sotiros (Sotirakis)",
+   "main": true,
+   "opt": false,
+   "blurb": "A small church whose side chapel is cut into the Acropolis rock; Androutsos's body was found here in 1825.",
+   "when": "Closed except on 6 August.",
+   "nv": true,
+   "q": "Theorias x Klepsydras",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    5,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "agiosgeorgios-vrachou",
+   "name": "Agios Georgios tou Vrachou",
+   "main": false,
+   "opt": false,
+   "blurb": "A small church on the Anafiotika path with a Holy Trinity fresco in which God is shown in person; also a Koukidis plaque (see myth note).",
+   "when": "Open sometimes; not confirmed for 2026.",
+   "nv": true,
+   "q": "Anafiotika path",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "amalias42-bullets",
+   "name": "Amalias 42 bullet holes",
+   "main": true,
+   "opt": false,
+   "blurb": "The facade of Amalias 42 still has bullet holes from the December 1944 fighting.",
+   "when": "Always visible from the street.",
+   "nv": false,
+   "q": "Amalias 42",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    5,
+    3
+   ],
+   "f": 3
+  },
+  {
+   "id": "anafiotika",
+   "name": "Anafiotika",
+   "main": true,
+   "opt": false,
+   "blurb": "A cluster of white Cycladic houses and narrow lanes on the Acropolis's northeast slope, built by masons from Anafi.",
+   "when": "Open all day; residential, so keep quiet.",
+   "nv": false,
+   "q": "NE slope of the Acropolis",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    4,
+    4
+   ],
+   "f": 4
+  },
+  {
+   "id": "koukidis-memorial",
+   "name": "Koukidis monument, Stratonos St",
+   "main": false,
+   "opt": false,
+   "blurb": "A small monument on the Acropolis's north slope to the evzone Konstantinos Koukidis; his flag story is a legend.",
+   "when": "Always visible from the street.",
+   "nv": false,
+   "q": "Stratonos St, Plaka",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    4,
+    2
+   ],
+   "f": 2
+  },
+  {
+   "id": "observatory",
+   "name": "National Observatory on the Hill of the Nymphs",
+   "main": true,
+   "opt": false,
+   "blurb": "The 1842 Hansen observatory, the first in Greece and the Balkans; find the Latin motto Servare Intaminatum on the wall and the Doridis refractor.",
+   "when": "Open on tours (including night tours); dates not confirmed for 2026.",
+   "nv": true,
+   "q": "Hill of the Nymphs, Thiseio",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    5,
+    4
+   ],
+   "f": 3
+  },
+  {
+   "id": "old-university",
+   "name": "Old University (Kleanthis house) and its history museum",
+   "main": true,
+   "opt": false,
+   "blurb": "The house in Plaka that was the first university and first gymnasium of modern Athens; now a museum with old medical and dental tools.",
+   "when": "Museum hours not confirmed for 2026.",
+   "nv": true,
+   "q": "Tholou 5, Plaka",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    5,
+    4
+   ],
+   "f": 3
+  },
+  {
+   "id": "moralis-reliefs",
+   "name": "Moralis engraved panels, Irodou Attikou 25-27",
+   "main": true,
+   "opt": false,
+   "blurb": "Two 2.8 m engraved Ioannina-marble panels by Yannis Moralis in the entrance of an apartment block of 1973.",
+   "when": "Visible in the lobby; private building, access not confirmed.",
+   "nv": true,
+   "q": "Irodou Attikou 25–27",
+   "days": null,
+   "k": "core",
+   "v": "A",
+   "ip": [
+    5,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "agiatriada-russian",
+   "name": "Agia Triada, the Russian church",
+   "main": true,
+   "opt": false,
+   "blurb": "The largest surviving Byzantine church in Athens, now the Russian Orthodox church; the register notes visitable catacombs on Sundays by arrangement.",
+   "when": "Open; catacombs by arrangement; not confirmed for 2026.",
+   "nv": true,
+   "q": "Filellinon / Souri 1",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    5,
+    4
+   ],
+   "f": 3
+  },
+  {
+   "id": "agioiapostoloi-solaki",
+   "name": "Agioi Apostoloi Solaki",
+   "main": false,
+   "opt": false,
+   "blurb": "A 10th-century church in the southeast corner of the Ancient Agora with Kufic-script brick decoration.",
+   "when": "Open with the Ancient Agora ticket; not confirmed for 2026.",
+   "nv": true,
+   "q": "SE corner of the Ancient Agora",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    4,
+    4
+   ],
+   "f": 3
+  },
+  {
+   "id": "zenetos-irodou17",
+   "name": "Zenetos block, Irodou Attikou 17 (c. 1960)",
+   "main": true,
+   "opt": false,
+   "blurb": "An apartment block of about 1960 by Takis Zenetos with open plans and movable partitions.",
+   "when": "Always visible from the street.",
+   "nv": false,
+   "q": "Irodou Attikou 17",
+   "days": null,
+   "k": "core",
+   "v": "A",
+   "ip": [
+    5,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "towerofwinds",
+   "name": "Tower of the Winds",
+   "main": true,
+   "opt": false,
+   "blurb": "An octagonal marble tower with the eight wind gods carved on its faces and sundial lines beneath them.",
+   "when": "Ticket (Roman Agora); the faces can be seen from the street; hours not confirmed for 2026.",
+   "nv": true,
+   "q": "Roman Agora, Plaka",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    4,
+    4
+   ],
+   "f": 5
+  },
+  {
+   "id": "hammam-abid",
+   "name": "Bath of the Winds (Abid Efendi hammam)",
+   "main": false,
+   "opt": false,
+   "blurb": "The only surviving Ottoman bath in Athens, with domes visible from Kyrristou.",
+   "when": "Museum; hours not confirmed for 2026.",
+   "nv": true,
+   "q": "Kyrristou 8, Plaka",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    4,
+    4
+   ],
+   "f": 3
+  },
+  {
+   "id": "benizelos",
+   "name": "Benizelos Mansion",
+   "main": false,
+   "opt": false,
+   "blurb": "The oldest surviving house in Athens, from the 16th century.",
+   "when": "Museum; hours not confirmed for 2026.",
+   "nv": true,
+   "q": "Adrianou 96",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    3,
+    4
+   ],
+   "f": 3
+  },
+  {
+   "id": "nhrf-doxiadis",
+   "name": "National Hellenic Research Foundation (Doxiadis)",
+   "main": false,
+   "opt": false,
+   "blurb": "A modernist research institute of 1965-68 by Doxiadis Associates on Vasileos Konstantinou.",
+   "when": "Working institute; visible from the street.",
+   "nv": false,
+   "q": "Vas. Konstantinou 48",
+   "days": null,
+   "k": "core",
+   "v": "A",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "vespasianae",
+   "name": "Vespasianae, the Roman public latrines",
+   "main": true,
+   "opt": false,
+   "blurb": "The remains of a multi-seat Roman public latrine, seen over the fence near the Tower of the Winds.",
+   "when": "Seen over the fence; not confirmed for 2026.",
+   "nv": true,
+   "q": "NE of the Roman Agora, by the Tower of the Winds",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    5,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "fethiye-mosque",
+   "name": "Fethiye Mosque",
+   "main": false,
+   "opt": false,
+   "blurb": "The oldest surviving mosque in Athens, in the Roman Agora, later used as a church, barracks, granary and store.",
+   "when": "Visible within the Roman Agora site; hours not confirmed for 2026.",
+   "nv": true,
+   "q": "Roman Agora, Plaka",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    4,
+    4
+   ],
+   "f": 3
+  },
+  {
+   "id": "littlemetropolis",
+   "name": "Little Metropolis (Panagia Gorgoepikoos)",
+   "main": true,
+   "opt": false,
+   "blurb": "A tiny Byzantine church whose walls carry a frieze of about 90 reused ancient panels, including an Attic calendar.",
+   "when": "Open at church hours; not confirmed for 2026.",
+   "nv": true,
+   "q": "Mitropoleos Sq 8",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    5,
+    4
+   ],
+   "f": 4
+  },
+  {
+   "id": "syntagma-metro-finds",
+   "name": "Syntagma metro: Eridanos section and aqueduct pipes",
+   "main": false,
+   "opt": false,
+   "blurb": "Inside the station you can see a riverbed section of the Eridanos and a tunnel of ancient terracotta aqueduct pipes.",
+   "when": "Open with the station; free in the public hall; not confirmed for 2026.",
+   "nv": true,
+   "q": "Syntagma metro station",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 3
+  },
+  {
+   "id": "unknown-soldier",
+   "name": "Tomb of the Unknown Soldier (Lazaridis, 1932)",
+   "main": true,
+   "opt": false,
+   "blurb": "The memorial below Parliament, designed in 1932 by Emmanuel Lazaridis, who also built Patision 70; evzone guards stand at it.",
+   "when": "Always visible; changing of the guard times not confirmed for 2026.",
+   "nv": true,
+   "q": "Syntagma, below Parliament",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    4,
+    4
+   ],
+   "f": 5
+  },
+  {
+   "id": "conservatory-despotopoulos",
+   "name": "Athens Conservatory (Despotopoulos)",
+   "main": true,
+   "opt": false,
+   "blurb": "An exposed-concrete music school conceived in 1959 and built in 1969-76 by Ioannis Despotopoulos.",
+   "when": "Working school; visible from the street.",
+   "nv": false,
+   "q": "Rigillis & Vas. Sofias",
+   "days": null,
+   "k": "core",
+   "v": "A",
+   "ip": [
+    5,
+    4
+   ],
+   "f": 3
+  },
+  {
+   "id": "tzistarakis",
+   "name": "Tzistarakis Mosque",
+   "main": true,
+   "opt": false,
+   "blurb": "An Ottoman mosque on Monastiraki Square, said to be built with a column taken from the Temple of Olympian Zeus.",
+   "when": "Museum; visible from the square; hours not confirmed for 2026.",
+   "nv": true,
+   "q": "Monastiraki Sq",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    4,
+    4
+   ],
+   "f": 4
+  },
+  {
+   "id": "agiadynami",
+   "name": "Agia Dynami under the Ministry of Education",
+   "main": true,
+   "opt": false,
+   "blurb": "A tiny chapel under a 1950s ministry block, with a section of the Themistoclean wall (Diochares gate) beside it.",
+   "when": "Open; hours not confirmed for 2026.",
+   "nv": true,
+   "q": "Mitropoleos x Pentelis",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    5,
+    3
+   ],
+   "f": 3
+  },
+  {
+   "id": "hadrians-library-church",
+   "name": "Megali Panagia inside Hadrian's Library",
+   "main": true,
+   "opt": false,
+   "blurb": "The ruin of a 5th-century church with four apses, the oldest known church in Athens, inside Hadrian's Library.",
+   "when": "Part of the Hadrian's Library site; ticket; hours not confirmed for 2026.",
+   "nv": true,
+   "q": "Areos 3, Monastiraki",
+   "days": null,
+   "k": "core",
+   "v": "B",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 4
+  }
+ ],
+ "guide": {
+  "agiossostis": {
+   "t": "Agios Sostis, the church from Paris",
+   "l": "minor stop",
+   "p": [
+    "On the traffic-heavy Syngrou Avenue you see an octagonal church with a pink and blue tiled dome. It looks like a pavilion, not a parish church, and that is what it was. Walk around it: the outline and the colours are unlike any other church on the road.",
+    "It was built for the Greek pavilion at the 1900 Paris Exposition. About 150 tonnes of it were shipped to Athens and rebuilt on this site (Atlas Obscura, via the register). Who designed it and exactly when it was re-erected I could not check.",
+    "The register also links the spot to King George I, who is said to have shielded Princess Maria from rifle fire here. I believe this is the 1898 attempt on the king's life, but that date is my own memory and is unverified.",
+    "It is open only now and then. Plan on seeing it from the pavement, and treat the inside as luck."
+   ],
+   "s": "Atlas Obscura (via register). Map pin approximate"
+  },
+  "firstcem-propylaia": {
+   "t": "First Cemetery gate (Konstantinidis, 1939)",
+   "l": "minor stop",
+   "p": [
+    "The entrance of the First Cemetery, off Anapafseos in Mets, is a monumental gateway from 1939. It is worth a look before you go in, if you like Konstantinidis, who is better known for bare concrete and stone houses.",
+    "The register credits Aris Konstantinidis, working with Ploumistos, and dates it to 1939 (Lifo). I did not find a second source and could not check what Ploumistos did.",
+    "Anyone can see the gate from the street. The cemetery inside is open daily in daylight (hours not confirmed for 2026)."
+   ],
+   "s": "Lifo.gr (via register). Map pin approximate"
+  },
+  "theodoraki-house": {
+   "t": "Tile-covered house, Koukaki",
+   "l": "minor stop",
+   "p": [
+    "In Koukaki, at Tsami Karatasou 62, one house is covered in tiles. Look for the unusual mailbox and the clock on the side wall.",
+    "Lifo lists it as the eccentric house of Margarita Theodoraki. I found no date, builder or story beyond that, so I can't say why it was built this way.",
+    "It is a private home. Look from the pavement and leave it at that."
+   ],
+   "s": "Lifo.gr (via register). Map pin approximate"
+  },
+  "firstcemetery": {
+   "t": "First Cemetery of Athens",
+   "l": "main stop",
+   "p": [
+    "Behind the Panathenaic Stadium, off Anapafseos, is a cemetery that works as an open-air sculpture museum. Walk the central avenue. The family tombs on either side are small temples, mourning figures and angels in marble, and two of the best known are on this walk: Chalepas's Sleeping Girl and Schliemann's mausoleum.",
+    "The sources in the register describe it as a 19th-century sculpture museum, with the tombs of sculptors, politicians and writers. I believe it opened in 1837, but that date is from memory. The famous names buried here are well documented; I have not listed them from the sources.",
+    "Other things to find: Konstantinidis's 1939 gate, the ossuary, and the hand-made wreath stalls at the entrance. See the separate stops.",
+    "Go in daylight, wear flat shoes (the paths slope), and note that it is a working cemetery. Funerals take priority; keep clear of them and photograph with care."
+   ],
+   "s": "Athens Voice; Lifo.gr; This Is Athens; in.gr (via register). Map pin approximate"
+  },
+  "firstcem-sleepinggirl": {
+   "t": "\"Sleeping Girl\" by Chalepas (Afentaki tomb)",
+   "l": "main stop",
+   "p": [
+    "On the central avenue lies a marble girl, stretched out on a bed with one arm under her head, as if asleep. This is the Kimomeni (Sleeping Girl) by the sculptor Yannis Chalepas, on the Afentaki family tomb. Stand a few steps back to see the whole figure, then come close and look at the face and the folds of the dress.",
+    "It dates from about 1880 (register). It has been damaged more than once: acid was thrown at it in the 1930s, and it was later spray-painted. These details come from the register's Lifo and Athens Voice sources, which I could not re-open.",
+    "Chalepas himself died on 15 September 1938 and lies a few metres away. The register says the angel on his grave was made by his students. Walk over and compare the two.",
+    "Open as part of the cemetery. It is outdoors, so the marble is often dirty after rain or dust."
+   ],
+   "s": "Lifo.gr; Athens Voice; Atlas Obscura (via register). Map pin approximate"
+  },
+  "firstcem-schliemann": {
+   "t": "Schliemann mausoleum",
+   "l": "main stop",
+   "p": [
+    "A small Doric temple on a stepped podium stands on the central avenue. It is the tomb of Heinrich Schliemann, the excavator of Troy and Mycenae. Look at the frieze and the reliefs on the walls: they show scenes from the Iliad, the Odyssey and the dig at Tiryns.",
+    "The architect was Ernst Ziller, in 1892, and the reliefs are by G. Xenakis. The register adds that the proportions follow the Temple of Athena Nike on the Acropolis (Austria-Forum, Lifo).",
+    "Schliemann was a German businessman who made his money before turning to archaeology. He is the reason a house on Panepistimiou is called the Iliou Melathron. The last two points are from my own memory, unverified.",
+    "It is outdoors and free once you are in the cemetery."
+   ],
+   "s": "Austria-Forum; Lifo.gr (via register). Map pin approximate"
+  },
+  "firstcem-ossuary": {
+   "t": "Ossuary of the First Cemetery",
+   "l": "minor stop",
+   "p": [
+    "At the ossuary you can see the other end of a Greek burial: shelves of small boxes with hand-written names. In the Orthodox tradition the grave is reopened after about three years, and the bones are washed with wine and boxed (Churches in Greece blog, via register).",
+    "One visitor reported boxes spilled on the stairs. It is not a tidy place, and the register does not say if that is still true.",
+    "This is not a display. Do not photograph the labels, and don't go if you'd rather not. It is part of how the whole cemetery works: space is short, and plots are rented."
+   ],
+   "s": "Churches in Greece blog (via register). Map pin approximate"
+  },
+  "emst-fix": {
+   "t": "EMST in the former Fix brewery",
+   "l": "main stop",
+   "p": [
+    "The EMST sits in the old Fix brewery at Kallirrois and Amvr. Frantzi. Look at the building before the art: it is a long, plain volume, deliberately industrial, with a strong grid. The brewery was designed by Takis Zenetos and built in 1957-61 (Lifo, via register).",
+    "Zenetos is the Athenian architect best known for his visions of mobile, flexible housing. This is one of his real, built works, and it shows his engineering mind.",
+    "The Fix brand was a well known Athens beer; the brewery later stood empty before it was converted into the museum. The conversion and the dates of closing are from memory and not checked.",
+    "It is an open museum. Hours and prices were not re-checked, so look them up the day before."
+   ],
+   "s": "Lifo.gr (via register). Map pin approximate"
+  },
+  "xydis-house": {
+   "t": "Xydis house by Aris Konstantinidis (1961)",
+   "l": "main stop",
+   "p": [
+    "At Archimidous and Kleitomachou in Mets stands a house by Aris Konstantinidis, from 1961. From the street you can read the architect's way of working: plain surfaces, little decoration, concrete and stone.",
+    "It was built for the art critic Alexandros Xydis. Katerina Daskalaki restored it in 2023 (Bonflaneur, Athens Voice, via register).",
+    "It is a private house and cannot be visited. Combine it with the First Cemetery gate, 400 m away, also by Konstantinidis."
+   ],
+   "s": "Bonflaneur; Athens Voice (via register). Map pin approximate"
+  },
+  "filopappou-workers-block": {
+   "t": "Workers' block on Perifereiakos Filopappou",
+   "l": "minor stop",
+   "p": [
+    "On the ring road around Filopappou, at the Petralona end, there is a curved apartment block built into a steep slope. Look at how the curve follows the hill and how the shops sit at street level.",
+    "It was low-income housing: 55 flats and 8 shops (Lifo, via register). The register labels the identification PROBABLE and gives the name Vasilikioti, which I could not tie to the architect or the date.",
+    "It is lived in. See it from the road."
+   ],
+   "s": "Lifo.gr (via register); label PROBABLE. Map pin approximate"
+  },
+  "agiafotini-ilissos": {
+   "t": "Agia Fotini and the Ilissos arched bridge",
+   "l": "main stop",
+   "p": [
+    "At Ardittou 3, in Mets, look for two things: the church of Agia Fotini, with painted interior, and next to it a stone arch of a bridge. The arch is the only preserved arched-bridge section over the Ilissos, the river that now runs under the streets (register).",
+    "The Ilissos was a real river in ancient Athens. It was covered over in the 20th century, and the city has few traces of it above ground. Here you can stand beside one and picture the water. The date of the bridge I could not find.",
+    "The register gives no source for this stop, so treat the details as unverified. Check at the site what part of the bridge is accessible, and what the church hours are."
+   ],
+   "s": "Register only; no source cited. Map pin approximate"
+  },
+  "karantinos-70school": {
+   "t": "70th Primary School (Karantinos, 1932)",
+   "l": "main stop",
+   "p": [
+    "At Kallisperi and Karyatidon, in the shadow of the Acropolis, sits a white modernist school from 1932. Look at the clean cubes, the long strips of windows and the flat roofs. It is surprising so close to the rock.",
+    "The architect was Patroklos Karantinos. He designed 50 of the 134 school buildings in the 1938 book on Greek schools (efsyn, archetype.gr, via register). These schools were a state programme and a breakthrough for modernism in Greece.",
+    "A 1970s annex was added. It is a working school, so photograph from the street and not when children are around."
+   ],
+   "s": "efsyn; archetype.gr (via register). Map pin approximate"
+  },
+  "panathenaic-tunnel": {
+   "t": "Panathenaic Stadium passage",
+   "l": "main stop",
+   "p": [
+    "Under the curved east end of the Panathenaic Stadium there is a long vaulted passage, cool and dark after the sun on the marble seats. Follow it to the end, to the opening known as the Hole of Fate, and look for the display of Olympic torches along the way (Atlas Obscura, via register).",
+    "The stadium was rebuilt in marble for the first modern Olympics in 1896, on the site of the ancient stadium. The passage belongs to the ancient part: athletes, and in Roman times possibly animals, came through it. The Roman use and the 1896 date are from my memory and not checked.",
+    "It is the stadium's most overlooked corner, and that is the reason to come. You need a stadium ticket and most visitors stay in the seats.",
+    "Prices and opening times were not re-checked for 2026."
+   ],
+   "s": "Atlas Obscura (via register). Map pin approximate"
+  },
+  "acropolis-museum-dig": {
+   "t": "Excavation under the Acropolis Museum",
+   "l": "main stop",
+   "p": [
+    "Under the entrance floor of the Acropolis Museum, at Dionysiou Areopagitou 15, you look down through glass onto a whole excavated quarter of the late-antique city. Streets, houses and workshops are visible, and the museum is built on stilts above them.",
+    "The register notes a round hall from the 7th century with a pool at the entrance, and a burnt offering from the 3rd century buried in the slopes gallery. These come from a World History Encyclopedia article and I could not re-read it. Check the names of the rooms on site.",
+    "The excavation is the reason the museum took years to build: the plot was full of ancient remains. The discovery changed the design, which I know from general reading and not from the sources here.",
+    "You need a museum ticket. Look down first, then go up."
+   ],
+   "s": "World History Encyclopedia (via register). Map pin approximate"
+  },
+  "koile": {
+   "t": "Koile: ancient road with wagon ruts",
+   "l": "main stop",
+   "p": [
+    "On the west slope of Filopappou hill the rock itself has been cut into a road. Look down at the surface for two parallel grooves: the wheel ruts of ancient wagons. Beside the road are the cut marks of houses and a water channel.",
+    "This was the deme of Koile in ancient Athens. The register says graves were later cut over the house walls, which tells you the area changed use over time (World History Encyclopedia, via register).",
+    "There is no ticket and no staff. The path is rocky and uneven, and it is best in daylight. The hill is also the Pikionis path area, so join this with that stop."
+   ],
+   "s": "World History Encyclopedia (via register). Map pin approximate"
+  },
+  "weiler": {
+   "t": "Weiler Building and the Makrygianni barracks",
+   "l": "minor stop",
+   "p": [
+    "On Makrygianni 2-4, right by the Acropolis Museum, stands a heavy neoclassical building. It looks like an ordinary public building. It was one of the places where the Dekemvriana, the December 1944 fighting in Athens, was decided.",
+    "It began in 1836 as a military hospital (the Weiler Building) and later became a gendarmerie barracks. ELAS fought two battles for it in December 1944 (Lifo, Protothema, Athens Voice, City Festival; via register). Today it houses the Acropolis Study Centre.",
+    "The Dekemvriana was a civil conflict between the left-wing ELAS and government and British forces, just after the German withdrawal. It is a sensitive subject in Greece and is told in different ways; the register's sources agree on the two battles but I have not compared them.",
+    "You can see it only from outside. There is no plaque I could confirm."
+   ],
+   "s": "Lifo.gr; Protothema; Athens Voice; City Festival (via register). Map pin approximate"
+  },
+  "socrates-prison": {
+   "t": "\"Prison of Socrates\" (a myth)",
+   "l": "minor stop",
+   "p": [
+    "On the Filopappou side of Dionysiou Areopagitou, three chambers are cut into the rock behind bars. Look at the facade above them for square sockets: they held the beams of a building that once stood against the rock.",
+    "Guides call them the Prison of Socrates. That is a myth, and the register marks it so. The name is a tradition and not a finding (Lifo, World History Encyclopedia, via register). As far as I know, the state prison of ancient Athens was found elsewhere, near the Agora, but that is my memory and unverified.",
+    "Use it as it was used later: in the Second World War the chambers were reportedly used to hide antiquities (register).",
+    "You see it from outside only, along the public path."
+   ],
+   "s": "Lifo.gr (en); World History Encyclopedia (via register). Map pin approximate"
+  },
+  "pikionis-paths": {
+   "t": "Pikionis paths on Filopappou and the Areopagus",
+   "l": "main stop",
+   "p": [
+    "Walk the paved path that climbs from Dionysiou Areopagitou toward Filopappou and look down at your feet. The paving is made of irregular stones, old marble pieces, brick and column drums set together like a mosaic. At the top is a small stone pavilion.",
+    "This is the landscape work of the architect Dimitris Pikionis, done in 1954-57 (register). He rejected the idea of a clean modern layout and used spolia, the reused fragments of the city, to tie the new path to the old hill.",
+    "He also restored the church of Agios Dimitrios Loumbardiaris on the same hill, which is a separate stop. The path is free and open all day; it is uneven, so wear shoes with grip."
+   ],
+   "s": "Real Greek Experiences (via register). Map pin approximate"
+  },
+  "hadrians-arch": {
+   "t": "Hadrian's Arch and its two inscriptions",
+   "l": "main stop",
+   "p": [
+    "The marble arch stands on Amalias, with the Temple of Olympian Zeus behind it. Stand under it and read both faces. The face toward the Acropolis says, in Greek, that this is Athens, the ancient city of Theseus. The face toward the Olympieion says that this is the city of Hadrian, not of Theseus.",
+    "The arch marked the boundary between the old city and the new Roman quarter built by Hadrian. The date is about 131 or 132 AD, from memory. In 1778 it became the Princess Gate of the Haseki wall that the Ottomans built around Athens (register).",
+    "There is also a modern memory here. In 1971, at the funeral of the poet George Seferis, the crowd stopped at this arch and sang a banned song by Mikis Theodorakis set to Seferis's poems (Lifo, via register). It was an open act against the junta.",
+    "It is always open and free, on a busy road. Cross at the lights. The inscriptions are weathered, so read them in a low sun."
+   ],
+   "s": "Lifo.gr (via register). Map pin approximate"
+  },
+  "agdimitrios-loumbardiaris": {
+   "t": "Agios Dimitrios Loumbardiaris",
+   "l": "main stop",
+   "p": [
+    "Halfway up the Filopappou hill you reach a small white church among the pines. The name Loumbardiaris means the gunner, and a story goes with it. The register says the legend dates the event to 1648. It involves a cannonball or lightning striking the church, but I could not check the details, and the date as I know it differs, so treat it as a legend.",
+    "The church was restored in 1955, together with Pikionis's paths (Greek City Times, via register). Look at the stonework and at how the path leads straight to the door: the church is part of the design.",
+    "The church is a working one and opens mostly on feast days; hours were not confirmed. The feast of Agios Dimitrios is 26 October."
+   ],
+   "s": "Greek City Times (via register). Map pin approximate"
+  },
+  "palamas-house": {
+   "t": "Palamas house (abandoned)",
+   "l": "minor stop",
+   "p": [
+    "At Periandrou 5 in Plaka stands a worn, dilapidated house. Look at the shutters and the facade: it has been left for years. The poet Kostis Palamas lived here from 1935 until his death in 1943 (CNN Greece, via register).",
+    "Palamas was the leading Greek poet of his generation and wrote the words of the Olympic Hymn. His funeral during the German occupation became a public act of defiance: the poet Angelos Sikelianos spoke and the crowd sang the national anthem. That is from my memory, unverified.",
+    "It is closed and private. See it from the street."
+   ],
+   "s": "CNN Greece (via register). Map pin approximate"
+  },
+  "tripodon32": {
+   "t": "Tripodon 32, the Kadi's house (Kokovikos)",
+   "l": "main stop",
+   "p": [
+    "On Tripodon, in Plaka, a house stands behind a fence. It is an Ottoman house of about 1800, closed for excavation. Look at the upper floor, which overhangs the street, and at the plaster, which is partly gone.",
+    "It was the home of the last Ottoman judge (kadi) of Athens and was listed as a monument in 1995 (Ta Nea, Lifo, via register). It is also known as the Kokovikos house.",
+    "It has a film connection. The register names it as the house in the 1965 Greek comedy \"I de gyni na fovatai ton andra\", and a Ta Nea article calls it Aliki's villa. The star was Aliki Vougiouklaki, from my memory.",
+    "You cannot go in. The register says it is closed for excavation, and I did not find a re-opening date."
+   ],
+   "s": "Ta Nea; Lifo.gr (via register). Map pin approximate"
+  },
+  "zenetos-amalias34": {
+   "t": "Zenetos apartment block, Amalias 34",
+   "l": "minor stop",
+   "p": [
+    "At Amalias 34, on the avenue by the National Garden, look for an apartment block from the mid-1950s by Takis Zenetos. It sits among older neoclassical buildings and later blocks.",
+    "The register labels this identification PROBABLE, from an efsyn article about Zenetos, and I found nothing more. I cannot describe the facade with confidence, so check the architect's name against a plaque or a catalogue.",
+    "See it from the street. It is a private building."
+   ],
+   "s": "efsyn (via register); label PROBABLE. Map pin approximate"
+  },
+  "sotira-kottaki": {
+   "t": "Sotira Kottaki church",
+   "l": "minor stop",
+   "p": [
+    "On Kydathineon in Plaka you find the church of Sotira Kottaki. The detail to know: the poet George Seferis married here in 1941, and his funeral service was held here in 1971 (register).",
+    "The register describes it as a Russian church, 1827-55. I am doubtful of that, because the Russian church of Athens is normally Agia Triada (Sotira Lykodimou), which is another stop on this list. Treat the building date and the Russian label as unverified.",
+    "The register gives no source for this stop. Seferis won the 1963 Nobel Prize (my memory); his funeral crowd also stopped at Hadrian's Arch, see that stop.",
+    "Open for services; hours were not checked."
+   ],
+   "s": "Register only; no source cited. Map pin approximate"
+  },
+  "cineparis": {
+   "t": "Cine Paris rooftop cinema",
+   "l": "minor stop",
+   "p": [
+    "Go up to the roof at Kydathineon 22 and sit with the Acropolis behind you, or beside you, depending on the seats. This is an open-air cinema, in Plaka, which shows films at night in summer.",
+    "The register calls it a historic rooftop cinema (Real Greek Experiences). I believe it dates from the early 20th century, and it is one of the older cinemas still running, but that is my memory.",
+    "Check the programme before you go. Films are shown in the original language with Greek subtitles, which I also take from general knowledge."
+   ],
+   "s": "Real Greek Experiences (via register). Map pin approximate"
+  },
+  "pnyx": {
+   "t": "Pnyx speaker's platform",
+   "l": "minor stop",
+   "p": [
+    "On the Pnyx hill, west of the Acropolis, you stand in a wide slope of rock facing a cut platform with steps. This is the bema, the speaker's platform of the ancient assembly (World History Encyclopedia, via register).",
+    "From about the 5th century BC the citizens of Athens met here to vote on laws and wars. Speakers like Pericles and Demosthenes used it, per general knowledge. Stand on the platform and look back at the slope: thousands of people could sit there.",
+    "It is open air and free. In the evening there is a good view of the Acropolis."
+   ],
+   "s": "World History Encyclopedia (via register). Map pin approximate"
+  },
+  "metamorfosi-sotiros": {
+   "t": "Metamorfosi Sotiros (Sotirakis)",
+   "l": "main stop",
+   "p": [
+    "On the corner of Theorias and Klepsydras, below the Acropolis rock, a small church has a side chapel cut directly into the rock face. Look for the chapel: you can see where the building meets the stone.",
+    "The register says the body of the fighter Odysseas Androutsos was found here in 1825. He died in the Acropolis during the Greek War of Independence. The details of how he died are disputed; I have not checked the sources.",
+    "The church is closed except on 6 August, the feast of the Transfiguration. See it from outside the rest of the year."
+   ],
+   "s": "Register only; no source cited. Map pin approximate"
+  },
+  "agiosgeorgios-vrachou": {
+   "t": "Agios Georgios tou Vrachou",
+   "l": "minor stop",
+   "p": [
+    "On the path through Anafiotika, a small church sits against the rock. If it is open, look for the fresco of the Holy Trinity: the Father is painted as a person, which is unusual in Orthodox churches (register).",
+    "The register also mentions a plaque for Konstantinos Koukidis here. The story that he fell from the Acropolis with a flag in 1941 is treated as legend in the register. See the Koukidis monument stop for that.",
+    "It is open only sometimes. Do not count on getting in."
+   ],
+   "s": "Register only; no source cited. Map pin approximate"
+  },
+  "amalias42-bullets": {
+   "t": "Amalias 42 bullet holes",
+   "l": "main stop",
+   "p": [
+    "Look at the facade of Amalias 42 at about eye level and above. The small round pits in the stone are bullet holes from the Dekemvriana, the fighting in Athens in December 1944.",
+    "Atlas Obscura lists the building for these marks (register). I could not re-read the entry. Which side fired is not given in the register.",
+    "The scars survive because nobody repaired the facade. Compare them with the Weiler Building stop, a few hundred metres away, where the same fighting took place."
+   ],
+   "s": "Atlas Obscura (via register). Map pin approximate"
+  },
+  "anafiotika": {
+   "t": "Anafiotika",
+   "l": "main stop",
+   "p": [
+    "Under the north-east side of the Acropolis rock, narrow lanes lead between whitewashed cube houses with blue doors and flowers. It looks like a Cycladic island village put in the middle of Athens.",
+    "It was built in the 19th century by masons from the island of Anafi who came to work on the new city (register). They built the houses quickly, in the style of home, on the slope.",
+    "People still live here. Keep your voice down, stay on the paths and do not photograph into windows.",
+    "Combine it with the small churches nearby, Agios Georgios tou Vrachou and the Metamorfosi."
+   ],
+   "s": "Real Greek Experiences (via register). Map pin approximate"
+  },
+  "koukidis-memorial": {
+   "t": "Koukidis monument, Stratonos St",
+   "l": "minor stop",
+   "p": [
+    "On Stratonos Street, on the north slope of the Acropolis, a small monument remembers Konstantinos Koukidis. He was an evzone, a guard of the Greek army, who is said to have wrapped himself in the flag and jumped from the rock in 1941 rather than surrender it to the Germans (Lifo, via register).",
+    "Be careful with the story. The register marks it as a legend, and Greek historians have questioned the details; I have not checked which parts are solid. The monument is real, the exact event is not settled."
+   ],
+   "s": "Lifo.gr (via register); label PROBABLE. Map pin approximate"
+  },
+  "observatory": {
+   "t": "National Observatory on the Hill of the Nymphs",
+   "l": "main stop",
+   "p": [
+    "On the Hill of the Nymphs, above Thiseio, a small neoclassical building stands among trees. Find the Latin inscription on the wall: Servare Intaminatum, meaning to keep it unspoiled. Inside are the old telescopes, among them the Doridis refractor.",
+    "The observatory opened in 1842, designed by the Danish architect Theophil Hansen, and was the first in Greece and in the Balkans (Real Greek Experiences, Athens Voice, via register). I believe the money came from the banker Georgios Sinas, from memory.",
+    "It is visited on organised tours, including night tours with a view of the sky. Book ahead and check the dates; I could not confirm the 2026 programme.",
+    "The hill itself is open and free, with a quiet view of the Acropolis."
+   ],
+   "s": "Real Greek Experiences; Athens Voice (via register). Map pin approximate"
+  },
+  "old-university": {
+   "t": "Old University (Kleanthis house) and its history museum",
+   "l": "main stop",
+   "p": [
+    "At Tholou 5, a plain two-storey house on the north slope of the Acropolis was the first university in free Greece. Go in and look at the old medical and dental instruments, which are some of the strangest things on show.",
+    "The house also held the first gymnasium. It later housed refugees, in 1868 (after the Cretan revolt) and again in 1922 after the burning of Smyrna (Real Greek Experiences, via register).",
+    "The house is known as the Kleanthis house, from its architects. I believe it dates from the 1830s, but that is unverified. It is open as the University of Athens history museum.",
+    "Check hours before you go."
+   ],
+   "s": "Real Greek Experiences (via register). Map pin approximate"
+  },
+  "moralis-reliefs": {
+   "t": "Moralis engraved panels, Irodou Attikou 25-27",
+   "l": "main stop",
+   "p": [
+    "At Irodou Attikou 25-27 the entrance of an apartment building holds two tall engraved marble panels, each 2.8 m high. They are by the painter Yannis Moralis, cut into Ioannina marble (Lifo, via register).",
+    "The building is by Skroubelos, from 1973. The panels are an example of the postwar habit of putting art in the entrance of an apartment block.",
+    "It is a private lobby. Look through the glass and do not enter without permission. I could not check if it is open to the public."
+   ],
+   "s": "Lifo.gr (via register). Map pin approximate"
+  },
+  "agiatriada-russian": {
+   "t": "Agia Triada, the Russian church",
+   "l": "main stop",
+   "p": [
+    "Near Filellinon and Souri, an 11th-century church with a tall bell tower and a courtyard is used by the Russian Orthodox community. It is the largest surviving Byzantine church in Athens (This Is Athens, via register).",
+    "It was heavily restored in the 19th century with Russian money. It is also known as Sotira Lykodimou. The restoration date and the money are from my memory.",
+    "The register notes catacombs that can be visited on Sundays by arrangement. I could not verify that. If you want to see them, ask at the church."
+   ],
+   "s": "This Is Athens (via register). Map pin approximate"
+  },
+  "agioiapostoloi-solaki": {
+   "t": "Agioi Apostoloi Solaki",
+   "l": "minor stop",
+   "p": [
+    "At the south-east corner of the Ancient Agora stands a small domed Byzantine church. Look at the brick patterns in the walls: some of them imitate Kufic Arabic script, which is a decorative habit seen in several Byzantine churches in Greece.",
+    "It dates from the 10th century. The American School of Classical Studies (ASCSA) restored it in 1954-56 (Greek City Times, via register).",
+    "You need the Agora ticket. The church is inside the site."
+   ],
+   "s": "Greek City Times (via register). Map pin approximate"
+  },
+  "zenetos-irodou17": {
+   "t": "Zenetos block, Irodou Attikou 17 (c. 1960)",
+   "l": "main stop",
+   "p": [
+    "At Irodou Attikou 17 stands a block of about 1960 by Takis Zenetos. The idea inside is the interesting part: flats with open plans, in which partitions can be moved, so that the occupant decides the layout.",
+    "Lifo lists it among Zenetos's built work (register). The interior cannot be seen from the street.",
+    "It is a private building. See it from the pavement."
+   ],
+   "s": "Lifo.gr (via register). Map pin approximate"
+  },
+  "towerofwinds": {
+   "t": "Tower of the Winds",
+   "l": "main stop",
+   "p": [
+    "The Tower of the Winds is an octagonal marble tower in the Roman Agora. Look at the top of each of the eight faces: a carved god of the wind, each with a different character. Below them, find the faint lines of the sundials.",
+    "It was a horologion, a clock-tower, with sundials outside and, as I recall, a water clock inside (Real Greek Experiences, via register). I believe it dates to the 1st century BC and was designed by Andronikos of Kyrrhos, which I could not verify.",
+    "You can see it from the street on Pelopida without paying. Go in with the Roman Agora ticket only if you want the interior."
+   ],
+   "s": "Real Greek Experiences (via register). Map pin approximate"
+  },
+  "hammam-abid": {
+   "t": "Bath of the Winds (Abid Efendi hammam)",
+   "l": "minor stop",
+   "p": [
+    "At Kyrristou 8, in Plaka, look at the roof: low domes with small round skylights. This is the only surviving Ottoman bath in Athens (Eurohoops, via register).",
+    "I believe it was built in the 17th century and is now run as a museum, but I could not confirm either point. Go in if it is open: the rooms are small, and the heat zones are still easy to read.",
+    "Check hours first."
+   ],
+   "s": "Eurohoops (via register). Map pin approximate"
+  },
+  "benizelos": {
+   "t": "Benizelos Mansion",
+   "l": "minor stop",
+   "p": [
+    "At Adrianou 96, in Plaka, a low stone house with a courtyard is the oldest surviving house in Athens, from the 16th century (Real Greek Experiences, via register).",
+    "I believe it is linked with the Benizelos family and with Saint Philothei, who was born there. I could not verify this.",
+    "Look at the construction: thick walls, small windows, an upper floor that juts out. Check opening hours, since it has been closed for restoration at times (also from memory)."
+   ],
+   "s": "Real Greek Experiences (via register). Map pin approximate"
+  },
+  "nhrf-doxiadis": {
+   "t": "National Hellenic Research Foundation (Doxiadis)",
+   "l": "minor stop",
+   "p": [
+    "At Vas. Konstantinou 48, the building of the National Hellenic Research Foundation is a modernist block of 1965-68. Look at its regular grid and its plain concrete and glass.",
+    "It was designed by Doxiadis Associates, the firm of the planner Constantinos Doxiadis, and appears on the This Is Athens modern architecture timeline (register). The register labels the identification PROBABLE.",
+    "It is a working institute. See it from the street."
+   ],
+   "s": "This Is Athens; Honours Wiki blog (via register); label PROBABLE. Map pin approximate"
+  },
+  "vespasianae": {
+   "t": "Vespasianae, the Roman public latrines",
+   "l": "main stop",
+   "p": [
+    "Northeast of the Roman Agora, by the Tower of the Winds, look over the fence for a stone room with a row of seats cut for a long bench. These were the public latrines of Roman Athens, used by many people at once (register).",
+    "They are called Vespasianae, after the emperor Vespasian, who is said to have taxed urine. That explains the name in Italian, French and Greek, and it is from my memory and not checked.",
+    "No ticket is needed to see it over the fence. The register gives no source, so details of date and use are unverified."
+   ],
+   "s": "Register only; no source cited. Map pin approximate"
+  },
+  "fethiye-mosque": {
+   "t": "Fethiye Mosque",
+   "l": "minor stop",
+   "p": [
+    "In the Roman Agora a domed building stands beside the ruins. It is the Fethiye Mosque, the oldest surviving mosque in Athens (Eurohoops, Wikipedia, via register).",
+    "Its later uses show how the city changed. It became a Catholic church, then barracks, a granary and a store for antiquities (register).",
+    "I believe it dates from the 15th century and was rebuilt later, but I did not check. It is seen from within the Roman Agora, so you need the ticket."
+   ],
+   "s": "Eurohoops; Wikipedia (via register). Map pin approximate"
+  },
+  "littlemetropolis": {
+   "t": "Little Metropolis (Panagia Gorgoepikoos)",
+   "l": "main stop",
+   "p": [
+    "On Mitropoleos Square, beside the big cathedral, stands a tiny church of grey stone. Look at the walls. They are covered with about 90 carved panels taken from older buildings, set in at random. Find the long frieze with the signs of the months: it is an Attic calendar (Real Greek Experiences, Greek City Times, via register).",
+    "The church was built on an older shrine of Eileithyia, the goddess of childbirth (register). It is a mixture of pagan and Christian carving on one wall.",
+    "I believe it dates from the 12th century, which I could not verify. Look at the outside first: it is free and the best part. The inside is open at church hours."
+   ],
+   "s": "Real Greek Experiences; Greek City Times (via register). Map pin approximate"
+  },
+  "syntagma-metro-finds": {
+   "t": "Syntagma metro: Eridanos section and aqueduct pipes",
+   "l": "minor stop",
+   "p": [
+    "Inside Syntagma metro station, in the public part, look for glass cases in the wall. One shows a cross-section of the bed of the Eridanos, a river that now runs under the city. Another shows a tunnel of terracotta pipes.",
+    "The pipes belong to the Peisistratean aqueduct, an ancient water supply. The register says more of the same pipes are shown at Evangelismos station (Hydria Project, via register).",
+    "The finds appeared during the metro excavation, which was done with archaeologists. I know this from general reading and not from the sources here.",
+    "It is free: it is part of the station. Go in with a metro ticket if you pass through the paid area."
+   ],
+   "s": "Hydria Project; ejournals (via register). Map pin approximate"
+  },
+  "unknown-soldier": {
+   "t": "Tomb of the Unknown Soldier (Lazaridis, 1932)",
+   "l": "main stop",
+   "p": [
+    "Below the Parliament on Syntagma Square, a wall of pale marble carries a relief of a dying warrior, flanked by two guards in pleated kilts. Walk past it and read the lines carved on the side walls.",
+    "The architect was Emmanuel Lazaridis, in 1932, who also designed the building at Patision 70 (Bonflaneur, Lifo, via register). The register's name is Manolis Lazaridis. I believe the relief is by the sculptor Fokion Rok, and that the carved text comes from a funeral speech by Pericles, which is from memory.",
+    "The guards change every hour, and there is a larger ceremony on Sunday mornings (my memory, unverified).",
+    "It is open air and free."
+   ],
+   "s": "Bonflaneur; Lifo.gr (via register). Map pin approximate"
+  },
+  "conservatory-despotopoulos": {
+   "t": "Athens Conservatory (Despotopoulos)",
+   "l": "main stop",
+   "p": [
+    "At Rigillis and Vas. Sofias, the Athens Conservatory is a block of exposed concrete with deep recessed windows and a strong horizontal shape. It looks hard, but it was built for music.",
+    "Ioannis Despotopoulos conceived it in 1959, and it was built over 1969-76 (Sight Unseen, archetype.gr, via register). Sight Unseen lists it as one of the best modernist buildings in Athens. The register labels the identification PROBABLE.",
+    "It is a working school. See it from the street and check for a concert if you want to go inside."
+   ],
+   "s": "Sight Unseen; archetype.gr; Honours Wiki blog (via register); label PROBABLE. Map pin approximate"
+  },
+  "tzistarakis": {
+   "t": "Tzistarakis Mosque",
+   "l": "main stop",
+   "p": [
+    "On Monastiraki Square stands a domed mosque with a plain porch, next to Hadrian's Library. This is the Tzistarakis Mosque. Look at the dome, and at the stone and brick of the walls.",
+    "The source in the register says it was built using a column from the Temple of Olympian Zeus (Eurohoops). I believe the governor Tzistarakis took the column in 1759 to make lime for the building and was punished for it, which is from my memory and not checked.",
+    "It is now a museum. Check opening hours, because it has been closed at times."
+   ],
+   "s": "Eurohoops (via register). Map pin approximate"
+  },
+  "agiadynami": {
+   "t": "Agia Dynami under the Ministry of Education",
+   "l": "main stop",
+   "p": [
+    "At Mitropoleos and Pentelis, a small chapel is tucked under the concrete overhang of the Ministry of Education. Beside it, look for a section of old wall: the Diochares gate of the Themistoclean wall.",
+    "The register says the chapel is Ottoman-era and stands on a shrine of Heracles, and that it was used as a gunpowder workshop in 1821. The wall gate is from the 5th century BC wall built after the Persian wars, from my memory.",
+    "The chapel is small and its hours are not known. The register gives no source, so details are unverified. You can see the gate from the pavement."
+   ],
+   "s": "Register only; no source cited. Map pin approximate"
+  },
+  "hadrians-library-church": {
+   "t": "Megali Panagia inside Hadrian's Library",
+   "l": "main stop",
+   "p": [
+    "Inside the walls of Hadrian's Library, near Areos and Monastiraki, you see the stone outline of a church with four rounded ends, a tetraconch. This is the Megali Panagia, a 5th-century church (register).",
+    "The register calls it the oldest known church in Athens. It was built in the courtyard of a Roman library of the 2nd century AD, which is from memory and not checked. Look at the plan on the ground: it is a cross of four curves.",
+    "You need the site ticket. You can see part of the wall from the street. The register gives no source, so treat the date as unverified."
+   ],
+   "s": "Register only; no source cited. Map pin approximate"
+  }
+ },
+ "offmap": [],
+ "offguide": {}
+}

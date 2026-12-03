@@ -1,0 +1,1550 @@
+{
+ "sights": [
+  {
+   "id": "prosfygika",
+   "name": "Alexandras Avenue refugee blocks (Prosfygika)",
+   "main": true,
+   "opt": false,
+   "blurb": "Interwar refugee housing blocks on Alexandras; look for the KKE plaque to the December 1944 fighters and the bullet scars on the facades.",
+   "when": "Always visible from the street. Residents live there; stay on the pavement.",
+   "nv": false,
+   "q": "Leof. Alexandras 165–169 / Vegoritidos 2, Ampelokipoi",
+   "days": null,
+   "k": "arch",
+   "v": "A",
+   "ip": [
+    5,
+    5
+   ],
+   "f": 3
+  },
+  {
+   "id": "bluepolykatoikia",
+   "name": "Blue Condominium of Exarchia (Μπλε Πολυκατοικία)",
+   "main": true,
+   "opt": false,
+   "blurb": "1932–33 apartment block on Exarchia Square; the original dark blue has faded and the ground floor was the Floral café.",
+   "when": "Always visible from the street. Floral café closed in 2016.",
+   "nv": false,
+   "q": "Arachovis 61 & Themistokleous, Exarchia Square",
+   "days": null,
+   "k": "arch",
+   "v": "A",
+   "ip": [
+    5,
+    4
+   ],
+   "f": 4
+  },
+  {
+   "id": "polytechnic",
+   "name": "Athens Polytechnic gate (Πύλη Πολυτεχνείου)",
+   "main": true,
+   "opt": false,
+   "blurb": "Twisted gate crushed by a tank on 17 Nov 1973, kept on site; bronze head of Nikos Svoronos in the forecourt.",
+   "when": "Courtyard and street open; gate protected since Nov 2026.",
+   "nv": false,
+   "q": "Patision 42, Exarchia",
+   "days": null,
+   "k": "plaque",
+   "v": "B",
+   "ip": [
+    5,
+    4
+   ],
+   "f": 5
+  },
+  {
+   "id": "athenstower",
+   "name": "Athens Tower (Πύργος Αθηνών)",
+   "main": true,
+   "opt": false,
+   "blurb": "25-storey 1970s office tower, Greece's tallest building; opposite it stands a low illegal 1970s structure at Mesogeion 2–4.",
+   "when": "Always visible from the street.",
+   "nv": false,
+   "q": "Mesogeion 2 / Leof. Riankour, Ampelokipoi",
+   "days": null,
+   "k": "arch",
+   "v": "A",
+   "ip": [
+    4,
+    4
+   ],
+   "f": 4
+  },
+  {
+   "id": "technopolis",
+   "name": "Technopolis, the Gazi gasworks (Τεχνόπολις)",
+   "main": true,
+   "opt": false,
+   "blurb": "1857/62 gasworks turned arts venue; walk the skywalk over the gasholders, and note that part of it still works as a gas station.",
+   "when": "Open; event and museum hours vary, check before going.",
+   "nv": false,
+   "q": "Pireos 100, Gazi",
+   "days": null,
+   "k": "arch",
+   "v": "A",
+   "ip": [
+    5,
+    5
+   ],
+   "f": 5
+  },
+  {
+   "id": "analipsi-lagoumtzi",
+   "name": "Analipsi church and the Lagoumitzi air bridge",
+   "main": true,
+   "opt": false,
+   "blurb": "1979 late-modernist Orthodox church in concrete; coloured glass strips on all four sides and the bridge beside it where flares are fired at Easter.",
+   "when": "Always visible from the street. Inside: not verified.",
+   "nv": true,
+   "q": "Lagoumtzi & Delacroix, Neos Kosmos",
+   "days": null,
+   "k": "church",
+   "v": "A",
+   "ip": [
+    5,
+    4
+   ],
+   "f": 2
+  },
+  {
+   "id": "votanikos-mosque",
+   "name": "Votanikos Mosque (Τέμενος Βοτανικού)",
+   "main": false,
+   "opt": false,
+   "blurb": "First state-funded mosque in Athens, in a former Navy garage with no minaret, hidden in an alley off a trading-estate street.",
+   "when": "Open to worshippers; view the exterior from the street.",
+   "nv": false,
+   "q": "Iera Odos 144, Votanikos",
+   "days": null,
+   "k": "church",
+   "v": "B",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 3
+  },
+  {
+   "id": "firstcemetery",
+   "name": "First Cemetery of Athens (Α' Νεκροταφείο)",
+   "main": true,
+   "opt": false,
+   "blurb": "Open-air museum of 19th-century funerary sculpture: Schliemann's mausoleum, the 1939 Propylaia gate and a walled Jewish section.",
+   "when": "Open daily; hours not re-checked for 2026.",
+   "nv": true,
+   "q": "Anapafseos / Logginou 3, Mets",
+   "days": null,
+   "k": "land",
+   "v": "B",
+   "ip": [
+    5,
+    5
+   ],
+   "f": 5
+  },
+  {
+   "id": "turkish-cemetery",
+   "name": "Turkish Military Cemetery (Τουρκικό Στρατιωτικό Νεκροταφείο)",
+   "main": true,
+   "opt": false,
+   "blurb": "Closed, but a votive column and a Turkish inscription can be seen through the gate on Domokou.",
+   "when": "Closed; look through the gate. Always visible from the street.",
+   "nv": false,
+   "q": "Domokou St, Kolonos/Larissis side",
+   "days": null,
+   "k": "land",
+   "v": "B",
+   "ip": [
+    5,
+    2
+   ],
+   "f": 1
+  },
+  {
+   "id": "dourgouti-memorial",
+   "name": "Dourgouti Blockade memorial (Μνημείο Μπλόκου Δουργουτίου)",
+   "main": true,
+   "opt": false,
+   "blurb": "A 1985 stone base with a small marble stele to the fighters of the Resistance, in a square opposite Friderikou Smith 19.",
+   "when": "Open 24 hours, on the street.",
+   "nv": false,
+   "q": "Square opposite Friderikou Smith 19, Neos Kosmos",
+   "days": null,
+   "k": "exec",
+   "v": "B",
+   "ip": [
+    5,
+    2
+   ],
+   "f": 2
+  },
+  {
+   "id": "dourgouti-blocks",
+   "name": "Dourgouti Venizelist workers' blocks",
+   "main": true,
+   "opt": false,
+   "blurb": "1930s workers' blocks behind the InterContinental; the early ones are Bauhaus-influenced, the later ones Π- and Γ-shaped around courtyards.",
+   "when": "Always visible from the street.",
+   "nv": false,
+   "q": "Behind the InterContinental, Dourgouti, Neos Kosmos",
+   "days": null,
+   "k": "arch",
+   "v": "A",
+   "ip": [
+    5,
+    4
+   ],
+   "f": 2
+  },
+  {
+   "id": "kypseli-market",
+   "name": "Kypseli Municipal Market (Δημοτική Αγορά Κυψέλης)",
+   "main": false,
+   "opt": false,
+   "blurb": "1930s market hall on Fokionos Negri, closed 2003 and now a social-economy hub; Stella open-air cinema stands opposite.",
+   "when": "Open; hours of the hub not verified for 2026.",
+   "nv": true,
+   "q": "Fokionos Negri 42, Kypseli",
+   "days": null,
+   "k": "arch",
+   "v": "A",
+   "ip": [
+    4,
+    4
+   ],
+   "f": 3
+  },
+  {
+   "id": "fokionos-negri",
+   "name": "Fokionos Negri boulevard (Φωκίωνος Νέγρη)",
+   "main": false,
+   "opt": false,
+   "blurb": "Pedestrian boulevard laid over a covered stream; look for the 1940s dog statue.",
+   "when": "Always open, on the street.",
+   "nv": true,
+   "q": "Fokionos Negri, Kypseli",
+   "days": null,
+   "k": "land",
+   "v": "B",
+   "ip": [
+    3,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "tobacco-factory",
+   "name": "Former Public Tobacco Factory (Parliament Library, NEON)",
+   "main": false,
+   "opt": false,
+   "blurb": "1925 state tobacco factory in Kolonos, now Parliament Library annex and NEON venue; the glass-roofed atrium is behind the yellow-orange facade.",
+   "when": "Open for library and exhibitions; hours not verified for 2026.",
+   "nv": true,
+   "q": "Lenormant 218, Kolonos",
+   "days": null,
+   "k": "library",
+   "v": "A",
+   "ip": [
+    4,
+    4
+   ],
+   "f": 3
+  },
+  {
+   "id": "athinais",
+   "name": "Athinais cultural centre (former silk factory)",
+   "main": false,
+   "opt": false,
+   "blurb": "1920 silk factory reused as a cultural centre; the Vafeio theatre, a dye-house of 1885, is next door.",
+   "when": "Open; hours vary by event.",
+   "nv": true,
+   "q": "Kastorias 34–36, Votanikos",
+   "days": null,
+   "k": "arch",
+   "v": "A",
+   "ip": [
+    4,
+    4
+   ],
+   "f": 3
+  },
+  {
+   "id": "asfa",
+   "name": "Athens School of Fine Arts, Piraeus St (ex-textile mill)",
+   "main": false,
+   "opt": false,
+   "blurb": "1925 textile mill reused as the Fine Arts School; the industrial halls hold the school and its library.",
+   "when": "Open as a campus; public access rules not verified.",
+   "nv": true,
+   "q": "Pireos 256, Tavros/Rouf edge",
+   "days": null,
+   "k": "arch",
+   "v": "A",
+   "ip": [
+    4,
+    4
+   ],
+   "f": 3
+  },
+  {
+   "id": "peiraios260",
+   "name": "Peiraios 260 (furniture factory, Athens Festival venue)",
+   "main": false,
+   "opt": false,
+   "blurb": "1960 furniture factory reused for the Athens Festival; the Hellenic Cosmos pipe works is two doors away.",
+   "when": "Open during festival events; closed otherwise.",
+   "nv": true,
+   "q": "Pireos 260, Tavros/Rouf edge",
+   "days": null,
+   "k": "arch",
+   "v": "A",
+   "ip": [
+    4,
+    4
+   ],
+   "f": 3
+  },
+  {
+   "id": "rouf-station",
+   "name": "Rouf station and the \"Train in Rouf\"",
+   "main": false,
+   "opt": false,
+   "blurb": "1884 railway station; a steam locomotive and ex-Orient Express carriages stand on a disused platform, with a theatre in the carriages.",
+   "when": "Open; the theatre follows its own programme. Disused parts visible.",
+   "nv": true,
+   "q": "Konstantinoupoleos & Amfipoleos, Rouf",
+   "days": null,
+   "k": "arch",
+   "v": "A",
+   "ip": [
+    4,
+    4
+   ],
+   "f": 2
+  },
+  {
+   "id": "epon-house",
+   "name": "House where EPON was founded, 23 Feb 1943",
+   "main": false,
+   "opt": false,
+   "blurb": "Small interwar house by EPON Square; chained door, falling plaster; 25 youth-resistance delegates met here.",
+   "when": "Derelict (Mar 2026 report); visible from the street.",
+   "nv": false,
+   "q": "Doukissis Plakentias 3, by EPON Square, Ampelokipoi",
+   "days": null,
+   "k": "plaque",
+   "v": "B",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 1
+  },
+  {
+   "id": "parthenon-cafe",
+   "name": "Surrender of Athens site: Parthenon café building",
+   "main": true,
+   "opt": false,
+   "blurb": "1936 small modernist block with enclosed balconies; the surrender of Athens to the Germans was signed in its ground-floor café.",
+   "when": "Always visible from the street.",
+   "nv": false,
+   "q": "Kifisias 4 at Alexandras junction, Ampelokipoi",
+   "days": null,
+   "k": "plaque",
+   "v": "B",
+   "ip": [
+    5,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "park-of-freedom",
+   "name": "Park of Freedom: ex-ESA junta interrogation centre",
+   "main": true,
+   "opt": false,
+   "blurb": "Former junta military police interrogation site, now a park with the Anti-Dictatorship Struggle Museum in the cell block and a bust of Spyros Moustaklis.",
+   "when": "Open; museum hours not verified for 2026.",
+   "nv": true,
+   "q": "Vas. Sofias, Ampelokipoi",
+   "days": null,
+   "k": "museum",
+   "v": "B",
+   "ip": [
+    5,
+    4
+   ],
+   "f": 3
+  },
+  {
+   "id": "hippokrateio",
+   "name": "Original Hippokrateio building (ex-Marasleio Chemistry)",
+   "main": false,
+   "opt": false,
+   "blurb": "c.1880 building with a Doric portico, frescoes at the entrance and the small St Luke chapel (1958); now inside an 8-storey 1964–67 hospital.",
+   "when": "Grounds open; visible from the street.",
+   "nv": true,
+   "q": "End of Vas. Sofias, Ampelokipoi",
+   "days": null,
+   "k": "arch",
+   "v": "B",
+   "ip": [
+    4,
+    4
+   ],
+   "f": 2
+  },
+  {
+   "id": "sotiria",
+   "name": "Sotiria sanatorium: 1913 pavilion and TB museum",
+   "main": false,
+   "opt": false,
+   "blurb": "1913 Swiss-style chalet pavilion with overhanging wooden roof; objects of the TB museum are shown in the Military Pavilion.",
+   "when": "Hospital grounds; museum opening unverified.",
+   "nv": true,
+   "q": "Sotiria hospital, Mesogeion Ave, Ampelokipoi/Goudi",
+   "days": null,
+   "k": "arch",
+   "v": "B",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "acropol-palace",
+   "name": "Acropol Palace hotel",
+   "main": false,
+   "opt": false,
+   "blurb": "Art Nouveau corner hotel on Patision 51, seen in footage of the 1973 uprising; listed and unused.",
+   "when": "Closed; visible from the street.",
+   "nv": true,
+   "q": "Patision 51 & Averof",
+   "days": null,
+   "k": "arch",
+   "v": "B",
+   "ip": [
+    4,
+    4
+   ],
+   "f": 3
+  },
+  {
+   "id": "patision61",
+   "name": "Patision 61 (Papaleonardou building, Callas lived here)",
+   "main": false,
+   "opt": false,
+   "blurb": "1925 Art Nouveau block where Maria Callas lived on the second floor; abandoned since 2016.",
+   "when": "Closed since 2016; visible from the street.",
+   "nv": true,
+   "q": "Patision 61 & Skaramanga",
+   "days": null,
+   "k": "arch",
+   "v": "B",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 3
+  },
+  {
+   "id": "patision346",
+   "name": "Patision 346, \"oldest polykatoikia\"",
+   "main": false,
+   "opt": false,
+   "blurb": "c.1925 eclectic block, presumed the oldest surviving polykatoikia; look for the boot scraper at the entrance and 70 cm stone walls.",
+   "when": "Always visible from the street.",
+   "nv": false,
+   "q": "Patision 346 & Laskaratou 2",
+   "days": null,
+   "k": "arch",
+   "v": "B",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "klonaridi",
+   "name": "Villa Klonaridi and the Fix brewery site",
+   "main": false,
+   "opt": false,
+   "blurb": "Ruined late-19th-century villa with frescoes, beside the empty lot of the former Fix brewery on Patision 326.",
+   "when": "Ruin, visible from the street; poor condition.",
+   "nv": true,
+   "q": "Patision 326, Patisia",
+   "days": null,
+   "k": "arch",
+   "v": "A",
+   "ip": [
+    4,
+    4
+   ],
+   "f": 2
+  },
+  {
+   "id": "bouboulinas",
+   "name": "Bouboulinas 20–22 apartment complex",
+   "main": false,
+   "opt": false,
+   "blurb": "1930s block of 46 flats by Kyprianos Biris with two columns of bay windows; peek through the entrance into three internal courtyards.",
+   "when": "Visible from the street; now Ministry of Culture offices.",
+   "nv": true,
+   "q": "Bouboulinas 20–22, Exarchia/Museum",
+   "days": null,
+   "k": "arch",
+   "v": "A",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "grigoropoulos",
+   "name": "Alexandros Grigoropoulos shooting spot",
+   "main": true,
+   "opt": false,
+   "blurb": "The corner where a 15-year-old was killed by a police guard on 6 Dec 2008; look for the street memorial.",
+   "when": "Always visible from the street. Exact corner unconfirmed.",
+   "nv": true,
+   "q": "Tzavella / Mesolongiou corner, Exarchia (exact corner unconfirmed)",
+   "days": null,
+   "k": "plaque",
+   "v": "B",
+   "ip": [
+    5,
+    2
+   ],
+   "f": 4
+  },
+  {
+   "id": "navarinou",
+   "name": "Navarinou self-managed park",
+   "main": false,
+   "opt": false,
+   "blurb": "Former parking lot turned self-managed park, now fenced with iron railings; the Yilmaz café faces it.",
+   "when": "Open; the park is community run.",
+   "nv": true,
+   "q": "Navarinou x Zoodochou Pigis, Exarchia",
+   "days": null,
+   "k": "land",
+   "v": "B",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 3
+  },
+  {
+   "id": "mouria",
+   "name": "Mouria café (Η Μουριά)",
+   "main": false,
+   "opt": false,
+   "blurb": "Café on the same corner of Charilaou Trikoupi 87 in Exarchia since 1915.",
+   "when": "Open (not re-checked for 2026).",
+   "nv": true,
+   "q": "Ch. Trikoupi 87, Exarchia",
+   "days": null,
+   "k": "cafe",
+   "v": "C",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "panellinio",
+   "name": "Panellinio chess café (Πανελλήνιο)",
+   "main": false,
+   "opt": false,
+   "blurb": "Chess and tavli café on Mavromichali 16, open since 1885 and moved here from Panepistimiou via Kiafa.",
+   "when": "Open per a 2016 article; not re-checked.",
+   "nv": true,
+   "q": "Mavromichali 16, Exarchia",
+   "days": null,
+   "k": "cafe",
+   "v": "C",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "gezerlis",
+   "name": "Gezerlis antiquarian bookshop (Γκεζερλής)",
+   "main": false,
+   "opt": false,
+   "blurb": "Antiquarian bookshop on Solonos 99; about 90% rare or very old books, occult titles and a 1905 diving manual.",
+   "when": "Reportedly open; not re-checked for 2026.",
+   "nv": true,
+   "q": "Solonos 99 (second shop Themistokleous 23–25)",
+   "days": null,
+   "k": "shop",
+   "v": "C",
+   "ip": [
+    3,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "frenchschool",
+   "name": "French School at Athens library",
+   "main": false,
+   "opt": false,
+   "blurb": "1870s building on Didotou 6 with a research library; the gardens are open only occasionally.",
+   "when": "Visible from the street; the library is a research library.",
+   "nv": true,
+   "q": "Didotou 6, Exarchia",
+   "days": null,
+   "k": "library",
+   "v": "C",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "asyrmatos",
+   "name": "Asyrmatos settlement and Vasilikioti workers' block",
+   "main": true,
+   "opt": false,
+   "blurb": "1950s refugee stone houses built from carved stones of a Navy wireless station, and the Vasilikioti block bent along a steep curved plot.",
+   "when": "Visible from the street.",
+   "nv": false,
+   "q": "End of Kallisthenous St / Perifereiakos Filopappou, Ano Petralona",
+   "days": null,
+   "k": "arch",
+   "v": "A",
+   "ip": [
+    5,
+    4
+   ],
+   "f": 2
+  },
+  {
+   "id": "mets-complex",
+   "name": "Mets complex (Theodosopoulos–Thanou)",
+   "main": false,
+   "opt": false,
+   "blurb": "Early-1980s housing with stepped volumes that break the standard polykatoikia.",
+   "when": "Always visible from the street.",
+   "nv": false,
+   "q": "Archimidous 63 & Dompoli, Mets",
+   "days": null,
+   "k": "arch",
+   "v": "A",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "konstantinidis-karaoli",
+   "name": "Konstantinidis block, Karaoli & Dimitriou 30",
+   "main": false,
+   "opt": false,
+   "blurb": "Apartment block by Aris Konstantinidis at Karaoli & Dimitriou 30.",
+   "when": "Always visible from the street. Pin approximate.",
+   "nv": false,
+   "q": "Karaoli & Dimitriou 30 (Gazi/Petralona; coordinates district-level)",
+   "days": null,
+   "k": "arch",
+   "v": "A",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "thessaloi",
+   "name": "Thessaloi, former tannery (Virsodepsio)",
+   "main": false,
+   "opt": false,
+   "blurb": "1896 tannery turned rebetiko and jazz venue beside the Prophet Daniel stream.",
+   "when": "Events only; opening unverified.",
+   "nv": true,
+   "q": "Melenikou St, Votanikos",
+   "days": null,
+   "k": "arch",
+   "v": "A",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "haseki-fountain",
+   "name": "Haseki Ali fountain and aqueduct, Votanikos",
+   "main": false,
+   "opt": false,
+   "blurb": "Stone Ottoman fountain left of the Agricultural University gate on Iera Odos, beside a botanical garden built around a spring.",
+   "when": "Visible from the street.",
+   "nv": false,
+   "q": "Iera Odos, left of Agricultural University gate",
+   "days": null,
+   "k": "relic",
+   "v": "B",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "hbh",
+   "name": "HBH distillery complex",
+   "main": false,
+   "opt": false,
+   "blurb": "Listed 1880s spirits factory on Piraeus Avenue.",
+   "when": "Visible from the street; privately owned.",
+   "nv": false,
+   "q": "Piraeus Ave & Emmanouilidou, Tavros",
+   "days": null,
+   "k": "arch",
+   "v": "A",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "piraeus-mills",
+   "name": "Piraeus Mills and EYROTA chimney",
+   "main": false,
+   "opt": false,
+   "blurb": "Listed flour-mill complex with a cylindrical chimney on Piraeus Avenue at Nikolopoulou.",
+   "when": "Visible from the street.",
+   "nv": false,
+   "q": "Piraeus Ave & Nikolopoulou",
+   "days": null,
+   "k": "arch",
+   "v": "A",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "st-eleftherios-gyzi",
+   "name": "St Eleftherios, Gyzi",
+   "main": true,
+   "opt": false,
+   "blurb": "1930 church built partly from the stones of the 1916 anathema pile; look for the stones in the fabric from the shaded paved forecourt.",
+   "when": "Open; hours not checked.",
+   "nv": true,
+   "q": "Momferatou St, Gyzi",
+   "days": null,
+   "k": "church",
+   "v": "B",
+   "ip": [
+    5,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "papatrexas",
+   "name": "Papatrexas block (film \"O Papatrexas\")",
+   "main": false,
+   "opt": false,
+   "blurb": "Pangrati block on Ymittou where the film \"O Papatrexas\" was shot; marble steps and the big glass door are still there.",
+   "when": "Visible from the street.",
+   "nv": false,
+   "q": "Ymittou 151–153 & Arivou, Pangrati",
+   "days": null,
+   "k": "arch",
+   "v": "B",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "hatzidakis-house",
+   "name": "Hatzidakis house, Pangrati",
+   "main": false,
+   "opt": false,
+   "blurb": "Apartment at Konstantinou Manou 3 where Manos Hatzidakis lived from 1936 to 1962.",
+   "when": "Visible from the street.",
+   "nv": false,
+   "q": "Konstantinou Manou 3, Pangrati",
+   "days": null,
+   "k": "plaque",
+   "v": "B",
+   "ip": [
+    3,
+    2
+   ],
+   "f": 2
+  },
+  {
+   "id": "kynosargous",
+   "name": "St George on Kynosargous hill",
+   "main": false,
+   "opt": false,
+   "blurb": "Hilltop chapel at the north-east edge of Neos Kosmos with a panorama over the basin; it stands on the site of the ancient Kynosarges gymnasium.",
+   "when": "Open hill; chapel hours not checked.",
+   "nv": true,
+   "q": "NE Neos Kosmos hilltop, border with Dafni",
+   "days": null,
+   "k": "church",
+   "v": "B",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 1
+  },
+  {
+   "id": "sansrival",
+   "name": "Hotel Sans Rival",
+   "main": false,
+   "opt": false,
+   "blurb": "Interwar hotel opened in 1926 by the Politis brothers from Melissopetra; long abandoned, now being refitted as the Brown Hotel.",
+   "when": "Closed; refit under way. Visible from the street.",
+   "nv": true,
+   "q": "Liosion & K. Palaiologou, Agios Pavlos",
+   "days": null,
+   "k": "arch",
+   "v": "B",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "pedion-areos",
+   "name": "Pedion tou Areos war memorials",
+   "main": false,
+   "opt": false,
+   "blurb": "Park of war monuments and busts; the Ypsilantis statue is the only one of the male \"Sleeping Woman\" type in Greece, with remains brought from Vienna in 1964.",
+   "when": "Open park.",
+   "nv": false,
+   "q": "Pedion tou Areos park, Patision/Alexandras",
+   "days": null,
+   "k": "land",
+   "v": "B",
+   "ip": [
+    3,
+    4
+   ],
+   "f": 3
+  },
+  {
+   "id": "substation",
+   "name": "PPC substation, 3rd Septemvriou 111",
+   "main": false,
+   "opt": false,
+   "blurb": "Brutalist power distribution station of 1971–77 near Victoria Square.",
+   "when": "Visible from the street.",
+   "nv": false,
+   "q": "3rd Septemvriou 111, near Victoria Sq",
+   "days": null,
+   "k": "arch",
+   "v": "A",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 2
+  },
+  {
+   "id": "leoforos-stadium",
+   "name": "Leoforos stadium (Apostolos Nikolaidis)",
+   "main": false,
+   "opt": false,
+   "blurb": "1920s football ground of Panathinaikos on Alexandras, largely disused since the team moved.",
+   "when": "Visible from the street.",
+   "nv": true,
+   "q": "Leof. Alexandras 160, Ampelokipoi",
+   "days": null,
+   "k": "arch",
+   "v": "A",
+   "ip": [
+    4,
+    4
+   ],
+   "f": 3
+  },
+  {
+   "id": "shaft1",
+   "name": "Hadrian aqueduct access shaft 1, Agios Dimitrios Square",
+   "main": false,
+   "opt": false,
+   "blurb": "A hatch on the square over a chlorination chamber about 8.4 m deep, where the tunnel was found again in 1847.",
+   "when": "Hatch on the square; not open.",
+   "nv": true,
+   "q": "Agios Dimitrios Sq, Ampelokipoi",
+   "days": null,
+   "k": "under",
+   "v": "B",
+   "ip": [
+    3,
+    2
+   ],
+   "f": 1
+  },
+  {
+   "id": "agioi-pantes",
+   "name": "All Saints, Tsocha 39",
+   "main": false,
+   "opt": false,
+   "blurb": "11th-century church about 2 m below street level, on a sanctuary of Aphrodite.",
+   "when": "Visible from the street.",
+   "nv": true,
+   "q": "Tsocha 39, Ampelokipoi",
+   "days": null,
+   "k": "church",
+   "v": "B",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 1
+  },
+  {
+   "id": "podoniftis",
+   "name": "Podoniftis stream walk",
+   "main": false,
+   "opt": false,
+   "blurb": "Stream walk from Ano Patisia to Nea Filadelfeia: open stream at Chalkidos, a stone bridge at the Nea Filadelfeia entrance, and the ravine with the Spilia taverna terrace.",
+   "when": "Open walk. Coordinates rough.",
+   "nv": true,
+   "q": "Ano Patisia (Ag. Varvara) – Chalkidos – Perissou – Ionias, Nea Filadelfeia",
+   "days": null,
+   "k": "land",
+   "v": "B",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 1
+  },
+  {
+   "id": "plato-academy",
+   "name": "Plato's Academy Park",
+   "main": true,
+   "opt": false,
+   "blurb": "Archaeological park with the ruins of the Sacred House, the Gymnasium and the Peristyle.",
+   "when": "Open park; museum planned.",
+   "nv": true,
+   "q": "Kratylou & Tripoleos, Akadimia Platonos",
+   "days": null,
+   "k": "relic",
+   "v": "B",
+   "ip": [
+    3,
+    3
+   ],
+   "f": 4
+  },
+  {
+   "id": "lapathiotis",
+   "name": "Lapathiotis house (ruin)",
+   "main": false,
+   "opt": false,
+   "blurb": "Ruined house of the poet Napoleon Lapathiotis, a protected monument since 1984.",
+   "when": "Ruin, visible from the street. Pin approximate.",
+   "nv": true,
+   "q": "Oikonomou 30, corner Koundouriotou, Exarchia",
+   "days": null,
+   "k": "arch",
+   "v": "A",
+   "ip": [
+    4,
+    3
+   ],
+   "f": 2
+  }
+ ],
+ "guide": {
+  "prosfygika": {
+   "t": "Alexandras Avenue refugee blocks (Prosfygika)",
+   "l": "main stop",
+   "p": [
+    "Long, plain concrete blocks stand along Leoforos Alexandras around no. 165–169, with balconies facing the street and shaded courtyards behind. Look at the facades for pockmarks from bullets and shell fragments, and for the marble plaque put up by the KKE (the Communist Party) for the fighters of December 1944. The walls are about 60 cm thick, which you can judge at the doorways.",
+    "They were built in 1933–35 by the architects Kimon Laskaris and Dimitris Kyriakos for refugees from Asia Minor, on the site of a shanty town. The plan was eight functionalist concrete blocks with 228 flats. Six of the eight still stand, and six blocks were listed in 2009.",
+    "During the Dekemvriana in December 1944 the area was a fighting position, which is where the scars come from. The blocks sit right by the Leoforos stadium and the Pedion area, so the fighting here is easy to place on the map.",
+    "About 400 people still live in the blocks and some flats are squatted. A €15 million redevelopment announced in 2025 was opposed with hunger strikes and, per the register, was suspended on 25 June 2026. The situation may have changed since; check before you plan around it."
+   ],
+   "s": "Vice Greece; Wikipedia (Prosfygika of Alexandras Avenue); This Is Athens; Athens Voice; EIE modern architecture archive; LiFO"
+  },
+  "bluepolykatoikia": {
+   "t": "Blue Condominium of Exarchia (Μπλε Πολυκατοικία)",
+   "l": "main stop",
+   "p": [
+    "A rounded corner block on Exarchia Square, at Arachovis 61 and Themistokleous. The original dark blue paint has faded, so you see more of the concrete and the long horizontal balconies than the colour. The ground floor was the Floral café until 2016. Look at the curve of the corner and the way the balconies wrap it.",
+    "Kyriakoulis Panagiotakos designed it in 1932–33, in the first wave of Athenian polykatoikies. It is one of the best known interwar blocks in the city and it sits in the centre of the square where the neighbourhood meets.",
+    "Floral was a theatre crowd café; the register names the actors Horn and Myrat among its regulars. It closed in 2016 and is no longer open to sit in.",
+    "A myth to ignore: a story says Le Corbusier saw the block and said \"c'est très beau\". I found no source for it, so treat it as unverified."
+   ],
+   "s": "Wikipedia (Blue Condominium of Exarcheia); LiFO; Atlas Obscura; Protothema English"
+  },
+  "polytechnic": {
+   "t": "Athens Polytechnic gate (Πύλη Πολυτεχνείου)",
+   "l": "main stop",
+   "p": [
+    "On Patision, the main entrance of the Polytechnic still has the gate that a tank crushed in the early hours of 17 November 1973. Look for the twisted bars, kept in place. In the forecourt is a bronze head of Nikos Svoronos, made by A. Makris in 1984.",
+    "The occupation of the Polytechnic was the high point of the student revolt against the junta. The tank breaking through the gate ended it and is the image most Greeks associate with the date. 17 November is still marked every year with a march to the US embassy.",
+    "The Polytechnic was occupied again in 1990, 1991 and 1995. Greek Reporter says the gate was given protected status in November 2026.",
+    "The number of dead in 1973 is disputed and I have not checked it here; read the plaques on site rather than rely on one figure."
+   ],
+   "s": "Atlas Obscura; Greek Reporter (13 Nov 2026)"
+  },
+  "athenstower": {
+   "t": "Athens Tower (Πύργος Αθηνών)",
+   "l": "main stop",
+   "p": [
+    "Athens Tower stands at the start of Mesogeion, by Ampelokipoi metro. It is a tall slim slab of 25 storeys. Cross the road and look at the low structure at Mesogeion 2–4 opposite: a 1970s illegal building. Both in one view is Athens in one frame.",
+    "The tower was built in 1970–73 by I. Vikelas and Kybritis. It was, and per the source still is, the tallest building in Greece. It went up during the junta years.",
+    "The low structure opposite is the contrast: improvised building by the roadside. I have no details on its builders or current use; the facts are from the register only.",
+    "The tower is offices, so there is nothing to enter. The best view is from across Riankour."
+   ],
+   "s": "This Is Athens (modern architecture timeline)"
+  },
+  "technopolis": {
+   "t": "Technopolis, the Gazi gasworks (Τεχνόπολις)",
+   "l": "main stop",
+   "p": [
+    "On Pireos in Gazi, the old gasworks have tall brick chimneys and huge gasholders. A skywalk climbs over the gasholders; go up it for the view. Part of the site is still a gas distribution station of DEFA, so the working pipes sit next to the arts venue.",
+    "The gasworks were founded in the 1850s (sources give 1857 or 1862) and closed in 1984. In 1982 protesters pulled down part of the perimeter wall.",
+    "The Industrial Gas Museum opened in 2013. It is described as the only gasworks in Europe that keeps all its machinery in place. This is the best place in Athens to understand heavy industry before reuse.",
+    "The Gazi quarter around it was cheap industrial land until the gasworks became a venue in the 1990s. Check the Technopolis programme before a visit; the grounds are free when no event is on, but I have not verified that."
+   ],
+   "s": "This Is Athens; MDPI Heritage 4(4)"
+  },
+  "analipsi-lagoumtzi": {
+   "t": "Analipsi church and the Lagoumitzi air bridge",
+   "l": "main stop",
+   "p": [
+    "A church that does not look like a church: the dome is merged into massive concrete volumes, with strips of coloured glass on all four sides. It stands at Lagoumtzi and Delacroix in Neos Kosmos. The bridge next to it is where locals fire flares on Easter night.",
+    "It dates from 1979 and is a rare non-neo-Byzantine, late-modernist Orthodox church. It still uses Byzantine arches and Cycladic colours, so the idea is old and the shape is new.",
+    "The Easter-night fireworks have been a tradition here since 2008, and the bridge often catches fire. Come at night on Orthodox Easter only if you like crowds and noise.",
+    "The map pin is rough; walk from Lagoumtzi to find it. I have no opening times for the inside."
+   ],
+   "s": "Bonflaneur; LiFO (eight places of Neos Kosmos). Map pin approximate"
+  },
+  "votanikos-mosque": {
+   "t": "Votanikos Mosque (Τέμενος Βοτανικού)",
+   "l": "minor stop",
+   "p": [
+    "A steel-framed hall in an alley off Iera Odos, among warehouses and shops. There is no minaret. It was a Navy garage, and from outside it looks like a depot with a small sign.",
+    "It opened on 3 November 2020 as the first state-funded mosque in Athens, costing about €887,000 and holding 366 people. It took four failed tenders and faced far-right protests.",
+    "Until then Athens, unusually for a European capital, had no official mosque. Muslims reportedly prayed in improvised rooms.",
+    "Treat it as a place of worship: look from the street and do not photograph worshippers. I have not checked whether visits inside are possible."
+   ],
+   "s": "Wikipedia (Votanikos Mosque); Athens Guide"
+  },
+  "firstcemetery": {
+   "t": "First Cemetery of Athens (Α' Νεκροταφείο)",
+   "l": "main stop",
+   "p": [
+    "Walk in from Anapafseos Street, past the wreath stalls. Look for the Schliemann mausoleum by Ernst Ziller, the Propylaia gate of 1939 by Konstantinidis and Ploumistos, the walled Jewish section (2,500 m²) and the non-Orthodox mausolea. The sculpture is the point: a lot of 19th-century Greek funerary art in one place.",
+    "Poet Kostas Varnalis is buried here, and a bronze statue stands for the survivors of the Occupation. The cemetery is part of the Council of Europe Cemeteries Route.",
+    "Because it is in Mets, it combines with a walk to the Panathenaic Stadium and Pangrati.",
+    "Check the closing time at the gate, as cemeteries close around early evening; I have not verified the 2026 hours."
+   ],
+   "s": "This Is Athens; in.gr (cemeteries); Athens Voice; LiFO"
+  },
+  "turkish-cemetery": {
+   "t": "Turkish Military Cemetery (Τουρκικό Στρατιωτικό Νεκροταφείο)",
+   "l": "main stop",
+   "p": [
+    "A walled plot on Domokou, near Kolonos and Larissis station. The gate is shut, but through it you can see a votive column and a Turkish inscription. It is small and quiet.",
+    "It holds Muslim dead of the 1854 cholera epidemic and Turkish soldiers from the Balkan Wars to 1922. The land belonged to a Greek military school and was given over in 1890.",
+    "The dictator Metaxas ordered the cemetery destroyed in 1936, and it was vandalised in 2011. What survives is partial.",
+    "Do not climb the gate. The facts here are from the register; I have not seen a source on current ownership or access."
+   ],
+   "s": "Bonflaneur; in.gr (cemeteries)"
+  },
+  "dourgouti-memorial": {
+   "t": "Dourgouti Blockade memorial (Μνημείο Μπλόκου Δουργουτίου)",
+   "l": "main stop",
+   "p": [
+    "A plain stone base with a small marble stele in a square in Neos Kosmos. The text reads \"Τιμή και δόξα στους πεσόντες αγωνιστές της Εθνικής Αντίστασης 1941–44\" (honour and glory to the fallen fighters of the National Resistance). The monument was put up in 1985.",
+    "On 9 August 1944 the Germans sealed off the Dourgouti district. About 120 people were shot on the spot and about 600 were sent to the Chaidari camp.",
+    "Such \"blockades\" (blocka) were a method of the occupiers in the last year: sealing a district and checking everyone. The workers' blocks nearby are part of the same neighbourhood.",
+    "There is nothing else to see, so combine it with the Dourgouti blocks."
+   ],
+   "s": "Greek War Museum (militarytourism.warmuseum.gr)"
+  },
+  "dourgouti-blocks": {
+   "t": "Dourgouti Venizelist workers' blocks",
+   "l": "main stop",
+   "p": [
+    "Behind the InterContinental hotel, low apartment blocks line the streets of Dourgouti. The early ones are plain and Bauhaus-influenced; the later ones are Π- and Γ-shaped around courtyards. Look at how the shapes change as you walk deeper into the district.",
+    "They were built in the 1930s to replace shacks. The first seven blocks housed refugee families. The better known case of this kind of housing is the Prosfygika on Alexandras.",
+    "The district's shanties appear in the 1954 film \"Magic City\" (Μαγική Πόλις). The blocks are seen in a different light a decade later.",
+    "The blocks are lived in and in mixed condition. Walk the street rather than enter the courtyards."
+   ],
+   "s": "LiFO (eight places of Neos Kosmos); This Is Athens (Neos Kosmos)"
+  },
+  "kypseli-market": {
+   "t": "Kypseli Municipal Market (Δημοτική Αγορά Κυψέλης)",
+   "l": "minor stop",
+   "p": [
+    "A big market hall on Fokionos Negri 42, with the Stella open-air cinema across the street. Look inside the hall for the open structure of the 1930s roof.",
+    "Alexandros Metaxas was the architect; the decision was taken in 1934–36 and Ioannis Metaxas inaugurated it. It closed in 2003 and now serves as a hub for the social economy.",
+    "It is also the setting of a scene in Mavroidis's film \"O Xenagos\" (The Guide).",
+    "Look at the programme of events before you go; I do not know what is open on a given day."
+   ],
+   "s": "Wikipedia (Kypseli); Athens Voice; LiFO"
+  },
+  "fokionos-negri": {
+   "t": "Fokionos Negri boulevard (Φωκίωνος Νέγρη)",
+   "l": "minor stop",
+   "p": [
+    "Fokionos Negri is the green pedestrian spine of Kypseli. The long strip follows a covered stream, which explains why it is wide and flat. Look for the 1940s dog statue along the way.",
+    "The market is at no. 42, and Kypseli's interwar apartment blocks line the street (my general knowledge, not from a listed source).",
+    "I could not confirm where the dog statue stands or the stream's name; those details are from one source only."
+   ],
+   "s": "This Is Athens (Kypseli guide)"
+  },
+  "tobacco-factory": {
+   "t": "Former Public Tobacco Factory (Parliament Library, NEON)",
+   "l": "minor stop",
+   "p": [
+    "On Lenormant 218 stands a long yellow-orange facade. Behind it is a glass-roofed atrium, which is the part worth seeing. It is a factory building turned into a library and exhibition space.",
+    "It was built in 1925 as the state tobacco factory. It is now an annex of the Parliament Library and a venue for NEON, which shows contemporary art.",
+    "Tobacco was a major industry for refugee women workers in interwar Athens (general knowledge, not from the sources here).",
+    "Check the NEON exhibition dates before going; entry to the library itself may be restricted."
+   ],
+   "s": "This Is Athens; Monocle (NEON)"
+  },
+  "athinais": {
+   "t": "Athinais cultural centre (former silk factory)",
+   "l": "minor stop",
+   "p": [
+    "A factory hall in Votanikos reused as a cultural centre, with cafés, a theatre and an exhibition space. Next door is the Vafeio theatre, in an 1885 dye-house.",
+    "The silk factory was built in 1920 and stopped in 1950. It has been a cultural centre since 2000.",
+    "It is one of the clearest examples on the Votanikos strip of how the old industrial belt was reused.",
+    "I have no ticket or opening information."
+   ],
+   "s": "MDPI Heritage 4(4)"
+  },
+  "asfa": {
+   "t": "Athens School of Fine Arts, Piraeus St (ex-textile mill)",
+   "l": "minor stop",
+   "p": [
+    "On Pireos 256 the mill halls are now a university school. The sawtooth industrial look is still there; the art students make the place lively.",
+    "It was built in 1925 as the Hellenic Textile mill. The Fine Arts School moved in in 1992.",
+    "It sits next to Peiraios 260 and Rouf, so it fits a walk along the avenue.",
+    "I do not know whether visitors can walk through the courtyard; ask at the gate."
+   ],
+   "s": "MDPI Heritage 4(4); This Is Athens (modern architecture timeline)"
+  },
+  "peiraios260": {
+   "t": "Peiraios 260 (furniture factory, Athens Festival venue)",
+   "l": "minor stop",
+   "p": [
+    "A factory shed on Pireos 260 that holds festival performances. Two doors away stands the pipe works of Hellenic Cosmos. Look at the sheds from the street first.",
+    "The Tsaousoglou furniture factory was built in 1960 and stopped in 1990. It has been a festival venue since 2005–06.",
+    "Like Athinais and the Fine Arts School, it is a 20th-century workshop given a second life.",
+    "Entrance depends on the programme."
+   ],
+   "s": "MDPI Heritage 4(4)"
+  },
+  "rouf-station": {
+   "t": "Rouf station and the \"Train in Rouf\"",
+   "l": "minor stop",
+   "p": [
+    "At Konstantinoupoleos and Amfipoleos, past the disused tracks, a steam locomotive and old Orient Express carriages are parked at a platform. Five of the station's eight platforms are disused.",
+    "The station was built in 1884 and was the main freight base of the Greek railways. Since 1997 the carriages have held a theatre, \"Train in Rouf\" (Τρένο στο Ρουφ).",
+    "It is a good place to see how the railway cuts the city, beside the old industrial strip of Pireos.",
+    "I have not checked whether you can walk onto the platforms outside performances."
+   ],
+   "s": "Wikipedia (Rouf railway station); This Is Athens (Treno sto Rouf)"
+  },
+  "epon-house": {
+   "t": "House where EPON was founded, 23 Feb 1943",
+   "l": "plaque",
+   "p": [
+    "A small interwar house at Doukissis Plakentias 3, beside EPON Square. In March 2026 the door was chained and plaster was falling. It looks like nothing.",
+    "On 23 February 1943, 25 delegates founded EPON, the united youth organisation of the Resistance, here. The state owns the house and it is listed.",
+    "The owner, Dimitratos, was executed in 1944 at the Sotiria wall, which is nearby.",
+    "Ta Nea reported in March 2026 that it risks collapse, so its state may change."
+   ],
+   "s": "Ta Nea (5 Mar 2026)"
+  },
+  "parthenon-cafe": {
+   "t": "Surrender of Athens site: Parthenon café building",
+   "l": "main stop",
+   "p": [
+    "At Kifisias 4, where Kifisias meets Alexandras, stands a small modernist block of 1936 with enclosed balconies. Two floors were added later. The ground floor held the café \"Parthenon\".",
+    "On 27 April 1941 the surrender of Athens to German forces was signed in this café. The owner was A. Glentzakis.",
+    "There is no famous monument; the interest is that a quiet corner block was the place where the capital changed hands.",
+    "I have not checked whether a plaque marks the spot."
+   ],
+   "s": "Ta Nea (20 Oct 2018)"
+  },
+  "park-of-freedom": {
+   "t": "Park of Freedom: ex-ESA junta interrogation centre",
+   "l": "main stop",
+   "p": [
+    "On Vasilissis Sofias in Ampelokipoi, the park hides a former ESA military police site. Look for the cells museum and the bust of Spyros Moustaklis.",
+    "The ESA used the buildings to interrogate opponents during the junta of 1967–74. It is now a public park and also hosts the Athens Book Space.",
+    "The cells are the part to look for.",
+    "Ask at the museum for visiting hours."
+   ],
+   "s": "This Is Athens; Alfavita; iefimerida; CNN Greece"
+  },
+  "hippokrateio": {
+   "t": "Original Hippokrateio building (ex-Marasleio Chemistry)",
+   "l": "minor stop",
+   "p": [
+    "At the end of Vasilissis Sofias, inside the hospital grounds, look for a Doric portico and surviving frescoes at the entrance. The small St Luke chapel of 1958 stands south of the grounds. The original building is almost swallowed by the 8-storey block.",
+    "It was built around 1880 by Kallias as the Marasleio chemistry building. From the 1920s it served as a refugee hospital.",
+    "The tall block was built in 1964–67.",
+    "It is a working hospital; be careful about entering."
+   ],
+   "s": "efsyn (hospital of the refugees)"
+  },
+  "sotiria": {
+   "t": "Sotiria sanatorium: 1913 pavilion and TB museum",
+   "l": "minor stop",
+   "p": [
+    "Inside the Sotiria hospital grounds, look for the Swiss-style chalet with its overhanging wooden roof. TB museum objects are shown in the Military Pavilion.",
+    "The pavilion dates from 1913. It measures 48 by 23 metres, had 55 beds and was funded through Venizelos with diaspora donations. It was used until 1969.",
+    "The complex was listed in 1987 and has 34 buildings on about 33 hectares.",
+    "The grounds belong to a working hospital. Restoration is planned and I could not verify when the museum is open."
+   ],
+   "s": "Ministry of Health (restoration study)"
+  },
+  "acropol-palace": {
+   "t": "Acropol Palace hotel",
+   "l": "minor stop",
+   "p": [
+    "A tall Art Nouveau corner building at Patision and Averof. It is shut and shabby, but its form is still clear.",
+    "Magiasis built it in 1926–28, and it served as a hotel until 1980. It is listed and unused.",
+    "It appears in footage of the 1973 uprising, since the Polytechnic is close.",
+    "Admire it from the street; I have no news on reuse."
+   ],
+   "s": "Athens Voice (Patision prewar houses)"
+  },
+  "patision61": {
+   "t": "Patision 61 (Papaleonardou building, Callas lived here)",
+   "l": "minor stop",
+   "p": [
+    "At Patision 61, on the corner with Skaramanga, stands the 1925 Papaleonardou building by Kitsikis. Maria Callas lived on the second floor. It was abandoned in 2016.",
+    "It was listed in 1989. The ornament is Art Nouveau on a corner plot.",
+    "Look from the opposite pavement. I could not confirm a plaque.",
+    "I did not verify the years Callas lived here."
+   ],
+   "s": "Athens Voice (Patision prewar houses)"
+  },
+  "patision346": {
+   "t": "Patision 346, \"oldest polykatoikia\"",
+   "l": "minor stop",
+   "p": [
+    "At Patision 346 and Laskaratou 2, check the entrance for a boot scraper and note the 70 cm stone walls. It is an eclectic block, not modernist.",
+    "Built around 1925 by Giannoulatos, a shipowner from Kefalonia. No plans survive.",
+    "The title of \"oldest polykatoikia\" is only a presumption, not a proven fact; treat it as a claim.",
+    "The register does not say what the rival claims are."
+   ],
+   "s": "Athens Voice; Alfavita"
+  },
+  "klonaridi": {
+   "t": "Villa Klonaridi and the Fix brewery site",
+   "l": "minor stop",
+   "p": [
+    "On Patision 326 a ruined villa stands next to the lot of the old Fix brewery. Look for the frescoes still on the walls. It is city-owned, neglected and vandalised.",
+    "It was the summer villa of the brewing brothers, built in the late 19th century. It is often attributed to Ziller, but that is unverified.",
+    "There was an attempt to demolish the villa in 2000. The brewery itself was bulldozed in August 2000.",
+    "Look only from the street; it is not safe."
+   ],
+   "s": "LiFO; efsyn; Athens Voice (Patision prewar houses)"
+  },
+  "bouboulinas": {
+   "t": "Bouboulinas 20–22 apartment complex",
+   "l": "minor stop",
+   "p": [
+    "At Bouboulinas 20–22, look for two columns of bay windows and peek through the entrance into three courtyards. The block has 46 flats and now houses Ministry of Culture services.",
+    "Kyprianos Biris designed this interwar block, called the Logothetopoulos building.",
+    "The register notes that the complex and the Logothetopoulos building may be the same block; I could not settle that.",
+    "Do not go beyond the entrance unless a service is open."
+   ],
+   "s": "This Is Athens (modern architecture timeline); LiFO"
+  },
+  "grigoropoulos": {
+   "t": "Alexandros Grigoropoulos shooting spot",
+   "l": "main stop",
+   "p": [
+    "A street corner at Tzavella and Mesolongiou in Exarchia. Look for the memorial on the street. People still leave flowers on the anniversary.",
+    "On 6 December 2008 a police guard shot Alexandros Grigoropoulos, 15, here. The killing started a national uprising, with riots in Athens and other cities for weeks.",
+    "Exarchia has been the centre of the movement since the Polytechnic of 1973, and the memorial shows it.",
+    "The exact corner is not confirmed in my sources, so the pin is approximate. Treat it with respect; it is a place of mourning."
+   ],
+   "s": "Register leads only. Map pin approximate"
+  },
+  "navarinou": {
+   "t": "Navarinou self-managed park",
+   "l": "minor stop",
+   "p": [
+    "At Navarinou and Zoodochou Pigis, a green lot behind iron railings. It was a parking lot until residents occupied it. The Yilmaz café faces it.",
+    "It is a self-managed park, kept by the neighbourhood.",
+    "It is one of the small signs of how Exarchia works as a community.",
+    "I do not know the date of the occupation; check locally."
+   ],
+   "s": "Register leads only"
+  },
+  "mouria": {
+   "t": "Mouria café (Η Μουριά)",
+   "l": "minor stop",
+   "p": [
+    "A corner café on Charilaou Trikoupi 87 that has been in the same place since 1915. It is a place to sit where the neighbourhood has sat for a century.",
+    "The register gives only that date.",
+    "Check the opening hours before you go."
+   ],
+   "s": "Register leads only"
+  },
+  "panellinio": {
+   "t": "Panellinio chess café (Πανελλήνιο)",
+   "l": "minor stop",
+   "p": [
+    "On Mavromichali 16, players sit with chess and tavli (backgammon) boards. The café dates from 1885 and moved from Panepistimiou to Kiafa and then to this address.",
+    "It is a place to sit and watch games, not a museum.",
+    "The only source is a 2016 LiFO article, so check that it is still open."
+   ],
+   "s": "LiFO (2016)"
+  },
+  "gezerlis": {
+   "t": "Gezerlis antiquarian bookshop (Γκεζερλής)",
+   "l": "minor stop",
+   "p": [
+    "Solonos 99 is a bookshop where about 90% of the stock is rare or very old. Look for the occult shelf and a 1905 diving manual.",
+    "There is a second shop at Themistokleous 23–25.",
+    "The details come from one LiFO article, so I have not verified the opening hours."
+   ],
+   "s": "LiFO"
+  },
+  "frenchschool": {
+   "t": "French School at Athens library",
+   "l": "minor stop",
+   "p": [
+    "Didotou 6 is a French research institute. Look at the 1870s building from the street; the gardens are open only occasionally.",
+    "The School's library is for researchers. The register does not say who may enter.",
+    "Ask at the door before you plan a visit."
+   ],
+   "s": "Register leads only"
+  },
+  "asyrmatos": {
+   "t": "Asyrmatos settlement and Vasilikioti workers' block",
+   "l": "main stop",
+   "p": [
+    "At the end of Kallisthenous, by Perifereiakos Filopappou, look for small stone houses of refugees. Their stones were carved for the Navy's wireless station (the \"asyrmatos\"). The Vasilikioti block bends along a steep curved plot.",
+    "The settlement dates from the 1950s. Elli Vasilikioti designed the block in 1967, with 55 flats and 8 shops. The Naval War College stands on the old wireless station site.",
+    "The register merges two places, the settlement and the block; they may need two pins.",
+    "Streets are steep and quiet, so it is best walked."
+   ],
+   "s": "LiFO (Athenian modernist architecture)"
+  },
+  "mets-complex": {
+   "t": "Mets complex (Theodosopoulos–Thanou)",
+   "l": "minor stop",
+   "p": [
+    "At Archimidous 63 and Dompoli in Mets, look at the stepped volumes. They are different from the usual flat block fronts.",
+    "It is early 1980s housing by Theodosopoulos and Thanou.",
+    "I know no more about it; the register has only these lines."
+   ],
+   "s": "LiFO (Athenian modernist architecture)"
+  },
+  "konstantinidis-karaoli": {
+   "t": "Konstantinidis block, Karaoli & Dimitriou 30",
+   "l": "minor stop",
+   "p": [
+    "The apartment block at Karaoli and Dimitriou 30 is by Aris Konstantinidis. It appears in LiFO's list of 21 modernist buildings.",
+    "Konstantinidis is one of the main Greek modernist architects. The register does not describe this block, so I cannot say what to look for."
+   ],
+   "s": "LiFO. Map pin approximate"
+  },
+  "thessaloi": {
+   "t": "Thessaloi, former tannery (Virsodepsio)",
+   "l": "minor stop",
+   "p": [
+    "On Melenikou in Votanikos, a former tannery now hosts rebetiko and jazz. The Prophet Daniel stream runs beside it.",
+    "The tannery was founded in 1896 and stopped in 1970. It became an arts venue in 1994.",
+    "It is worth a look from the street if no event is on.",
+    "Events are not verified, so check before going."
+   ],
+   "s": "LiFO; MDPI Heritage 4(4)"
+  },
+  "haseki-fountain": {
+   "t": "Haseki Ali fountain and aqueduct, Votanikos",
+   "l": "minor stop",
+   "p": [
+    "On Iera Odos, left of the Agricultural University gate, stands an old stone fountain. It is next to the botanical garden.",
+    "It belonged to the Ottoman governor Haseki Ali, whose residence and aqueduct fed the garden.",
+    "I have no date for the fountain; the register gives none."
+   ],
+   "s": "LiFO"
+  },
+  "hbh": {
+   "t": "HBH distillery complex",
+   "l": "minor stop",
+   "p": [
+    "On Pireos Avenue at Emmanouilidou, the HBH distillery is a listed factory from the mid-1880s.",
+    "It is privately owned and investors have shown interest.",
+    "You see it from the avenue only."
+   ],
+   "s": "TUC industrial heritage catalogue; To Vima"
+  },
+  "piraeus-mills": {
+   "t": "Piraeus Mills and EYROTA chimney",
+   "l": "minor stop",
+   "p": [
+    "A cylindrical mill chimney rises from the Piraeus Mills complex on Pireos at Nikolopoulou. It is a listed flour-mill complex.",
+    "It stands near HBH, so the two are seen on one walk.",
+    "I have no more details."
+   ],
+   "s": "TUC industrial heritage catalogue"
+  },
+  "st-eleftherios-gyzi": {
+   "t": "St Eleftherios, Gyzi",
+   "l": "main stop",
+   "p": [
+    "Look at the walls of the church on Momferatou in Gyzi for the reused stones. A tree-shaded paved forecourt sits in front. The stones came from the 1916 anathema.",
+    "In 1916 a crowd made a pile of stones at Pedion tou Areos, each thrown by a person cursing Eleftherios Venizelos. The church of 1930 used some of them; around 3,000 stones are said to have been left at the Pedion.",
+    "I did not verify why the church took this name; do not assume it was meant as a reversal of the curse.",
+    "Gyzi is a quiet neighbourhood; the church is easy to find."
+   ],
+   "s": "Athens Voice (Gyzi); CNN Greece (Gyzi)"
+  },
+  "papatrexas": {
+   "t": "Papatrexas block (film \"O Papatrexas\")",
+   "l": "minor stop",
+   "p": [
+    "At Ymittou 151–153 and Arivou, look at the marble steps and the big glass door from the film. They are intact.",
+    "The film was directed by Finos.",
+    "A Ta Nea article lists film houses of Athens, including this one."
+   ],
+   "s": "Ta Nea (2020)"
+  },
+  "hatzidakis-house": {
+   "t": "Hatzidakis house, Pangrati",
+   "l": "plaque",
+   "p": [
+    "Konstantinou Manou 3 is where the composer Manos Hatzidakis lived between 1936 and 1962. There is nothing else to see.",
+    "On the same walk are Seferis's house at Agras 20 and Varnalis's at Sp. Merkouri 27."
+   ],
+   "s": "LiFO (Pangrati walk)"
+  },
+  "kynosargous": {
+   "t": "St George on Kynosargous hill",
+   "l": "minor stop",
+   "p": [
+    "A small chapel on a hilltop on the border of Neos Kosmos and Dafni. Look out over the Athens basin from here.",
+    "The hill is on the site of the ancient Kynosarges gymnasium, a place where Antisthenes is said to have taught (general knowledge, not from the sources here).",
+    "The pin is approximate; the register gives no street address."
+   ],
+   "s": "LiFO (eight places of Neos Kosmos); Ta Nea (hills of the centre). Map pin approximate"
+  },
+  "sansrival": {
+   "t": "Hotel Sans Rival",
+   "l": "minor stop",
+   "p": [
+    "At Liosion and K. Palaiologou stands a long-abandoned hotel. It is under refit as the Brown Hotel, so expect scaffolding.",
+    "The Politis brothers from Melissopetra opened it in 1926.",
+    "It belongs to the story of Liosion Street, which Athens Voice describes as rising and falling.",
+    "The refit may erase what you see, so go soon."
+   ],
+   "s": "Athens Voice (Liosion)"
+  },
+  "pedion-areos": {
+   "t": "Pedion tou Areos war memorials",
+   "l": "minor stop",
+   "p": [
+    "The park has busts of heroes and monuments scattered under the trees, and an outdoor theatre. Look for the statue of Ypsilantis.",
+    "The Ypsilantis statue is described as the only male version of the \"Sleeping Woman\" type in Greece. His remains were brought from Vienna in 1964.",
+    "The anathema stones of 1916 were piled here (see St Eleftherios)."
+   ],
+   "s": "This Is Athens (Kypseli guide)"
+  },
+  "substation": {
+   "t": "PPC substation, 3rd Septemvriou 111",
+   "l": "minor stop",
+   "p": [
+    "At 3rd Septemvriou 111, near Victoria Square, a concrete substation of the Public Power Corporation (ΔΕΗ). It is brutalist and built of heavy forms.",
+    "It was built in 1971–77 and is in the EIE modern-architecture archive."
+   ],
+   "s": "EIE modern architecture archive; This Is Athens"
+  },
+  "leoforos-stadium": {
+   "t": "Leoforos stadium (Apostolos Nikolaidis)",
+   "l": "minor stop",
+   "p": [
+    "On Leoforos Alexandras 160, the stand and the terraces are visible from outside. Panathinaikos have moved away, so it is largely disused.",
+    "The ground dates from the 1920s.",
+    "It stands near the Prosfygika, so both fit one walk."
+   ],
+   "s": "This Is Athens (Ampelokipoi guide)"
+  },
+  "shaft1": {
+   "t": "Hadrian aqueduct access shaft 1, Agios Dimitrios Square",
+   "l": "minor stop",
+   "p": [
+    "There is a hatch on Agios Dimitrios Square in Ampelokipoi. It leads down about 8.4 m to a chlorination chamber of Hadrian's aqueduct.",
+    "The tunnel was re-found here in 1847. NTUA studies say the aqueduct still runs under Patisia, Kypseli and Kolonaki.",
+    "You see only the hatch."
+   ],
+   "s": "NTUA ITIA (Hadrian aqueduct report)"
+  },
+  "agioi-pantes": {
+   "t": "All Saints, Tsocha 39",
+   "l": "minor stop",
+   "p": [
+    "At Tsocha 39 the church sits about 2 m below the street. Look down to see it.",
+    "It is an 11th-century church on a sanctuary of Celestial Aphrodite. Marble doves were found in 1815."
+   ],
+   "s": "LiFO English (unnoticed places, part B)"
+  },
+  "podoniftis": {
+   "t": "Podoniftis stream walk",
+   "l": "minor stop",
+   "p": [
+    "The stream is first open under the trees on Chalkidos Street. Look for the stone bridge at the entrance of Nea Filadelfeia and the ravine, where the Spilia taverna has a terrace.",
+    "After the 1994 flood much of it was put in a concrete channel. Along Perissou you can see eucalyptus, figs, reeds, fish and herons.",
+    "The pin is rough, and the route runs between Ano Patisia (Ag. Varvara), Chalkidos, Perissou and Ionias."
+   ],
+   "s": "Register leads (coordinates rough)"
+  },
+  "plato-academy": {
+   "t": "Plato's Academy Park",
+   "l": "main stop",
+   "p": [
+    "A park in a residential area. Look for the ruins of the Sacred House, the Gymnasium and the Peristyle.",
+    "This is the site of Plato's school, founded in the 4th century BC (general knowledge).",
+    "A museum is planned. I could not verify the status of the museum.",
+    "Read the signs; the ruins are low."
+   ],
+   "s": "This Is Athens (Sepolia–Kolonos guide)"
+  },
+  "lapathiotis": {
+   "t": "Lapathiotis house (ruin)",
+   "l": "minor stop",
+   "p": [
+    "At Oikonomou 30, on the corner of Koundouriotou in Exarchia, stands a ruined house. It is a protected monument (1984) and in ruins.",
+    "It was the house of the poet Napoleon Lapathiotis.",
+    "The pin is approximate."
+   ],
+   "s": "Register leads only. Map pin approximate"
+  }
+ },
+ "offmap": [],
+ "offguide": {}
+}
