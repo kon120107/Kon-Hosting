@@ -3,7 +3,7 @@
 **Phase:** 2 — merge. Discovery CLOSED: 603 searches (73% Greek), 45 finds files, 1,795 raw rows (8 K),
 ~1,540 rough clusters (raw.json via merge_finds.py). Details: LOG.md.
 
-**Now:** register lanes, one per zone (REGISTER-BRIEF.md) → register/<zone>.md with keep = core/extra/daytrip/drop,
+**Now (2026-12-03 ~15:45 Sofia):** registers done for 8 zones (centre still running); combine_register.py → register.json (resolve.json = cross-zone duplicate decisions); pin lanes running for 8 zones (PIN-BRIEF.md → pins/<zone>.json, inputs pins/todo-<zone>.json). Guide lanes next (GUIDE-BRIEF.md → guides/<lane>.json). Earlier: register lanes, one per zone (REGISTER-BRIEF.md) → register/<zone>.md with keep = core/extra/daytrip/drop,
 id, k, v (A brutalist/abandoned, B quick history, C thinkers), ip, f, coords, address, facts, sources.
 
 **Next:**

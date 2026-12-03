@@ -121,6 +121,6 @@ Counts: core 35 / extra 55 / daytrip 0 / drop 13. Origin among kept: S 90 / K 0 
 - Voutsinas villa (Cholargos): wikiwand says plaque at entrance, athensvoice says demolished.
 - Myth flags: Pericles born in Cholargos (no; ancient deme near Ilion); Plethon taught at Kaisariani (probably not); Demokritos and Goudi sites restricted, only visible from outside.
 - Unverified: Smyrnis 10 bullet holes (single witness account); Charama is closed awaiting restoration; Dekemvriana junction names no individual buildings.
-- Core quota used: 35 (upper end). If the build needs to trim, drop first: army-park? no (keep); candidates are fahrenheit451, theology-school (interest only), st-george-dafni, amaryllis-cinema.
+- Core quota used: 35 (upper end). If the build needs to trim, demote first: fahrenheit451, theology-school (interest only), st-george-dafni, amaryllis-cinema.
 - Pin coordinates for rows with no source coordinates (many Cholargos/Zografou extras) are approximate.
 - Shared /tmp/reg was used by another lane at the same time (north) and some of its files may have been overwritten by mine (extra.txt, drops.txt, extra2.txt names); I moved to a private dir after noticing.
