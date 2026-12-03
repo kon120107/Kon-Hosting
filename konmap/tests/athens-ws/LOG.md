@@ -7,10 +7,11 @@ Kon fills in the usage lines; the chats fill in the rest. One row per chat sessi
 | 1 / wave 1 (18 lanes) | 2026-11-30, 08:30– | 200 / 0 (+~50 refused by the per-turn cap) | 136 (68%) | ~283 ok / ~330 tried | 0 | ~450 URLs / ~250 domains (lane sums, not deduped) | 819 S / 3 K (raw, before dedup) | 0 | |
 | 1 / wave 2 (12 lanes, Sonnet) | 2026-11-30, 10:56– | 180 / 0 | 140 (78%) | ~290 ok | 0 | ~300 URLs / ~150 domains (lane sums) | 599 S / 1 K (raw) | 0 | |
 | 1 / wave 3 (12 lanes, Sonnet) | 2026-11-30, 11:03– | 179 / 0 | 131 (73%) | ~260 ok | 0 | lane sums | 312 S / 5 K (raw, many are upgrades of leads) | 0 | |
+| 2 / wave 4 (3 lanes, Sonnet) | 2026-12-03, 14:12– | 44 / 0 | 34 (77%) | ~59 ok | 0 | lane sums | 56 S / 0 K | 0 | |
 
 ## Totals
-- Searches (Greek %): 559 (407 Greek, 73%) after wave 3 · Fetches: ~570 ok · Places: 0 · URLs/domains: lane sums only, dedup at merge
-- Register: raw finds 1,730 S / 9 K / 1,739 (before dedup) · Stops: · Walks: · Tours: · Day trips: · Plans:
+- Searches (Greek %): **603 (441 Greek, 73%) — discovery closed after wave 4** · Fetches: ~570 ok · Places: 0 · URLs/domains: lane sums only, dedup at merge
+- Register: raw finds 1,787 S / 8 K / 1,795 rows → ~1,540 clusters by merge_finds.py (before manual dedup) · Stops: · Walks: · Tours: · Day trips: · Plans:
 
 ## Coverage (theme × zone, filled at the end)
 Where the method found plenty, where it came up thin, and why (blocked sites, language, no catalogue).
@@ -37,3 +38,8 @@ Where the method found plenty, where it came up thin, and why (blocked sites, la
   film-song 15/11/43 · micro-history 15/10/38 · leads-inner 14/9/22 · leads-outer 15/13/19. New-find yield fell sharply
   (lanes report most big names already present) — first sign of saturation for the broad themes. Dead ends recorded in
   each file. Search tool often returned titles only, so most facts come from fetched pages.
+- Wave 4 (gaps): water-byzantine 14/9/44 · gaps-west-inner 15/13/6 · gaps-coast-mountains 15/12/6. Two of three lanes
+  found ~75 of their source names already present → discovery declared saturated for what the web shows, except
+  the gaps each file lists (Second Cemetery, Kypseli shelters, Sounion/Salamis batteries, Mesogeia church PDFs).
+- Merge: merge_finds.py parses all finds tables into raw.json with rough duplicate clusters; register lanes per zone
+  (REGISTER-BRIEF.md) make the real decisions.
