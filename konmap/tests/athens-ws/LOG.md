@@ -11,9 +11,18 @@ Kon fills in the usage lines; the chats fill in the rest. One row per chat sessi
 
 ## Totals
 - Searches (Greek %): **603 (441 Greek, 73%) — discovery closed after wave 4** · Fetches: ~570 ok · Places: 0 · URLs/domains: lane sums only, dedup at merge
-- Register: raw finds 1,787 S / 8 K / 1,795 rows → ~1,540 clusters by merge_finds.py (before manual dedup) · Stops: · Walks: · Tours: · Day trips: · Plans:
+- Register: kept 1,125 (S 1,120 / K 5) of which core 352 → 347 stops after dedup; daytrip 22 · raw finds 1,787 S / 8 K / 1,795 rows → ~1,540 clusters by merge_finds.py (before manual dedup) · **Stops: 347** (121 main; 142 approximate pins, 212 with place id) · Walks: 38 (4 car days) · Tours: 14 · Day trips: 22 · Plans: 2 (3–5 days, 1 day; tastes Classic / Uncommon / To see / Story)
 
 ## Coverage (theme × zone, filled at the end)
+Stops per zone: centre 99, east 34, inner 50, mountains 20, north 41, piraeus 38, south 36, west 29.
+- Plenty: centre (all themes), occupation/resistance, industry along Piraeus St and Piraeus, refugee housing, modernist
+  buildings by architect (once lanes fetched list articles: lifo, archetype, bonflaneur), churches, cemeteries.
+- Thin: Cold War (almost nothing Attica-specific online), suburban cemeteries (Second, Peristeri, Vyronas), public
+  libraries outside the centre, novel settings, Sounion/Salamis batteries, Mesogeia (sources are PDFs not reached).
+- Why: (1) the search tool often returned titles/links only, so facts came from fetched pages; (2) subagent fetches of
+  Wikipedia and some sites failed on permission prompts that timed out, and in the guide phase most fetches were
+  refused, so **guides are written from the register rows (search-sourced facts) plus flagged general knowledge**, not
+  from re-reading sources; (3) the 200-searches-per-turn cap forced 4 waves.
 Where the method found plenty, where it came up thin, and why (blocked sites, language, no catalogue).
 
 ## Notes
@@ -43,3 +52,9 @@ Where the method found plenty, where it came up thin, and why (blocked sites, la
   the gaps each file lists (Second Cemetery, Kypseli shelters, Sounion/Salamis batteries, Mesogeia church PDFs).
 - Merge: merge_finds.py parses all finds tables into raw.json with rough duplicate clusters; register lanes per zone
   (REGISTER-BRIEF.md) make the real decisions.
+- Build (2026-12-03): register lanes ×9 → combine_register.py (+ register/resolve.json cross-zone dedup) → pin lanes
+  ×9 (Google Places; 205 exact, 142 approximate) → guide lanes ×9 → assemble.py → walks.py (proximity clustering,
+  every stop on one walk) → tours.py (keyword-selected themed tours, hand-written texts; plans from walks) →
+  build_city.py → check_city.py OK (soft warnings: car-day lengths, 12 stops >300 m from mapped streets on Penteli /
+  Elliniko / Vouliagmeni). Published to the KonMap Lab (version 1796305764-ddfe).
+- Used a usage window: register lanes hit the 5-hour limit once (resumed after reset).

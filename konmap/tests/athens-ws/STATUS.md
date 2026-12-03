@@ -1,14 +1,14 @@
 # Athens exhaustive-search test — status (handoff between chats)
 
-**Phase:** 2 — merge. Discovery CLOSED: 603 searches (73% Greek), 45 finds files, 1,795 raw rows (8 K),
-~1,540 rough clusters (raw.json via merge_finds.py). Details: LOG.md.
+**Phase:** 3 — first full build DONE and published (2026-12-03). city.json: 347 stops, 38 walks (4 car days),
+14 tours, 22 day trips, 2 plans; check_city.py OK. Lab version 1796305764-ddfe. Totals and coverage: LOG.md.
 
-**Now (2026-12-03 ~15:45 Sofia):** registers done for 8 zones (centre still running); combine_register.py → register.json (resolve.json = cross-zone duplicate decisions); pin lanes running for 8 zones (PIN-BRIEF.md → pins/<zone>.json, inputs pins/todo-<zone>.json). Guide lanes next (GUIDE-BRIEF.md → guides/<lane>.json). Earlier: register lanes, one per zone (REGISTER-BRIEF.md) → register/<zone>.md with keep = core/extra/daytrip/drop,
-id, k, v (A brutalist/abandoned, B quick history, C thinkers), ip, f, coords, address, facts, sources.
+**Pipeline (re-run in order from konmap/tests/athens-ws):** merge_finds.py → (register lanes) → combine_register.py →
+(pin + guide lanes) → assemble.py → walks.py → tours.py → build_city.py → `python3 konmap/tools/check_city.py athens-ws`.
 
-**Next:**
-1. Combine register/*.md → register.md (totals S vs K, core count ≥ 320).
-2. Pins in lanes (places_search; return id, name, lat, lon, address, pid, status, 2026 news) → pins/<zone>.json.
-3. Guides in lanes (from register rows + fetching their sources) → guides/<zone>.json.
-4. Build city.json by zone (stops, guides, walks), check_city.py, publish to the KonMap Lab, push.
-5. Tours, day trips (offmap), plans, f; final coverage table in LOG.md.
+**Known weaknesses / next if Kon wants:**
+1. Guides were written without re-fetching sources (fetches refused in subagents): fact-check pass on main stops.
+2. 142 approximate pins (pin 'a'), mostly plaques, small memorials, cemetery tombs.
+3. Walk names are auto-generated from nearest neighbourhood ("X to Y"); hours-based dset only from 'when' text.
+4. Tours are keyword-picked: review stop choice per tour; write per-stop tour notes (now = blurb).
+5. Comparison with the old Research-tool map (~280 stops) — Kon to do.

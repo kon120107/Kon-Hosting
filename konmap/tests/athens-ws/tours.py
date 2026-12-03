@@ -76,7 +76,7 @@ T = [
                 'Later scars belong to the 1973 Polytechnic uprising and to fires such as the Minion department store in 1980.'],
          how='Mostly central; Kaisariani by bus.'),
     dict(id='junta', kind='theme', theme='The junta 1967–74', era='1967–1974', color='#37474f',
-         name='The colonels\' Athens: 1967–74', tags=['History', 'Cold War'], exclude=('acropol-palace', 'patision-abandoned'),
+         name='The colonels\' Athens: 1967–74', tags=['History', 'Cold War'], exclude=('acropol-palace', 'patision-abandoned', 'moralis-reliefs', 'euonymos-theatre'),
          rx=r'junta|colonel|1967|1973|polytechnic|\besa\b|papadopoulos|anti-dictator|bakoyannis|oropos',
          intro='Tanks at Goudi, the ESA cells on Vasilissis Sofias, the Polytechnic gate: the dictatorship\'s map of Athens.',
          story=['The coup of 21 April 1967 started from Goudi. The military police (ESA) ran its interrogation centre where the Park of Freedom is now.',
