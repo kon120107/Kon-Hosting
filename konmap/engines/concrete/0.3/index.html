@@ -1277,6 +1277,12 @@ details.tstory[open]>summary::before{content:"\25BE  "}
 .lgp{flex:none;width:32px;display:grid;place-items:center}
 .lgp .pin svg{width:60%;height:60%}
 .lgt{margin:0;font-size:12.5px;color:var(--muted)}
+/* sliders: grab the knob to move; a touch on the track scrolls the panel instead of jumping */
+input[type=range]{-webkit-appearance:none;appearance:none;background:transparent;height:30px;pointer-events:none;touch-action:pan-y}
+input[type=range]::-webkit-slider-runnable-track{height:4px;border-radius:2px;background:#c7c7cc}
+input[type=range]::-moz-range-track{height:4px;border-radius:2px;background:#c7c7cc}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:26px;height:26px;margin-top:-11px;border-radius:50%;background:#1d1d1f;border:3px solid #fff;box-shadow:0 0 0 1px #8e8e93;pointer-events:auto;cursor:grab}
+input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:#1d1d1f;border:3px solid #fff;box-shadow:0 0 0 1px #8e8e93;pointer-events:auto;cursor:grab}
 </style>
 <div id="app">
   <aside id="side" aria-label="Routes, places and events">
@@ -1319,6 +1325,7 @@ details.tstory[open]>summary::before{content:"\25BE  "}
         <div class="tg">
           <label><input type="checkbox" id="xMinor" checked> Minor stops</label>
           <label><input type="checkbox" id="xOpt" checked> Optional add-ons</label>
+          <label><input type="checkbox" id="xThin" checked> Fewer pins when zoomed out</label>
         </div>
       </div>
       <details class="box"><summary>Kinds of place <span class="sm" id="kindsN"></span></summary><div class="inner">
@@ -1757,7 +1764,7 @@ if(PLANS_ALL.length){
 // ---------- shared state ----------
 var mode='routes', focus=null;   // focus: {type:'route'|'kept'|'walk', id}
 var gen=[], genFocus=null, startPt=null, startMk=null, picking=false;
-var X={day:String(TDOW),q:'',minor:true,opt:true,saved:false,hideV:false,ver:'any',kinds:{}};
+var X={day:String(TDOW),q:'',minor:true,opt:true,thin:sget(SK+'thin',true)!==false,saved:false,hideV:false,ver:'any',kinds:{}};
 KORD.forEach(function(k){ X.kinds[k]=true; });
 var RD={day:String(TDOW),q:''};
 var MF={vis:'fade',hideFaded:false,starOnly:false};   // visited: show | fade | hide
@@ -2034,19 +2041,41 @@ function routeLine(r,on,dim){
   $('kinds').innerHTML=KORD.map(function(k){ return '<label><input type="checkbox" id="k-'+k+'" data-k="'+k+'" checked><span class="kg" style="background:'+KCOL[k]+'">'+glyph(k)+'</span><span>'+esc(KNAME[k])+'</span><span class="c">'+(cnt[k]||0)+'</span></label>'; }).join('');
 })();
 function syncKinds(){ var on=KORD.filter(function(k){return X.kinds[k];}).length; $('kindsN').textContent=on===KORD.length?'all':on+' of '+KORD.length; KORD.forEach(function(k){ $('k-'+k).checked=X.kinds[k]; }); }
+// ---------- fewer pins when zoomed out (6 Dec 2026) ----------
+// A pin is kept only if no more important pin sits within R px of it, so dense areas thin out and sparse ones keep
+// everything; pins outside (and well around) the view are not drawn. Starred pins are always kept. Zoom 16+ shows all.
+// c: [{s, dim, w}] (w = extra weight; 100+ = always keep). Returns {keep, hidden}.
+function thinPins(c){
+  var z=map.getZoom(); if(!X.thin || z>=16) return {keep:c,hidden:0};
+  var R=z<12.5?44:z<13.5?36:z<14.5?28:20, vb=map.getBounds().pad(0.5), keep=[], hidden=0;
+  c.forEach(function(x){ var s=x.s; x.in=vb.contains([s.lat,s.lon]); if(x.in) x.p=map.latLngToContainerPoint([s.lat,s.lon]);
+    x.W=(x.w||0)+(mk(s.id).s?100:0)+scoreRaw(s); });
+  c=c.filter(function(x){ return x.in; }).sort(function(a,b){ return b.W-a.W; });
+  c=c.filter(function(x){
+    if(x.W<100) for(var i=0;i<keep.length;i++){ var dx=keep[i].p.x-x.p.x, dy=keep[i].p.y-x.p.y; if(dx*dx+dy*dy<R*R){ hidden++; return false; } }
+    keep.push(x); return true;
+  });
+  return {keep:c,hidden:hidden};
+}
 function drawExplore(){
   pinLG.clearLayers(); lineLG.clearLayers();
   var inW={}, shown=0, lit=0;
   if(genFocus!==null && gen[genFocus]) gen[genFocus].stops.forEach(function(s,i){ inW[s.id]=i; });
+  var cand=[];
   sights.forEach(function(s){
     if(!exploreVis(s)) return;
     shown++;
     var dim=closedOn(s,X.day)||!qOk(s,X.q)||(genFocus!==null && inW[s.id]==null);
     if(!dim) lit++;
-    setPin(s._m,{id:s.id,color:KCOL[s.k],size:s.main?26:20,glyph:s.k,opt:s.opt||s.ropt,cls:dim?' dim':'',num:inW[s.id]!=null?inW[s.id]+1:null,top:s.main});
+    cand.push({s:s,dim:dim});
+  });
+  cand.forEach(function(c){ c.w=(inW[c.s.id]!=null?100:0)+(c.dim?-10:0); });
+  var th=thinPins(cand); cand=th.keep; var hidden=th.hidden;
+  cand.forEach(function(c){ var s=c.s;
+    setPin(s._m,{id:s.id,color:KCOL[s.k],size:s.main?26:20,glyph:s.k,opt:s.opt||s.ropt,cls:c.dim?' dim':'',num:inW[s.id]!=null?inW[s.id]+1:null,top:s.main});
     pinLG.addLayer(s._m);
   });
-  $('xCount').textContent='Showing '+shown+' of '+sights.length+' places'+(lit<shown?', '+lit+' lit':'')+'.';
+  $('xCount').textContent='Showing '+shown+' of '+sights.length+' places'+(lit<shown?', '+lit+' lit':'')+'.'+(hidden?' '+hidden+' hidden at this zoom; zoom in to see them.':'');
   drawWalks();
 }
 var WCOL=(function(){ var c=[]; (NR||[]).forEach(function(r){ if(r.color && c.indexOf(r.color)<0) c.push(r.color); }); return c.length>=4?c:['#e6194b','#3cb44b','#4363d8','#f58231','#911eb4','#469990','#9A6324','#800000']; })();
@@ -2467,7 +2496,7 @@ function setMode(m){
 function fitMode(){
   if(mode==='events'){ var p=EV.filter(function(e){return e._m&&evPass(e);}); if(p.length) flyBounds(L.latLngBounds(p.map(function(e){return [e.la,e.lo];})).pad(.05),{padding:[20,20],maxZoom:13,duration:.5}); }
   else if(focus) fitList(focusList());
-  else flyBounds(window.innerWidth<820?CITY:CORE,{padding:[6,6],duration:.5});
+  // otherwise keep the view where it is (the last position and zoom are remembered)
 }
 $('tRoutes').addEventListener('click',function(){setMode('routes');});
 $('tExplore').addEventListener('click',function(){setMode('explore');});
@@ -3648,6 +3677,11 @@ $('storewarn').hidden=STORE_OK;
 moveMarkFilter(); panelLabel();
 $('hint').textContent=HINT.routes;
 map.on('zoomend',setBase);
+$('xThin').checked=X.thin;
+document.addEventListener('change',function(e){ var id=e.target&&e.target.id; if(id!=='xThin'&&id!=='sThin') return;
+  X.thin=e.target.checked; sset(SK+'thin',X.thin); ['xThin','sThin'].forEach(function(j){ if($(j)) $(j).checked=X.thin; }); refresh(); });
+(function(){ var tt=0; map.on('moveend',function(){ if(!X.thin||(mode!=='explore'&&mode!=='sites')) return; clearTimeout(tt);
+  tt=setTimeout(function(){ if(mode==='explore') drawExplore(); else if(mode==='sites') spDraw(); if(typeof stopLabels==='function') stopLabels(); },120); }); })();
 (function(){ // reopen where you left off (position + zoom), per city; falls back to the whole-city view
   var v=sget(SK+'view',null), ok=false;
   if(v && v.c && isFinite(v.c[0]) && isFinite(v.c[1]) && isFinite(v.z) && CITY.pad(0.6).contains(L.latLng(v.c[0],v.c[1]))){
@@ -3655,6 +3689,9 @@ map.on('zoomend',setBase);
   }
   if(!ok) map.fitBounds(window.innerWidth<820?CITY:CORE,{padding:[6,6]});
   var th=0; map.on('moveend zoomend',function(){ clearTimeout(th); th=setTimeout(function(){ var c=map.getCenter(); sset(SK+'view',{c:[+c.lat.toFixed(6),+c.lng.toFixed(6)],z:map.getZoom()}); },400); });
+  function saveNow(){ try{ var c=map.getCenter(); sset(SK+'view',{c:[+c.lat.toFixed(6),+c.lng.toFixed(6)],z:map.getZoom()}); }catch(e){} }
+  document.addEventListener('visibilitychange',function(){ if(document.visibilityState==='hidden') saveNow(); });
+  window.addEventListener('pagehide',saveNow);
 })();
 setBase();
 initGL();
@@ -3775,6 +3812,7 @@ HINT.sites='Every place on its own. Search, or set a point to see what is near i
     '<div class="sec">Near a point</div>'+
     '<div class="btnrow"><button type="button" class="ghost sm" id="sMe">Use my location</button><button type="button" class="ghost sm" id="sPick">Pick on map</button><button type="button" class="ghost sm" id="sClr" hidden>Clear</button></div>'+
     '<label class="f" id="sRadL" hidden>Within <span><output id="oR"></output> km</span><input type="range" id="sR" min="0.2" max="5" step="0.1"></label>'+
+    '<div class="tg"><label><input type="checkbox" id="sThin"> Fewer pins when zoomed out</label></div><p class="note" id="sThinN"></p>'+
     '<p class="note" id="sCount"></p><ul class="splist" id="sList"></ul>';
   $('pEvents').parentNode.insertBefore(p,$('pEvents'));
   b.addEventListener('click',function(){ setMode(SP.sub==='study'?'study':'sites'); });
@@ -3789,12 +3827,17 @@ function spIn(s){ return !SP.pt || spDist(s)<=SP.r; }
 function spDraw(){
   pinLG.clearLayers(); lineLG.clearLayers(); walkLG.clearLayers(); spLG.clearLayers();
   if(map.hasLayer(evLG)) map.removeLayer(evLG);
+  var cand=[];
   sights.forEach(function(s){
     if(!markVis(s.id)||!rkPass(s)) return;
-    var lit=spIn(s)&&qOk(s,SP.q), big=lit&&!!SP.pt;
-    setPin(s._m,{id:s.id,color:KCOL[s.k],size:big?(s.main?28:22):(s.main?24:18),glyph:s.k,cls:lit?'':' dim',top:s.main});
+    var lit=spIn(s)&&qOk(s,SP.q); cand.push({s:s,lit:lit,w:lit?0:-10});
+  });
+  var th=thinPins(cand); if($('sThin')) $('sThin').checked=X.thin;
+  th.keep.forEach(function(c){ var s=c.s, big=c.lit&&!!SP.pt;
+    setPin(s._m,{id:s.id,color:KCOL[s.k],size:big?(s.main?28:22):(s.main?24:18),glyph:s.k,cls:c.lit?'':' dim',top:s.main});
     pinLG.addLayer(s._m);
   });
+  if($('sThinN')) $('sThinN').textContent=th.hidden?th.hidden+' pins hidden at this zoom; zoom in to see them.':'';
   if(SP.pt){
     spLG.addLayer(L.circle([SP.pt.lat,SP.pt.lon],{pane:'lines',radius:SP.r*1000,color:tok('--fg'),weight:1.5,dashArray:'5 6',fillOpacity:.05,interactive:false}));
     spLG.addLayer(L.marker([SP.pt.lat,SP.pt.lon],{pane:'dots',keyboard:false,interactive:false,zIndexOffset:2000,icon:L.divIcon({className:'pinwrap',iconSize:[22,22],iconAnchor:[11,11],html:'<div class="startpin"></div>'})}));
