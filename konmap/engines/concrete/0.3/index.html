@@ -4531,6 +4531,167 @@ if(CFG.basicsFile){ (function(){
   fetch(CFG.basicsFile).then(function(r){ if(!r.ok) throw new Error('basics '+r.status); return r.json(); }).then(function(d){ BX.d=d; if(d.label) $('bxLbl').textContent=d.label; sync(); if(BX.on) refresh(); }).catch(function(e){ console.error(e); wrap.hidden=true; });
   sync();
 })(); }
+// ---- module transit (7 Dec 2026, first on Copenhagen): a "Transit" tab with fare zones, lines and stations ----
+// Only for a city whose city.json cfg has transitFile. The zones are painted over the streets with dashed borders and
+// their numbers. Tap a station (or a zone) to start from it: every zone is then coloured by how many zones a ticket from
+// there needs, counted in rings (start zone = 1, each ring out +1, never fewer than 2). Tap a second station for the
+// count and an approximate price. A city with no places opens straight on Transit, with Routes and Sites hidden.
+if(CFG.transitFile){ (function(){
+  var TR={d:null, from:null, to:null, lines:sget(SK+'trlines',true)!==false};
+  var noPlaces=!sights.length;
+  map.createPane('tzones'); map.getPane('tzones').style.zIndex=165;
+  var tzRen=L.svg({pane:'tzones',padding:.5});
+  var zLG=L.layerGroup(), lnLG=L.layerGroup(), stLG=L.layerGroup(), zlLG=L.layerGroup(), stlLG=L.layerGroup();
+  var SOFT=['#5b8fd6','#e8913a','#5fb36a','#b06cc0','#d9c23a'], HEAT={2:'#2e9e5b',3:'#e0b100',4:'#ee7a1a',5:'#d6322b',6:'#8a2bb5',7:'#4b4f57'};
+  HINT.transit='Tap the station you start from: zones turn coloured by how many zones the ticket is. Tap a second station for the price.';
+  function Z(z){ return TR.d.zones.filter(function(x){ return x.z===z; })[0]; }
+  function stBy(n){ return TR.d.stations.filter(function(s){ return s.n===n; })[0]; }
+  function dist(start){ var d={}, q=start.slice(); start.forEach(function(z){ d[z]=0; });
+    while(q.length){ var n=[]; q.forEach(function(z){ (TR.d.adj[z]||[]).forEach(function(w){ if(d[w]==null){ d[w]=d[z]+1; n.push(w); } }); }); q=n; } return d; }
+  function count(fromZ,toZ){ var d=dist(fromZ), m=99; toZ.forEach(function(z){ if(d[z]!=null) m=Math.min(m,d[z]); }); return m===99?null:Math.max(2,m+1); }
+  function price(n,k){ var p=TR.d.prices&&TR.d.prices[k]; return p&&p[n]?p[n]+' kr':'–'; }
+  function inPoly(pt,p){ var x=pt[1],y=pt[0],ins=false; for(var i=0,j=p.length-1;i<p.length;j=i++){ var xi=p[i][1],yi=p[i][0],xj=p[j][1],yj=p[j][0]; if(((yi>y)!==(yj>y))&&(x<(xj-xi)*(y-yi)/(yj-yi)+xi)) ins=!ins; } return ins; }
+  function zoneAt(ll){ var r=[]; TR.d.zones.forEach(function(z){ if(z.polys.some(function(p){ return inPoly(ll,p); })) r.push(z.z); }); return r; }
+  // four soft colours so neighbouring zones differ when no start is chosen
+  var COL={};
+  function colour(){ var zs=TR.d.zones.map(function(z){ return z.z; }).sort(function(a,b){ return (TR.d.adj[b]||[]).length-(TR.d.adj[a]||[]).length; });
+    zs.forEach(function(z){ var used={}; (TR.d.adj[z]||[]).forEach(function(w){ if(COL[w]!=null) used[COL[w]]=1; }); var c=0; while(used[c]) c++; COL[z]=c%SOFT.length; }); }
+
+  // tab + pane
+  var seg=document.querySelector('.tabs .seg[role=tablist]');
+  var tb=document.createElement('button'); tb.id='tTransit'; tb.type='button'; tb.setAttribute('role','tab'); tb.setAttribute('aria-selected','false'); tb.textContent='Transit';
+  seg.insertBefore(tb,$('tEvents'));
+  if(noPlaces){ ['tRoutes','tExplore','tSites'].forEach(function(id){ if($(id)) $(id).hidden=true; }); }
+  function segCols(){ var n=0; each(seg.querySelectorAll('button'),function(x){ if(!x.hidden) n++; }); seg.style.gridTemplateColumns='repeat('+n+',1fr)'; seg.style.display=n<2?'none':''; }
+  segCols(); setTimeout(segCols,0);
+  var p=document.createElement('div'); p.className='pane'; p.id='pTransit'; p.hidden=true;
+  p.innerHTML='<div class="trres" id="trRes"></div>'+
+    '<div class="trpick"><label class="f">From<input id="trFrom" type="search" list="trList" placeholder="Station" autocomplete="off"></label>'+
+    '<label class="f">To<input id="trTo" type="search" list="trList" placeholder="Station" autocomplete="off"></label><datalist id="trList"></datalist></div>'+
+    '<div class="btnrow"><button type="button" class="ghost sm" id="trHere">From where I am</button><button type="button" class="ghost sm" id="trClear">Clear</button></div>'+
+    '<div class="sec">Zones from your start</div><div class="trleg" id="trLeg"></div>'+
+    '<div class="sec">Price (adult)</div><table class="trtab" id="trTab"></table>'+
+    '<div class="sec">Lines</div><label class="tgl"><input type="checkbox" id="trLines"> Show lines</label><div class="trleg" id="trLn"></div>'+
+    '<p class="note" id="trNote"></p>';
+  $('pEvents').parentNode.insertBefore(p,$('pEvents'));
+  var st=document.createElement('style');
+  st.textContent='.trres{border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:0 0 10px;background:var(--panel);font-size:14px;line-height:1.45}.trres b{font-size:16px}'+
+    '.trpick{display:grid;grid-template-columns:1fr 1fr;gap:8px}.trpick input{width:100%}'+
+    '.trleg{display:flex;flex-wrap:wrap;gap:4px 12px;margin:4px 0 8px;font-size:12.5px}.trleg span{display:inline-flex;align-items:center;gap:6px}.trleg i{width:14px;height:14px;border-radius:4px;display:inline-block}.trleg i.ln{height:5px;width:20px;border-radius:3px}'+
+    '.trtab{border-collapse:collapse;font-size:13px;margin:2px 0 8px}.trtab td,.trtab th{padding:3px 12px 3px 0;text-align:right;white-space:nowrap}.trtab td:first-child,.trtab th:first-child{text-align:left}.trtab tr.on td{font-weight:700}'+
+    '.trz{font:800 15px var(--font-body);color:#fff;text-shadow:0 0 3px #000,0 0 2px #000;white-space:nowrap;pointer-events:none}.trz small{font-size:11px;font-weight:700}'+
+    '.trs{font:600 11px var(--font-body);color:var(--fg);text-shadow:0 0 3px var(--bg),0 0 3px var(--bg),0 0 2px var(--bg);white-space:nowrap;pointer-events:none}';
+  document.head.appendChild(st);
+
+  function drawZones(){
+    zLG.clearLayers(); zlLG.clearLayers();
+    var d=TR.from?dist(TR.from.z):null, zoom=map.getZoom();
+    TR.d.zones.forEach(function(z){
+      var n=d?(d[z.z]==null?null:Math.max(2,d[z.z]+1)):null;
+      var fc=d?(n==null?'#888':HEAT[Math.min(n,7)]):SOFT[COL[z.z]||0];
+      var pg=L.polygon(z.polys,{renderer:tzRen,pane:'tzones',color:tok('--fg'),weight:1.6,opacity:.75,dashArray:'6 5',fillColor:fc,fillOpacity:d?.30:.2,bubblingMouseEvents:false});
+      pg.on('click',function(e){ tapZone(z,e.latlng); });
+      zLG.addLayer(pg);
+      if(zoom>=11){ var lbl=d&&n!=null?'<small>zone </small>'+z.z+'<small> · '+(n>=7?'7+':n)+'z</small>':'<small>zone </small>'+z.z;
+        zlLG.addLayer(L.marker(z.c,{pane:'labels',interactive:false,icon:L.divIcon({className:'trz',html:lbl,iconSize:null})})); }
+    });
+  }
+  function drawLines(){
+    lnLG.clearLayers(); if(!TR.lines) return;
+    TR.d.lines.forEach(function(l){ l.p.forEach(function(seg){
+      lnLG.addLayer(L.polyline(seg,{pane:'lines',color:l.c,weight:l.k==='m'?4:3,opacity:.9,dashArray:l.k==='l'?'2 6':null,lineCap:'round',interactive:false})); }); });
+  }
+  function drawStations(){
+    stLG.clearLayers(); stlLG.clearLayers(); var zoom=map.getZoom(), fz=TR.from?dist(TR.from.z):null;
+    TR.d.stations.forEach(function(s){
+      var sel=(TR.from&&TR.from.n===s.n)||(TR.to&&TR.to.n===s.n);
+      var m=L.circleMarker(s.ll,{pane:'lines',radius:sel?8:(zoom>=13?5.5:4),color:tok('--fg'),weight:sel?3:2,fillColor:sel?tok('--fg'):'#fff',fillOpacity:1,dashArray:s.a?'2 2':null,bubblingMouseEvents:false});
+      m.on('click',function(){ tapStation(s); });
+      stLG.addLayer(m);
+      if(zoom>=14 || (sel&&zoom>=11)){
+        var n=fz?count(TR.from.z,s.z):null;
+        stlLG.addLayer(L.marker(s.ll,{pane:'labels',interactive:false,icon:L.divIcon({className:'trs',html:'<span style="margin-left:10px">'+esc(s.n)+' · '+s.z.join('/')+(n?' → '+n+'z':'')+'</span>',iconSize:null,iconAnchor:[0,8]})}));
+      }
+    });
+  }
+  function draw(){ drawZones(); drawLines(); drawStations(); [zLG,lnLG,stLG,zlLG,stlLG].forEach(function(g){ if(!map.hasLayer(g)) g.addTo(map); }); }
+  function hide(){ [zLG,lnLG,stLG,zlLG,stlLG].forEach(function(g){ if(map.hasLayer(g)) map.removeLayer(g); }); }
+
+  function tapStation(s){
+    if(!TR.from || (TR.from&&TR.to)){ TR.from=s; TR.to=null; }
+    else if(TR.from.n===s.n){ TR.from=null; }
+    else TR.to=s;
+    render(); draw();
+  }
+  function tapZone(z,ll){
+    var pseudo={n:'zone '+z.z,z:[z.z],ll:[ll.lat,ll.lng],zone:true};
+    tapStation(pseudo);
+  }
+  function res(){
+    var el=$('trRes');
+    if(!TR.from){ el.innerHTML='Tap a station or a zone to start from it.'; return; }
+    var fz='zone '+TR.from.z.join('/');
+    if(!TR.to){ el.innerHTML='From <b>'+esc(TR.from.n)+'</b>'+(TR.from.zone?'':' ('+fz+')')+'. The zones now show how many zones a ticket needs. Tap where you are going.'+(TR.from.a?'<br><small>~ zone read less surely: check the station sign.</small>':''); return; }
+    var n=count(TR.from.z,TR.to.z);
+    el.innerHTML='<b>'+esc(TR.from.n)+' → '+esc(TR.to.n)+': '+(n?n+' zones':'?')+'</b><br>Rejsekort app ≈ '+price(n,'rk')+' · single ticket ≈ '+price(n,'single')+
+      '<br><small>'+esc(TR.from.zone?TR.from.n:TR.from.n+' is zone '+TR.from.z.join('/'))+', '+esc(TR.to.zone?TR.to.n:TR.to.n+' is zone '+TR.to.z.join('/'))+'.'+((TR.from.a||TR.to.a)?' ~ zone read less surely: check the sign.':'')+'</small>';
+  }
+  function render(){
+    res();
+    $('trFrom').value=TR.from&&!TR.from.zone?TR.from.n:''; $('trTo').value=TR.to&&!TR.to.zone?TR.to.n:'';
+    var h=''; for(var n=2;n<=7;n++) h+='<span><i style="background:'+HEAT[n]+'"></i>'+(n===7?'7+':n)+' zones</span>'; $('trLeg').innerHTML=h;
+    var sel=TR.from&&TR.to?count(TR.from.z,TR.to.z):null, P=TR.d.prices||{};
+    $('trTab').innerHTML='<tr><th>Zones</th><th>Rejsekort app</th><th>Single</th></tr>'+[2,3,4,5,6].map(function(n){ return '<tr'+(n===sel?' class="on"':'')+'><td>'+n+'</td><td>'+price(n,'rk')+'</td><td>'+price(n,'single')+'</td></tr>'; }).join('');
+    $('trLines').checked=TR.lines;
+    $('trLn').innerHTML=TR.d.lines.map(function(l){ return '<span><i class="ln" style="background:'+l.c+'"></i>'+esc(l.n)+'</span>'; }).join('');
+    $('trNote').textContent=TR.d.note||'';
+  }
+  function pick(inp,which){ var s=stBy(inp.value.trim()); if(!s) return; if(which==='from'){ TR.from=s; if(TR.to&&TR.to.n===s.n) TR.to=null; } else { if(!TR.from) TR.from=s; else TR.to=s; } render(); draw(); flyCenter(s.ll,Math.max(map.getZoom(),13),{duration:.5}); }
+  $('trFrom').addEventListener('change',function(e){ pick(e.target,'from'); });
+  $('trTo').addEventListener('change',function(e){ pick(e.target,'to'); });
+  $('trClear').addEventListener('click',function(){ TR.from=TR.to=null; render(); draw(); });
+  $('trHere').addEventListener('click',function(){
+    var me=ME&&ME.last;
+    if(!me){ $('trRes').innerHTML='Turn on Locate first (top bar), then tap again.'; return; }
+    var z=zoneAt(me); if(!z.length){ $('trRes').innerHTML='You are outside the zones on this map.'; return; }
+    TR.from={n:'where you are',z:z,ll:me,zone:true}; TR.to=null; render(); draw();
+  });
+  $('trLines').addEventListener('change',function(e){ TR.lines=e.target.checked; sset(SK+'trlines',TR.lines); drawLines(); });
+  map.on('zoomend',function(){ if(mode==='transit'&&TR.d) draw(); });
+
+  var _refreshT=refresh;
+  refresh=function(){
+    if(mode!=='transit'){ hide(); return _refreshT(); }
+    if($('deck')) $('deck').hidden=true;
+    pinLG.clearLayers(); lineLG.clearLayers(); walkLG.clearLayers(); if(map.hasLayer(evLG)) map.removeLayer(evLG);
+    if(typeof spLG!=='undefined') spLG.clearLayers();
+    if(TR.d){ draw(); render(); }
+    counts(); panelLabel();
+  };
+  var _fitModeT=fitMode;
+  fitMode=function(){ if(mode==='transit'&&TR.d){ if(!sget(SK+'trfit',false)){ sset(SK+'trfit',true); var b=L.latLngBounds([]); TR.d.zones.forEach(function(z){ if(z.z<=3) z.polys.forEach(function(q){ b.extend(q); }); }); if(b.isValid()) flyBounds(b,{duration:.5}); } } else _fitModeT(); };
+  var _setModeT=setMode;
+  setMode=function(m){
+    if(mode==='transit' && m!=='transit'){ $('pTransit').hidden=true; hide(); }
+    if(m==='transit'){ mode='__'; }
+    _setModeT(m==='transit'?'routes':m);
+    if(m==='transit'){
+      mode='transit'; ['pRoutes','pExplore','pEvents','pAreas','pSites'].forEach(function(id){ if($(id)) $(id).hidden=true; });
+      each(seg.querySelectorAll('button'),function(b){ b.setAttribute('aria-selected',b===tb); });
+      if($('rSub')) $('rSub').hidden=true; if($('sSub')) $('sSub').hidden=true;
+      $('pTransit').hidden=false; $('hint').textContent=HINT.transit; sset(SK+'mode','transit'); refresh(); fitMode();
+    } else { $('pTransit').hidden=true; tb.setAttribute('aria-selected','false'); }
+  };
+  tb.addEventListener('click',function(){ setMode('transit'); });
+  var hl=document.querySelector('#help dl');
+  if(hl) hl.insertAdjacentHTML('beforeend','<dt>Transit</dt><dd>Fare zones painted over the streets (dashed borders, zone numbers), with the metro, S-train and other lines. Tap the station or zone you start from: every zone turns coloured by how many zones a ticket from there needs. Tap a second station for the count and an approximate price. “From where I am” uses Locate.</dd>');
+
+  fetch(CFG.transitFile).then(function(r){ if(!r.ok) throw new Error('transit '+r.status); return r.json(); }).then(function(d){
+    TR.d=d; colour();
+    $('trList').innerHTML=d.stations.map(function(s){ return '<option value="'+esc(s.n)+'">'; }).join('');
+    if(noPlaces || sget(SK+'mode','routes')==='transit') setMode('transit');
+  }).catch(function(e){ console.error(e); tb.hidden=true; segCols(); });
+})(); }
 var startMode=sget(SK+'mode','routes');
 refresh();
 if(startMode==='explore'||startMode==='events') setMode(startMode);
@@ -4561,6 +4722,7 @@ try{ var mq=window.matchMedia('(prefers-color-scheme: dark)'); var th=function()
     if(cfg.reportsFile) cfg.reportsFile=dir+cfg.reportsFile;
     if(cfg.areasFile) cfg.areasFile=dir+cfg.areasFile;
     if(cfg.basicsFile) cfg.basicsFile=dir+cfg.basicsFile;
+    if(cfg.transitFile) cfg.transitFile=dir+cfg.transitFile;
     cfg.glyphFile=ROOT+'shared/glyphs.json';
     var cc=d.cc; cc.tours=d.tours||[]; cc.plans=d.plans||[]; cc.sets=d.sets||[];
     document.title=d.meta.name+' · KonMap';

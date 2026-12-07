@@ -1,5 +1,5 @@
 {
- "default": "turin",
+ "default": "rome",
  "cities": [
   {
    "id": "turin",
@@ -34,6 +34,11 @@
   {
    "id": "athens",
    "name": "Athens",
+   "engine": "concrete/0.3"
+  },
+  {
+   "id": "copenhagen",
+   "name": "Copenhagen",
    "engine": "concrete/0.3"
   }
  ]

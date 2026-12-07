@@ -85,6 +85,15 @@ A city with `"areasFile": "areas.json"` in its `cfg` gets an **Areas** tab: the 
 - `areas`: list of `{id, name, poly: [[lat,lon],…], v: {<lensId>: level number | category id | [category ids]}, text, next, src: [[label, url],…]}`. Every area needs a value for every lens; `0` or a missing value means not painted.
 - Edges are rough on purpose. Read it as a heat map, not a border.
 
+## Transit file (`transit.json`, optional)
+
+A city with `"transitFile": "transit.json"` in its `cfg` gets a **Transit** tab.
+
+- `zones`: `[{z, polys: [[[lat,lon],…],…], c: [lat,lon]}]`; `adj`: `{zone: [neighbour zones]}` (ring counting).
+- `lines`: `[{id, n, c (colour), k (m metro / s S-train / l local / r regional), p: [[[lat,lon],…],…]}]`.
+- `stations`: `[{n, ll, z: [zones], a (1 = zone less sure)}]`; `prices`: `{rk: {zones: kr}, single: {…}, year}`; `note`.
+- Built for Copenhagen by `tools/transit/` (zone PDF + OSM extract).
+
 ## Explanations ("?" buttons)
 
 Small **?** buttons open a note with a term's meaning or approximate prices. No code needed, only data:
