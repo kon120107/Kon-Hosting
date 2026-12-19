@@ -859,6 +859,9 @@ details.box>.inner{padding:0 10px 12px;display:flex;flex-direction:column;gap:10
 .urban{fill:var(--urban);stroke:none}
 .rd{fill:none;stroke:var(--road);stroke-linecap:round;stroke-linejoin:round}
 .rd.k1,.rd.k2{stroke:var(--road2)}
+.bdr{fill:none;stroke:var(--label);stroke-linecap:round;stroke-linejoin:round;stroke-opacity:.55}
+.bdr.b1{stroke-width:1.8}
+.bdr.b0{stroke-width:.9;stroke-dasharray:5 4}
 .rl{fill:none;stroke:var(--rail);stroke-width:1.3;stroke-dasharray:6 3;stroke-linecap:butt}
 .lbl{display:inline-block;font-family:var(--font-body);font-size:11px;color:var(--label);white-space:nowrap;text-shadow:0 0 3px var(--halo),0 0 3px var(--halo),0 0 3px var(--halo);pointer-events:none;-webkit-transform:translate(-50%,-50%);transform:translate(-50%,-50%)}
 .lbl.big{font-family:var(--font-display);font-size:19px;letter-spacing:.14em;text-transform:uppercase;font-weight:600}
@@ -1314,7 +1317,7 @@ input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;bac
       <div class="sec">Planned walks</div>
       <div class="cards" id="routeCards"></div>
       <details class="box" id="extrasBox"><summary>Not on a route <span class="sm" id="extrasN"></span></summary><div class="inner"><p class="note" id="extrasNote">Out of the way, or a trip of its own.</p><div class="cards" id="extras"></div></div></details>
-      <details class="box" id="offBox" hidden><summary>Day trips <span class="sm" id="offN"></span></summary><div class="inner"><p class="note">Too far for a walk; each is a day or half-day on its own.</p><div class="off" id="offmap"></div></div></details>
+      <details class="box" id="offBox" hidden><summary><span id="offT">Day trips</span> <span class="sm" id="offN"></span></summary><div class="inner"><p class="note" id="offNote">Too far for a walk; each is a day or half-day on its own.</p><div class="off" id="offmap"></div></div></details>
     </div>
 
     <!-- EXPLORE -->
@@ -1467,7 +1470,7 @@ function setMark(id,patch){
 // Two layers of base map: the 1.0 drawn regional map (always there, the fallback) and, when
 // CFG.base==='gl', a real street map rendered by MapLibre from cph-base.bin.gz (published next
 // to the page). The street map hides the drawn one once it has loaded.
-var map = L.map('map',{zoomControl:true,minZoom:8,maxZoom:18,zoomSnap:0.25,zoomDelta:0.5,attributionControl:true});
+var map = L.map('map',{zoomControl:true,minZoom:(CFG.minZoom!=null?CFG.minZoom:8),maxZoom:18,zoomSnap:0.25,zoomDelta:0.5,attributionControl:true});
 map.attributionControl.setPrefix(false);
 map.attributionControl.addAttribution(CC.attr||'');
 map.createPane('gl'); map.getPane('gl').style.zIndex=150; map.getPane('gl').style.pointerEvents='none';
@@ -1485,6 +1488,7 @@ function drawFallback(d){
   poly('land','commune'); poly('urban','urban'); poly('green','greenpoly'); poly('water','lakepoly'); poly('lakes_far','lakepoly');
   if(d.rivers) L.geoJSON(d.rivers,{pane:'base',interactive:false,style:function(f){ return {className:'river',weight:3}; },onEachFeature:function(f,l){ FB.rivers.push([f.properties.w||1,l]); }}).addTo(map);
   if(d.roads_far) L.geoJSON(d.roads_far,{pane:'base',interactive:false,style:function(f){ return {className:'rd k'+(f.properties.c||0)}; },onEachFeature:function(f,l){ FB.roads.push([f.properties.c||0,l]); }}).addTo(map);
+  if(d.borders) L.geoJSON(d.borders,{pane:'base',interactive:false,style:function(f){ return {className:'bdr b'+(f.properties.c||0)}; }}).addTo(map);
   if(d.rails_far) L.geoJSON(d.rails_far,{pane:'base',interactive:false,style:function(){ return {className:'rl'}; },onEachFeature:function(f,l){ FB.rails.push(l); }}).addTo(map);
   setBase();
 }
@@ -1497,7 +1501,7 @@ function setBase(){
     FB.rails.forEach(function(l){ l.setStyle({weight:Math.max(1,f*.66),opacity:z>=14?.4:1}); });
     FB.rivers.forEach(function(x){ var l=x[1]; l.setStyle({weight:Math.max(2,(x[0]>1?110:45)/mPerPx(z))}); });
   }
-  $('map').classList.toggle('hide-minor',z<11.5);
+  $('map').classList.toggle('hide-minor',z<(CFG.minorLabelZoom!=null?CFG.minorLabelZoom:11.5));
   $('map').classList.toggle('hide-city',GLON && z>=10);
 }
 function lbl(ll,t,cls){ L.marker(ll,{pane:'labels',interactive:false,keyboard:false,icon:L.divIcon({className:'lbl-wrap',html:'<span class="lbl '+cls+'">'+esc(t)+'</span>',iconSize:[0,0]})}).addTo(map); }
@@ -1548,7 +1552,7 @@ function glStyle(c){
   var FONT=CFG.glFont||['NotoSansRegular'], FONTM=['NotoSansMedium'], FONTI=['NotoSansItalic'];
   var src=function(n){ return {type:'geojson',data:{type:'FeatureCollection',features:[]},tolerance:0.3,buffer:64}; };
   var S={version:8,glyphs:'kmg://{fontstack}/{range}',sources:{},layers:[]};
-  ['land','urban','lakes_far','roads_far','rails_far','water','rivers','green','bldg','streets','labels'].forEach(function(n){ S.sources[n]=src(n); });
+  ['land','urban','lakes_far','roads_far','rails_far','borders','water','rivers','green','bldg','streets','labels'].forEach(function(n){ S.sources[n]=src(n); });
   var Ly=S.layers;
   Ly.push({id:'bg',type:'background',paint:{'background-color':c.water}});
   Ly.push({id:'land',type:'fill',source:'land',paint:{'fill-color':c.land,'fill-antialias':false}});
@@ -1559,6 +1563,7 @@ function glStyle(c){
   Ly.push({id:'rivers',type:'line',source:'rivers',layout:{'line-cap':'round','line-join':'round'},paint:{'line-color':c.water,'line-width':['interpolate',['exponential',1.8],['zoom'],Z(8),['match',['get','w'],2,2,1],Z(13),['match',['get','w'],2,9,3],Z(17),['match',['get','w'],2,110,40]]}});
   Ly.push({id:'roads_far',type:'line',source:'roads_far',paint:{'line-color':c.road,'line-width':wm([8,12,15],{'2':[1.2,2.4,4],_:[.7,1.4,2.5]}),'line-opacity':['interpolate',['linear'],['zoom'],Z(13),1,Z(15),0.35]},layout:{'line-cap':'round','line-join':'round'}});
   Ly.push({id:'rails_far',type:'line',source:'rails_far',paint:{'line-color':c.rail,'line-width':1.2,'line-dasharray':[4,2]}});
+  Ly.push({id:'borders',type:'line',source:'borders',layout:{'line-cap':'round','line-join':'round'},paint:{'line-color':c.label,'line-opacity':0.55,'line-width':['match',['get','c'],1,1.8,0.9]}});
   if(CFG.bldgShadow) Ly.push({id:'bldg-sh',type:'fill',source:'bldg',minzoom:Z(14.5),paint:{'fill-color':c.bldgsh,'fill-translate':['interpolate',['linear'],['zoom'],Z(14.5),['literal',[0.6,0.8]],Z(18),['literal',[3,4]]],'fill-opacity':['interpolate',['linear'],['zoom'],Z(14.5),0,Z(15.5),1]}});
   Ly.push({id:'bldg',type:'fill',source:'bldg',minzoom:Z(13.5),paint:{'fill-color':c.bldg,'fill-opacity':['interpolate',['linear'],['zoom'],Z(13.5),0,Z(15),1],'fill-outline-color':c.bldg2}});
   if(CFG.bldg3d) Ly.push({id:'bldg3d',type:'fill-extrusion',source:'bldg',minzoom:Z(15.5),paint:{'fill-extrusion-color':c.bldg,'fill-extrusion-height':['get','h'],'fill-extrusion-opacity':0.7}});
@@ -1588,7 +1593,7 @@ function glRecolor(){
   var c=glColors(), m=GL.ml;
   var set=function(id,p,v){ try{ m.setPaintProperty(id,p,v); }catch(e){} };
   set('bg','background-color',c.water); set('land','fill-color',c.land); set('urban','fill-color',c.urban); set('lakes_far','fill-color',c.water);
-  set('green','fill-color',c.green); set('water','fill-color',c.water); set('rivers','line-color',c.water); set('roads_far','line-color',c.road); set('rails_far','line-color',c.rail);
+  set('green','fill-color',c.green); set('water','fill-color',c.water); set('rivers','line-color',c.water); set('roads_far','line-color',c.road); set('rails_far','line-color',c.rail); set('borders','line-color',c.label);
   set('bldg','fill-color',c.bldg); set('bldg-sh','fill-color',c.bldgsh); set('bldg','fill-outline-color',c.bldg2); set('bldg3d','fill-extrusion-color',c.bldg);
   set('st-case','line-color',c.casing); set('st-path','line-color',c.path); set('st-minor','line-color',c.street); set('st-main','line-color',c.street); set('st-major','line-color',c.major);
   ['st-label','st-label-main','district','area'].forEach(function(id){ set(id,'text-halo-color',c.halo); });
@@ -1712,10 +1717,12 @@ map.on('dragstart',function(){ ME.follow=false; var b=$('meBtn'); if(b && ME.wat
 var GLY={exec:'<path d="M6 6l12 12M18 6L6 18" stroke-width="3.2"/>',scar:'<circle cx="8" cy="8" r="2.4" class="f"/><circle cx="16" cy="11" r="2.4" class="f"/><circle cx="10" cy="17" r="2.4" class="f"/>',plaque:'<rect x="4.5" y="6" width="15" height="12" rx="1" stroke-width="2.4"/><path d="M8 10.5h8M8 14h5" stroke-width="2"/>',relic:'<path d="M12 3.5l7 8.5-7 8.5-7-8.5z" class="f"/>',under:'<path d="M4 7h5v5h5v5h6" stroke-width="2.8"/>',arch:'<rect x="5" y="4" width="6" height="16" class="f"/><rect x="13" y="9" width="6" height="11" class="f"/>',museum:'<path d="M3.5 9.5L12 4l8.5 5.5z" class="f"/><path d="M6.5 11v6M12 11v6M17.5 11v6M4 19.5h16" stroke-width="2.2"/>',land:'<path d="M12 3.5l6.5 10h-13z" class="f"/><path d="M12 13v7" stroke-width="2.4"/>',cafe:'<path d="M5 9h11v5a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5z" class="f"/><path d="M16 10.5h1.5a2.3 2.3 0 0 1 0 4.6H16" stroke-width="2"/><path d="M9 3.5v3M12 3.5v3" stroke-width="1.8"/>',library:'<path d="M12 7c-2-1.6-5-2-8-1.5v12c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5v-12c-3-.5-6-.1-8 1.5z" stroke-width="2"/><path d="M12 7v12" stroke-width="2"/>',
 ex:'<rect x="4.5" y="5.5" width="15" height="13" rx="1" stroke-width="2.4"/><circle cx="12" cy="12" r="2.6" class="f"/>',gal:'<path d="M5 19V8.5l7-4 7 4V19" stroke-width="2.2"/><path d="M10 19v-5h4v5" stroke-width="2.2"/>',vern:'<path d="M7 4h10l-1 6a4 4 0 0 1-8 0z" stroke-width="2.2"/><path d="M12 14v6M9 20h6" stroke-width="2.2"/>',perf:'<path d="M4.5 5h15v7a7.5 7.5 0 0 1-15 0z" stroke-width="2.2"/><circle cx="9" cy="10" r="1.2" class="f"/><circle cx="15" cy="10" r="1.2" class="f"/><path d="M9 14.5a4 3 0 0 0 6 0" stroke-width="1.8"/>',fair:'<path d="M3.5 19L12 5l8.5 14z" stroke-width="2.2"/><path d="M12 5v14" stroke-width="1.8"/>',street:'<rect x="8" y="9" width="8" height="11" rx="1.5" stroke-width="2.2"/><path d="M10 9V6h4v3" stroke-width="2"/><circle cx="18.5" cy="5" r="1" class="f"/><circle cx="19.2" cy="8.4" r="1" class="f"/>',imm:'<path d="M3 9c3-3 6 3 9 0s6 3 9 0M3 15c3-3 6 3 9 0s6 3 9 0" stroke-width="2.2"/>',inst:'<path d="M12 4l7 4v8l-7 4-7-4V8z" stroke-width="2.2"/><path d="M12 12l7-4M12 12v8M12 12L5 8" stroke-width="1.6"/>',par:'<circle cx="12" cy="12" r="7.5" stroke-width="2.2"/><path d="M14.7 9.3l-1.9 4.5-4.5 1.9 1.9-4.5z" class="f"/>'};
 GLY.church='<path d="M12 3v18M6.5 8.5h11" stroke-width="3.2"/>';GLY.shop='<path d="M5.5 8.5h13l-1 11h-11zM9 8.5V7a3 3 0 0 1 6 0v1.5" stroke-width="2.2"/>';GLY.talk='<path d="M4.5 5.5h15v9h-8l-4.5 4v-4h-2.5z" stroke-width="2.2"/>';GLY.fest=GLY.fair;
+GLY.anc='<path d="M4 20h16v-4h-2.5v-3.5H15V9h-2V6h-2v3H9v3.5H6.5V16H4z" class="f"/>';GLY.isl='<path d="M5.5 19.5v-5a6.5 6.5 0 0 1 13 0v5z" class="f"/><path d="M12 3.5v3.2" stroke-width="2"/>';GLY.pal='<path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 17l-5.2 2.7 1-5.9L3.5 9.7l5.9-.8z" class="f"/>';GLY.war='<path d="M12 3.5l7 2.5v5.5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z" stroke-width="2.2"/>';GLY.nat='<path d="M3 17c3-3 6 3 9 0s6 3 9 0" stroke-width="2.2"/><path d="M4 12l5-6 4 5 3-3 4 4" stroke-width="2"/>';GLY.ind='<path d="M4 20V10l5 3V10l5 3V6h3v14z" class="f"/>';GLY.town='<path d="M3.5 19.5v-7l4-3 4 3v7M11.5 19.5v-9l4.5-4 4.5 4v9z" stroke-width="2"/>';GLY.craft='<path d="M6 9h12l-1.2 8a3 3 0 0 1-3 2.5h-3.6a3 3 0 0 1-3-2.5z" class="f"/><path d="M9 6c0 1 1 1.2 1 2.2M13 5c0 1 1 1.2 1 2.2" stroke-width="1.8"/>';
 function glyph(k){ return '<svg viewBox="0 0 24 24" aria-hidden="true">'+(GLY[k]||'')+'</svg>'; }
-var KNAME={exec:'Execution or massacre site',scar:'Bullet or shell marks',plaque:'Event site (plaque, little to see)',relic:'Original object still there',under:'Bunker or underground',arch:'Modern architecture',museum:'Museum or inside visit',land:'Park, railway, ruin or cemetery',cafe:'Café, bar or restaurant',library:'Reading room or lecture hall',church:'Church or place of worship',shop:'Shop or market'};
-var KCOL={exec:'#c62828',scar:'#ef6c00',plaque:'#8d6e63',relic:'#b08f00',under:'#455a64',arch:'#2e7d32',museum:'#6a1b9a',land:'#00897b',cafe:'#ad1457',library:'#1565c0',church:'#3949ab',shop:'#5d4037'};
+var KNAME={exec:'Execution or massacre site',scar:'Bullet or shell marks',plaque:'Event site (plaque, little to see)',relic:'Original object still there',under:'Bunker or underground',arch:'Modern architecture',museum:'Museum or inside visit',land:'Park, railway, ruin or cemetery',cafe:'Café, bar or restaurant',library:'Reading room or lecture hall',church:'Church or place of worship',shop:'Shop or market',anc:'Ancient site (tell, ziggurat, ruin)',isl:'Mosque, shrine or minaret',pal:'Palace or regime monument',war:'War site, memorial or war cemetery',nat:'Landscape, water or desert',ind:'Industry, dam or infrastructure',town:'Old town, quarter or settlement type',craft:'Craft, custom or food to try'};
+var KCOL={exec:'#c62828',scar:'#ef6c00',plaque:'#8d6e63',relic:'#b08f00',under:'#455a64',arch:'#2e7d32',museum:'#6a1b9a',land:'#00897b',cafe:'#ad1457',library:'#1565c0',church:'#3949ab',shop:'#5d4037',anc:'#a0522d',isl:'#0b7285',pal:'#7e57c2',war:'#8b0000',nat:'#00acc1',ind:'#607d8b',town:'#f9a825',craft:'#d84315'};
 var KORD=Object.keys(KNAME);
+var KBASE=['exec','scar','plaque','relic','under','arch','museum','land','cafe','library','church','shop'], KSHOW=null;   // 18 Dec 2026: the kinds above are the original 12; the other 8 (anc isl pal war nat ind town craft, made for Iraq) show in a city's kind list only when it uses them
 
 // ---------- sights + planned routes ----------
 var sights=DATA.sights, S={};
@@ -2038,9 +2045,10 @@ function routeLine(r,on,dim){
 // ================= EXPLORE MODE =================
 (function(){
   var cnt={}; sights.forEach(function(s){cnt[s.k]=(cnt[s.k]||0)+1;});
-  $('kinds').innerHTML=KORD.map(function(k){ return '<label><input type="checkbox" id="k-'+k+'" data-k="'+k+'" checked><span class="kg" style="background:'+KCOL[k]+'">'+glyph(k)+'</span><span>'+esc(KNAME[k])+'</span><span class="c">'+(cnt[k]||0)+'</span></label>'; }).join('');
+  KSHOW=KORD.filter(function(k){ return KBASE.indexOf(k)>=0 || cnt[k]; });
+  $('kinds').innerHTML=KSHOW.map(function(k){ return '<label><input type="checkbox" id="k-'+k+'" data-k="'+k+'" checked><span class="kg" style="background:'+KCOL[k]+'">'+glyph(k)+'</span><span>'+esc(KNAME[k])+'</span><span class="c">'+(cnt[k]||0)+'</span></label>'; }).join('');
 })();
-function syncKinds(){ var on=KORD.filter(function(k){return X.kinds[k];}).length; $('kindsN').textContent=on===KORD.length?'all':on+' of '+KORD.length; KORD.forEach(function(k){ $('k-'+k).checked=X.kinds[k]; }); }
+function syncKinds(){ var KS=KSHOW||KORD; var on=KS.filter(function(k){return X.kinds[k];}).length; $('kindsN').textContent=on===KS.length?'all':on+' of '+KS.length; KS.forEach(function(k){ var e=$('k-'+k); if(e) e.checked=X.kinds[k]; }); }
 // ---------- fewer pins when zoomed out (6 Dec 2026) ----------
 // A pin is kept only if no more important pin sits within R px of it, so dense areas thin out and sparse ones keep
 // everything; pins outside (and well around) the view are not drawn. Starred pins are always kept. Zoom 16+ shows all.
@@ -2449,9 +2457,9 @@ window.konmapBack=function(){
 };
 
 // off-map day trips
-if(DATA.offmap.length){ $('offBox').hidden=false; $('offN').textContent=DATA.offmap.length; }
+if(DATA.offmap.length){ $('offBox').hidden=false; $('offN').textContent=DATA.offmap.length; if(CC.offTitle) $('offT').textContent=CC.offTitle; if(CC.offNote) $('offNote').textContent=CC.offNote; }
 if(DATA.offmap.length) $('offmap').innerHTML=DATA.offmap.map(function(o,i){
-  return '<div><h3>'+esc(o.name)+'</h3><p>'+esc(o.blurb)+'</p><p>'+esc(o.when)+' <a href="'+gmPlace(o)+'" target="_blank" rel="noopener">Google Maps</a></p>'+(GUIDE[OFFIDS[i]]?'<button type="button" class="ghost sm" data-og="'+i+'">Read the guide</button>':'')+'</div>';
+  return '<div><h3>'+esc(o.name)+'</h3><p>'+esc(o.blurb)+'</p><p>'+esc(o.when||'')+(o.q?' <a href="'+gmPlace(o)+'" target="_blank" rel="noopener">Google Maps</a>':'')+'</p>'+(GUIDE[OFFIDS[i]]?'<button type="button" class="ghost sm" data-og="'+i+'">Read the guide</button>':'')+'</div>';
 }).join('');
 $('offmap').addEventListener('click',function(e){
   var b=e.target.closest('[data-og]'); if(!b) return; var i=+b.getAttribute('data-og'), o=DATA.offmap[i];
@@ -2724,8 +2732,8 @@ if(isPhone()) setSheet('half');
 // ===== 1.0D: every stop gets scores on several axes; one slider empties the map down to the
 // best places for the chosen lens. Scores here are a first guess derived from the stop type and
 // main/minor status; research prompts v2 will replace them with real ratings. =====
-var PHYS={arch:5,under:5,relic:4,scar:4,land:4,museum:4,exec:3,cafe:3,library:3,church:4,shop:2,plaque:1};
-var STORY={exec:5,plaque:4,scar:4,relic:4,cafe:4,library:4,museum:3,under:3,land:3,arch:2,church:3,shop:2};
+var PHYS={arch:5,under:5,relic:4,scar:4,land:4,museum:4,exec:3,cafe:3,library:3,church:4,shop:2,plaque:1,anc:4,isl:4,pal:4,war:3,nat:4,ind:4,town:4,craft:3};
+var STORY={exec:5,plaque:4,scar:4,relic:4,cafe:4,library:4,museum:3,under:3,land:3,arch:2,church:3,shop:2,anc:4,isl:3,pal:4,war:4,nat:2,ind:3,town:3,craft:3};
 // Ranking (reworked 24 Nov 2026, Kon): a big map (Rome, 483 places) left ~125 places at the strictest setting,
 // because scores were rounded to halves and most places rated 5/5. Now:
 // - three axes that combine (tap any of them on or off): Famous (s.f, 1-5, only where the city has it),
@@ -3023,7 +3031,7 @@ function stPin(s,o){
 function chapters(){
   var out=routes.map(function(r){ return {id:'r'+r.id,title:'Route '+r.id+' · '+r.name,color:r.color,list:r.items.map(function(it){return it.s;}),r:r}; });
   if(extras.length) out.push({id:'x',title:'Not on a route',color:'#8a8f98',list:extras});
-  if(DATA.offmap.length) out.push({id:'d',title:'Day trips',color:'#8a8f98',list:DATA.offmap.map(function(o,i){ return {id:OFFIDS[i],name:o.name,blurb:o.blurb,when:o.when,q:o.q,pid:o.pid,route:null,_off:1}; })});
+  if(DATA.offmap.length) out.push({id:'d',title:(CC.offTitle||'Day trips'),color:'#8a8f98',list:DATA.offmap.map(function(o,i){ return {id:OFFIDS[i],name:o.name,blurb:o.blurb,when:o.when,q:o.q,pid:o.pid,route:null,_off:1}; })});
   return out;
 }
 function chapById(id){ return chapters().filter(function(c){return c.id===id;})[0]; }
@@ -3687,7 +3695,9 @@ document.addEventListener('change',function(e){ var id=e.target&&e.target.id; if
   if(v && v.c && isFinite(v.c[0]) && isFinite(v.c[1]) && isFinite(v.z) && CITY.pad(0.6).contains(L.latLng(v.c[0],v.c[1]))){
     map.setView([v.c[0],v.c[1]],Math.max(map.getMinZoom(),Math.min(map.getMaxZoom(),v.z)),{animate:false}); ok=true;
   }
-  if(!ok) map.fitBounds(window.innerWidth<820?CITY:CORE,{padding:[6,6]});
+  if(!ok){ var fb=window.innerWidth<820?CITY:CORE;
+    if(CFG.fitPanel){ var vp0=viewPad(); map.fitBounds(fb,{paddingTopLeft:[vp0.tl[0]+6,vp0.tl[1]+6],paddingBottomRight:[vp0.br[0]+6,vp0.br[1]+6],animate:false}); }   // fitPanel (Iraq, 18 Dec 2026): fit to the part of the map the panel leaves free
+    else map.fitBounds(fb,{padding:[6,6]}); }
   var th=0; map.on('moveend zoomend',function(){ clearTimeout(th); th=setTimeout(function(){ var c=map.getCenter(); sset(SK+'view',{c:[+c.lat.toFixed(6),+c.lng.toFixed(6)],z:map.getZoom()}); },400); });
   function saveNow(){ try{ var c=map.getCenter(); sset(SK+'view',{c:[+c.lat.toFixed(6),+c.lng.toFixed(6)],z:map.getZoom()}); }catch(e){} }
   document.addEventListener('visibilitychange',function(){ if(document.visibilityState==='hidden') saveNow(); });
@@ -4692,7 +4702,7 @@ if(CFG.transitFile){ (function(){
     if(noPlaces || sget(SK+'mode','routes')==='transit') setMode('transit');
   }).catch(function(e){ console.error(e); tb.hidden=true; segCols(); });
 })(); }
-var startMode=sget(SK+'mode','routes');
+var startMode=sget(SK+'mode',(NR&&NR.length)?'routes':(sights.length?'sites':'routes'));   // a city with places but no routes (Iraq, 18 Dec 2026) opens on Sites
 refresh();
 if(startMode==='explore'||startMode==='events') setMode(startMode);
 if(startMode==='sites') setMode('sites');
