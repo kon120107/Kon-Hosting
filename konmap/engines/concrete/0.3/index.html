@@ -2399,7 +2399,7 @@ function openGuide(s,opts){
   var ctx=guideContext(s); gList=ctx.list; gLabel=ctx.label;
   var r=s.route;
   $('gchip').innerHTML='<i style="background:'+(r?r.color:'#8a8f98')+'"></i><span>'+esc(r?'Route '+r.id+' · '+r.name:'Not on a route')+'</span>';
-  var h='<h2>'+esc(G.t)+'</h2>'+nameStack(s); h+='<div class="gtag first"><span class="srcn">1</span>Research 1</div>';
+  var h='<h2>'+esc(G.t)+'</h2>'+nameStack(s); if(HASSRC) h+='<div class="gtag first"><span class="srcn">1</span>Research 1</div>';
   G.p.forEach(function(p,i){ h+='<p'+(i===0?' class="gintro"':'')+'>'+mdi(p)+'</p>'; });
   if(G.x&&G.x.length) h+='<div class="gmore" hidden>'+G.x.map(function(p){ return '<p>'+mdi(p)+'</p>'; }).join('')+'</div><div class="btnrow gmorebtn"><button type="button" class="ghost sm" data-gmore aria-expanded="false">Read more ▾</button></div>';
   if(G.g2){ var G2=G.g2; h+='<div class="gtag"><span class="srcn">'+esc(SRCM)+'</span>Research 2'+(G2.t&&G2.t!==G.t?' · '+esc(G2.t):'')+'</div>'; (G2.p||[]).forEach(function(p,i){ h+='<p'+(i===0?' class="gintro"':'')+'>'+mdi(p)+'</p>'; });
@@ -3333,7 +3333,7 @@ function offOf(id){ var i=OFFIDS.indexOf(id); return i<0?null:{i:i,o:DATA.offmap
 function tourCard(t,n){
   var f=focus&&focus.type==='tour'&&focus.id===t.id, vc=visitedCount(t.list);
   var closed=RD.day==='any'?0:t.list.filter(function(s){return closedOn(s,RD.day);}).length;
-  var meta='<span>'+t.list.length+' stops'+((t.off||[]).length?' + '+t.off.length+' day trip'+(t.off.length>1?'s':''):'')+'</span><span>'+t.km.toFixed(1)+' km</span><span>≈ '+fmtT(t.min)+'</span>'+(closed?'<span class="bad">'+closed+' closed '+DAYN[+RD.day]+'</span>':'')+(vc?'<span class="good">'+vc+'/'+t.list.length+' visited</span>':'');
+  var meta='<span>'+t.list.length+' stops'+((t.off||[]).length?' + '+t.off.length+' day trip'+(t.off.length>1?'s':''):'')+'</span><span>'+t.km.toFixed(1)+' km</span>'+(CFG.tourTime===false?'':'<span>≈ '+fmtT(t.min)+'</span>')+(closed?'<span class="bad">'+closed+' closed '+DAYN[+RD.day]+'</span>':'')+(vc?'<span class="good">'+vc+'/'+t.list.length+' visited</span>':'');
   var h='<div class="route tour'+(f?' focus':'')+'" data-card="tour:'+esc(t.id)+'"><button type="button" class="rh" data-focus="tour:'+esc(t.id)+'" aria-expanded="'+f+'"><span class="rnum" style="background:'+t.color+'">'+n+'</span><span>'+(t.era?'<span class="tera">'+esc(t.era)+'</span>':'')+'<span class="rtitle">'+esc(t.name)+'</span><span class="rmeta">'+meta+'</span></span></button>';
   if(f){
     h+='<div class="rbody"><p class="tintro">'+esc(t.intro||'')+'</p>'+((t.story||[]).length?'<details class="tstory"><summary>About this tour</summary>'+t.story.map(function(p){ return '<p>'+esc(p)+'</p>'; }).join('')+'</details>':'')+(t.how?'<p><b>Getting around:</b> '+esc(t.how)+'</p>':'')+'<ol>';
