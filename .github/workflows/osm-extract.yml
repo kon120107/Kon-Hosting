@@ -1,5 +1,5 @@
 # One-off helper on this branch only: cuts what the Iraq map needs out of the Geofabrik country extract
-# (the Claude sandbox cannot reach OSM servers) and commits it to this branch. Never merged to main.
+# (the Claude sandbox cannot reach OSM servers) and commits it to this branch. Not to be merged to main.
 name: OSM extract
 on:
   push:
