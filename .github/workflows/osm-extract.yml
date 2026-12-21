@@ -29,3 +29,4 @@ jobs:
           git add konmap/raw/
           git commit -m "OSM extract for Iraq (places, main network, streets near the stops) from Geofabrik"
           git push
+# second run, 21 Dec 2026: outline for the 316 stops after the improvement round
