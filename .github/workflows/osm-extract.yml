@@ -1,15 +1,11 @@
-# One-off helper: cuts a city box out of a Geofabrik country extract and commits it to this branch
-# (the Claude sandbox cannot reach OSM servers). Edit CITY/BOX/REGION and push to run.
+# One-off helper on this branch only: cuts what the Iraq map needs out of the Geofabrik country extract
+# (the Claude sandbox cannot reach OSM servers) and commits it to this branch. Never merged to main.
 name: OSM extract
 on:
   push:
     paths: ['.github/workflows/osm-extract.yml']
 permissions:
   contents: write
-env:
-  CITY: plovdiv
-  REGION: europe/bulgaria
-  BOX: 24.60,42.09,24.86,42.19
 jobs:
   extract:
     runs-on: ubuntu-latest
@@ -17,12 +13,19 @@ jobs:
       - uses: actions/checkout@v4
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq osmium-tool
       - run: |
-          curl -sSfL -o country.pbf "https://download.geofabrik.de/$REGION-latest.osm.pbf"
-          osmium extract -b "$BOX" country.pbf -o "konmap/raw/$CITY.osm.pbf" --overwrite
+          set -e
+          curl -sSfL -o country.pbf "https://download.geofabrik.de/asia/iraq-latest.osm.pbf"
+          ls -la country.pbf
+          osmium tags-filter country.pbf nwr/historic nwr/tourism nwr/amenity=place_of_worship,grave_yard,marketplace,library,university,townhall,theatre,cinema,prison,monastery,ferry_terminal,arts_centre,cafe,restaurant,toilets nwr/landuse=cemetery,military nwr/military nwr/man_made nwr/place nwr/ruins nwr/leisure=stadium,park,marina nwr/railway=station nwr/building=mosque,church,palace,temple,shrine,castle nwr/natural=spring,peak,hill,cave_entrance,wetland nwr/power=plant nwr/waterway=dam,weir nwr/shop=supermarket,mall nwr/bridge:name nwr/industrial -o konmap/raw/iraq-poi.osm.pbf --overwrite
+          osmium tags-filter country.pbf w/highway=motorway,trunk,primary,secondary,tertiary,motorway_link,trunk_link,primary_link w/railway=rail nwr/waterway=river,canal nwr/natural=water nwr/landuse=reservoir,salt_pond nwr/natural=wetland -o main0.pbf --overwrite
+          cp main0.pbf konmap/raw/iraq-main.osm.pbf
+          osmium extract -p konmap/raw/iraq-stops.geojson -s simple country.pbf -o near.pbf --overwrite
+          osmium tags-filter near.pbf w/highway nwr/leisure=park,garden nwr/landuse=cemetery nwr/natural=water nwr/waterway -o konmap/raw/iraq-streets.osm.pbf --overwrite
           ls -la konmap/raw/
+          for f in konmap/raw/iraq-*.osm.pbf; do s=$(stat -c %s "$f"); if [ "$s" -gt 45000000 ]; then split -b 45000000 "$f" "$f.part-"; rm "$f"; fi; done
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add "konmap/raw/$CITY.osm.pbf"
-          git commit -m "OSM extract for $CITY ($BOX) from Geofabrik"
+          git add konmap/raw/
+          git commit -m "OSM extract for Iraq (places, main network, streets near the stops) from Geofabrik"
           git push
