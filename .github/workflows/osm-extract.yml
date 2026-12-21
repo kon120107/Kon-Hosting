@@ -7,9 +7,9 @@ on:
 permissions:
   contents: write
 env:
-  CITY: plovdiv
-  REGION: europe/bulgaria
-  BOX: 24.60,42.09,24.86,42.19
+  CITY: baghdad
+  REGION: asia/iraq
+  BOX: 44.15,33.04,44.90,33.50
 jobs:
   extract:
     runs-on: ubuntu-latest
