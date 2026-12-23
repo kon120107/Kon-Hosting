@@ -99,6 +99,12 @@ A city with `"transitFile": "transit.json"` in its `cfg` gets a **Transit** tab.
 Small **?** buttons open a note with a term's meaning or approximate prices. No code needed, only data:
 
 - **In any text** (guide paragraphs `p`/`x`, area `text`/`next`): `{?term|what it means}` shows the term with a **?**.
+- Optional in `areas.json` (23 Dec 2026, first used by Iraq): `tab` (name of the tab and list), `hint` (line under the tabs), `labelZoom` (zoom at
+  which names appear, default 14); an area may have `lb`, a short name for the map.
+- Optional in `cfg`: `driveFrom` (start of the driving times; each place then has `dr: [minutes, km, 1 if the last part is off the mapped roads]`,
+  made with `tools/drive_times.py`), `findEg` (example in the search box), `evNames`/`evOrder`/`evDays` (names and order of the event kinds,
+  days in the date menu). An event with `place` uses that place's pin and links to its guide. `evdata.closedTitle` renames the closed box.
+- "Show to a driver" appears by itself for places whose name (` · ` + Arabic) or `q` is in Arabic script.
 - **In `areas.json`** a lens, a category (`cats[]`), an area, or the area prices can carry `info`; a level lens can carry `levelsInfo` (a list parallel to `levels`, index 0 unused). `info` is a string, or an object:
   `{"t": "title", "x": "text or [paragraphs]", "prices": [["Espresso at the bar", "€1.20–1.50", "optional note"]], "note": "small print", "u": [["label", "https://…"]]}`.
 - **Prices on an area card:** `"prices": [["Espresso at the bar", "€1.20–1.50", "optional ? text"], …]` and optional `"pricesInfo"` (explains how the prices were gathered). They show as an "Approximate prices" table.

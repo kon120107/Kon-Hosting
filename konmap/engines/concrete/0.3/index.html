@@ -1310,7 +1310,7 @@ input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;bac
       <div id="storewarn" class="warnbox" hidden>This browser is not keeping your marks. Visited, ratings and kept walks will reset when the page closes.</div>
       <div class="ctrls">
         <label class="f">Day<select id="rDay"></select></label>
-        <label class="f">Find a place<input id="rQ" type="search" placeholder="e.g. Nietzsche, Nervi" autocomplete="off"></label>
+        <label class="f">Find a place<input id="rQ" type="search" placeholder="e.g. tower, library" autocomplete="off"></label>
       </div>
       <div class="mslot"></div>
       <div id="mywalks"></div>
@@ -1888,11 +1888,21 @@ function stepTxt(s){
   return 'Route '+r.id+': '+r.name+' · stop '+(r.core.indexOf(s)+1)+' of '+r.core.length;
 }
 function apxTxt(s,cls){ return s.pin==='a' && !/approximate/i.test(s.when||'') ? '<p'+(cls?' class="'+cls+'"':'')+'>Map pin approximate (dashed ring): the place is nearby, not exactly here.</p>' : ''; }
+// Driving estimate (22 Dec 2026, first on Iraq): cfg.driveFrom = name of the start, s.dr = [minutes, km, 1 if the last part is off the mapped roads].
+if(CFG.findEg&&$('rQ')) $('rQ').placeholder='e.g. '+CFG.findEg;
+function drvTxt(s,cls){ if(!CFG.driveFrom||!s.dr) return ''; var h=Math.floor(s.dr[0]/60), m=s.dr[0]%60; return '<p'+(cls?' class="'+cls+'"':'')+'>By car from '+esc(CFG.driveFrom)+': about '+((h?h+' h':'')+(h&&m?' ':'')+(m?m+' min':''))+', '+s.dr[1]+' km'+(s.dr[2]?', the last part on tracks':'')+'.</p>'; }
+// "Show to a driver": the Arabic name and address in large letters, works offline. Only for places whose name or address is in Arabic script.
+var ARAB=/[\u0600-\u06FF]/;
+function drvCard(s){ var n=(s.name.split(' · ').filter(function(x){ return ARAB.test(x); })[0]||'').replace(/\s*\([^)]*\)/g,''), q=(s.q||'').trim();
+  if(n && q.indexOf(n)===0) q=q.slice(n.length).replace(/^[،,\s]+/,'');
+  return '<div class="drvc" dir="rtl" lang="ar"><p class="drvp">رجاءً، أريد أن أذهب إلى:</p><p class="drvn">'+esc(n||q)+'</p>'+(n&&q?'<p class="drvq">'+esc(q)+'</p>':'')+'</div><p class="note">“Please, I want to go to:” '+esc(s.name.split(' · ')[0])+(s.pin==='a'?'. The pin is approximate: ask again on the spot.':'')+'</p>'; }
+document.addEventListener('click',function(e){ var b=e.target.closest&&e.target.closest('[data-drv]'); if(!b) return; e.stopPropagation(); var s=S[b.getAttribute('data-drv')]; if(s) dlgOpen(drvCard(s),{cls:'drvbox'}); },true);
+(function(){ var st=document.createElement('style'); st.textContent='.drvc{text-align:center;padding:18px 4px 6px}.drvc p{margin:0}.drvp{font-size:18px;color:var(--muted)}.drvn{font-size:38px;line-height:1.35;font-weight:700;margin:10px 0 8px!important}.drvq{font-size:24px;line-height:1.5}'; document.head.appendChild(st); })();
 function popupHtml(s){
   var r=s.route, col=mode==='explore'?KCOL[s.k]:(r?r.color:'#8a8f98');
   var flag=(s.nv?'<p class="when">Not re-verified in 2026. Check before a special trip.</p>':'')+apxTxt(s,'when');
   return '<div class="pop"><h2><span class="kg pk" title="'+attr(KNAME[s.k]||'')+'" style="background:'+KCOL[s.k]+'">'+glyph(s.k)+'</span>'+esc(s.name)+'</h2>'+
-    '<p>'+esc(s.blurb)+'</p>'+(s.when?'<p class="when">'+esc(s.when)+'</p>':'')+(daysTxt(s)?'<p class="when">'+esc(daysTxt(s))+'</p>':'')+flag+
+    '<p>'+esc(s.blurb)+'</p>'+(s.when?'<p class="when">'+esc(s.when)+'</p>':'')+(daysTxt(s)?'<p class="when">'+esc(daysTxt(s))+'</p>':'')+drvTxt(s,'when')+flag+
     '<div class="links"><a href="'+gmPlace(s)+'" target="_blank" rel="noopener">Google Maps</a><a href="'+gmTransit(s)+'" target="_blank" rel="noopener">Transit</a><a href="'+cmap(s)+'" target="_blank" rel="noopener">Citymapper</a><a href="'+gimg(s.name,s.q)+'" target="_blank" rel="noopener">Photos</a></div>'+
     toolsRow(s.id)+
     '<button type="button" class="gbtn" data-guide="'+esc(s.id)+'">'+(GUIDE[s.id]?'Read the guide':'More: rating, visited, scores')+'</button></div>';
@@ -2232,13 +2242,14 @@ $('clrWalks').addEventListener('click',function(){ gen=[]; genFocus=null; if(foc
 // ================= EVENTS MODE =================
 var EV=EVDATA.EV, EVID={};
 var EVT={ex:{n:'Exhibition',c:'#d9480f'},gal:{n:'Gallery show or opening',c:'#1c7ed6'},inst:{n:'Installation or sound art',c:'#5f3dc4'},perf:{n:'Concert or performance',c:'#d6336c'},talk:{n:'Talk, tour or salon',c:'#0c8599'},fest:{n:'Festival or one-off happening',c:'#2f9e44'},par:{n:'Also on your list',c:'#6c757d'}};
-var EVK=['ex','gal','inst','perf','talk','fest','par'];
+var EVK=CFG.evOrder||['ex','gal','inst','perf','talk','fest','par'];
+if(CFG.evNames) Object.keys(CFG.evNames).forEach(function(k){ if(EVT[k]) EVT[k].n=CFG.evNames[k]; });
 var EVDOW={0:'0',1:'1',2:'2',3:'3',4:'4',5:'5',6:'6'};  // hours are stored per weekday
 var EVSTART=EVDATA.start||TODAY;
 var E={date:TODAY<EVSTART?EVSTART:TODAY,time:'any',q:'',free:false,ver:false,saved:false,focus:null};
 (function(){
   var h='<option value="any">Any date (still running)</option>', d=dateOf(TODAY<EVSTART?EVSTART:TODAY);
-  for(var i=0;i<28;i++){ var x=new Date(d.getFullYear(),d.getMonth(),d.getDate()+i), iso=isoOf(x);
+  for(var i=0;i<(CFG.evDays||28);i++){ var x=new Date(d.getFullYear(),d.getMonth(),d.getDate()+i), iso=isoOf(x);
     h+='<option value="'+iso+'">'+DAYN[x.getDay()]+' '+x.getDate()+' '+MON[x.getMonth()]+(iso===TODAY?' (today)':'')+'</option>'; }
   $('eDate').innerHTML=h; $('eDate').value=E.date;
 })();
@@ -2280,15 +2291,16 @@ function evTable(e,full){
 }
 function evWarn(e){
   var s='';
-  if(e.u) s+='<p class="evw">Unverified: hours or price come from listing sites. Check with the venue.</p>';
+  if(e.u) s+='<p class="evw">'+(CFG.evNames?'Unverified: the date, the hours or the price could not be confirmed. Ask in the same week.':'Unverified: hours or price come from listing sites. Check with the venue.')+'</p>';
   if(e.ap) s+='<p class="evw">Approximate pin: the street address was not in the sources.</p>';
   else if(e.la==null) s+='<p class="evw">No pin: no address in the sources.</p>';
   return s;
 }
 function evQuery(e){ return e.v+' '+(e.ad||CC.name); }
 function evLinks(e){
-  var q=evQuery(e);
-  return '<a href="'+gmSearch(q)+'" target="_blank" rel="noopener">Google Maps</a><a href="https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent(q)+'&travelmode=transit" target="_blank" rel="noopener">Transit</a>'+(e.src?'<a href="'+esc(e.src)+'" target="_blank" rel="noopener">Source</a>':'');
+  var q=evQuery(e), pl=e.place&&S[e.place], gm=pl?gmPlace(pl):(CFG.mapsLink==='pin'&&e.la!=null?'https://www.google.com/maps/search/?api=1&query='+e.la+'%2C'+e.lo:gmSearch(q));
+  if(pl) q=pl.lat+','+pl.lon;
+  return (pl?'<a href="#" data-evp="'+esc(e.place)+'">About the place</a>':'')+'<a href="'+gm+'" target="_blank" rel="noopener">Google Maps</a><a href="https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent(q)+'&travelmode=transit" target="_blank" rel="noopener">Transit</a>'+(e.src?'<a href="'+esc(e.src)+'" target="_blank" rel="noopener">Source</a>':'');
 }
 function evCopy(e){ return '<div class="btnrow" style="margin-top:6px"><button type="button" class="ghost sm" data-copy="'+attr(e.o?e.o+', '+e.v:e.v)+'">Copy name</button><button type="button" class="ghost sm" data-copy="'+attr(e.ad||e.v)+'">Copy address</button></div>'; }
 function evPopupHtml(e){
@@ -2296,6 +2308,7 @@ function evPopupHtml(e){
     '<button type="button" class="gbtn" data-evg="'+esc(e.id)+'">Full details</button>'+'<div class="links">'+evLinks(e)+'</div>'+toolsRow(e.id)+marksRow(e.id)+'</div>';
 }
 function openEvPopup(e){ if(e.la==null){ openEvGuide(e,{}); return; } L.popup({offset:[0,-8],maxWidth:320,autoPanPadding:[20,20]}).setLatLng([e.la,e.lo]).setContent(evPopupHtml(e)).openOn(map); }
+document.addEventListener('click',function(ev){ var b=ev.target.closest&&ev.target.closest('[data-evp]'); if(!b) return; ev.preventDefault(); ev.stopPropagation(); var pl=S[b.getAttribute('data-evp')]; if(pl){ map.closePopup(); openGuide(pl,{fly:true}); } },true);
 document.addEventListener('click',function(ev){ var b=ev.target.closest&&ev.target.closest('[data-evg]'); if(!b) return; var e=EVID[b.getAttribute('data-evg')]; if(e) openEvGuide(e,{}); },true);
 EV.forEach(function(e){
   EVID[e.id]=e;
@@ -2357,7 +2370,9 @@ $('evGroups').addEventListener('click',function(ev){
 });
 $('evClosed').innerHTML=EVDATA.CLOSED.map(function(c){ return '<div><h3>'+esc(c.n)+'</h3><p>'+esc(c.why)+'. '+esc(c.nx)+'.</p><p><a href="'+gmSearch(c.q)+'" target="_blank" rel="noopener">Open in Google Maps</a></p></div>'; }).join('');
 $('evLater').innerHTML=EVDATA.LATER.filter(function(x){ return !/already/i.test(x[1]); }).map(function(x){ return '<div><b>'+esc(x[0])+'</b>: '+esc(x[1])+'</div>'; }).join('');
-$('evwarn').textContent=EVDATA.note||'';
+$('evwarn').textContent=EVDATA.note||''; if(!EVDATA.note) $('evwarn').hidden=true;
+if(EVDATA.closedTitle) $('evClosed').closest('details').querySelector('summary').textContent=EVDATA.closedTitle;
+if(!EVDATA.CLOSED.length) $('evClosed').closest('details').hidden=true; if(!EVDATA.LATER.length) $('evLater').closest('details').hidden=true;
 if(!EV.length){ $('tEvents').hidden=true; document.querySelector('.seg').style.gridTemplateColumns='repeat(2,1fr)'; }
 
 // ================= GUIDE PANEL =================
@@ -2406,8 +2421,8 @@ function openGuide(s,opts){
     if(G2.x&&G2.x.length) h+=G2.x.map(function(p){ return '<p>'+mdi(p)+'</p>'; }).join('');
     if(G2.s) h+='<p class="gsrc">Sources (2): '+esc(G2.s)+'</p>';
     if(G2.u&&G2.u.length) h+='<div class="btnrow glinks">'+G2.u.map(function(x){ return '<a class="ghost sm" href="'+esc(x[1])+'" target="_blank" rel="noopener">'+esc(x[0])+' ↗</a>'; }).join('')+'</div>'; }
-  var prac=(s.when?'<p>'+esc(s.when)+'</p>':'')+(daysTxt(s)?'<p>'+esc(daysTxt(s))+'</p>':'')+(s.nv?'<p>Not re-verified in 2026. Check before a special trip.</p>':'')+apxTxt(s,'');
-  h+='<div class="gprac">'+prac+'<div class="btnrow" style="margin-top:8px"><button type="button" class="ghost sm" data-copy="'+attr(s.name)+'">Copy name</button>'+(s.q?'<button type="button" class="ghost sm" data-copy="'+attr(s.q)+'">Copy address</button>':'')+'</div>'+'<div class="links"><a href="'+gmPlace(s)+'" target="_blank" rel="noopener">Google Maps</a>'+(s.lat!=null?'<a href="'+gmTransit(s)+'" target="_blank" rel="noopener">Transit</a><a href="'+cmap(s)+'" target="_blank" rel="noopener">Citymapper</a>':'')+'<a href="'+gimg(s.name,s.q)+'" target="_blank" rel="noopener">Photos</a></div>'+toolsRow(s.id)+marksRow(s.id)+'</div>';
+  var prac=(s.when?'<p>'+esc(s.when)+'</p>':'')+(daysTxt(s)?'<p>'+esc(daysTxt(s))+'</p>':'')+drvTxt(s)+(s.nv?'<p>Not re-verified in 2026. Check before a special trip.</p>':'')+apxTxt(s,'');
+  h+='<div class="gprac">'+prac+'<div class="btnrow" style="margin-top:8px"><button type="button" class="ghost sm" data-copy="'+attr(s.name)+'">Copy name</button>'+(s.q?'<button type="button" class="ghost sm" data-copy="'+attr(s.q)+'">Copy address</button>':'')+(ARAB.test(s.name+(s.q||''))&&s.lat!=null?'<button type="button" class="ghost sm" data-drv="'+esc(s.id)+'">Show to a driver</button>':'')+'</div>'+'<div class="links"><a href="'+gmPlace(s)+'" target="_blank" rel="noopener">Google Maps</a>'+(s.lat!=null?'<a href="'+gmTransit(s)+'" target="_blank" rel="noopener">Transit</a><a href="'+cmap(s)+'" target="_blank" rel="noopener">Citymapper</a>':'')+'<a href="'+gimg(s.name,s.q)+'" target="_blank" rel="noopener">Photos</a></div>'+toolsRow(s.id)+marksRow(s.id)+'</div>';
   if(typeof gExtra==='function') h=h.replace('<div class="gprac">',gExtra(s)+'<div class="gprac">');
   if(G.s) h+='<p class="gsrc">Sources'+(G.g2?' (1)':'')+': '+esc(G.s)+'</p>';
   if(G.u&&G.u.length) h+='<div class="btnrow glinks">'+G.u.map(function(x){ return '<a class="ghost sm" href="'+esc(x[1])+'" target="_blank" rel="noopener">'+esc(x[0])+' ↗</a>'; }).join('')+'</div>';
@@ -3817,7 +3832,7 @@ HINT.sites='Every place on its own. Search, or set a point to see what is near i
   w.innerHTML='<button type="button" data-v="all">All sites</button><button type="button" data-v="study">Study</button>';
   $('hint').parentNode.insertBefore(w,$('hint'));
   var p=document.createElement('div'); p.className='pane'; p.id='pSites'; p.hidden=true;
-  p.innerHTML='<div class="ctrls"><label class="f wide">Find a place<input id="sQ" type="search" placeholder="e.g. Mollino, shelter" autocomplete="off"></label></div>'+
+  p.innerHTML='<div class="ctrls"><label class="f wide">Find a place<input id="sQ" type="search" placeholder="e.g. '+esc(CFG.findEg||'tower, library')+'" autocomplete="off"></label></div>'+
     '<div class="mslot"></div>'+
     '<div class="sec">Near a point</div>'+
     '<div class="btnrow"><button type="button" class="ghost sm" id="sMe">Use my location</button><button type="button" class="ghost sm" id="sPick">Pick on map</button><button type="button" class="ghost sm" id="sClr" hidden>Clear</button></div>'+
@@ -4364,7 +4379,7 @@ if(CFG.areasFile){ (function(){
       var pg=L.polygon(a.poly,{renderer:arRen,pane:'areas',stroke:false,fill:true,fillColor:pt?pt.c:'#000',fillOpacity:pt?1:0.001,interactive:true,bubblingMouseEvents:false});
       pg.on('click',function(){ select(a.id,false); });
       arLG.addLayer(pg);
-      if(pt && z>=14) arLbl.addLayer(L.marker(centroid(a.poly),{pane:'labels',interactive:false,icon:L.divIcon({className:'arlbl',html:esc(a.name),iconSize:null})}));
+      if(pt && z>=(AR.d.labelZoom||14)) arLbl.addLayer(L.marker(centroid(a.poly),{pane:'labels',interactive:false,icon:L.divIcon({className:'arlbl',html:esc(a.lb||a.name),iconSize:null})}));
       if(AR.sel===a.id) arTop.addLayer(L.polygon(a.poly,{pane:'lines',color:tok('--fg'),weight:2,dashArray:'5 5',fill:false,interactive:false}));
     });
     [arLG,arTop,arLbl].forEach(function(g){ if(!map.hasLayer(g)) g.addTo(map); });
@@ -4414,7 +4429,7 @@ if(CFG.areasFile){ (function(){
   if(hl) hl.insertAdjacentHTML('beforeend','<dt>Areas</dt><dd>The city painted by what people write about its streets. Pick a lens (each city has its own: where it is worth walking, building types, street life, cost, views, where to watch yourself…); a ? explains a term or lists prices, and some lenses add dots (viewpoints, markets). Tap an area for what it is like, which way to keep going, and the sources. With Locate on, it says which area you are in.</dd>');
 
   fetch(CFG.areasFile).then(function(r){ if(!r.ok) throw new Error('areas '+r.status); return r.json(); }).then(function(d){
-    AR.d=d; if(!lensById(AR.lens)) AR.lens=d.lenses[0].id;
+    AR.d=d; if(d.tab){ tb.textContent=d.tab; $('arListH').textContent=d.tab; } if(d.hint) HINT.areas=d.hint; if(!lensById(AR.lens)) AR.lens=d.lenses[0].id;
     if(sget(SK+'mode','routes')==='areas'){ setMode('areas'); }
     else if(mode==='areas') { refresh(); fitMode(); }
   }).catch(function(e){ console.error(e); tb.hidden=true; });
