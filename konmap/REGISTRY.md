@@ -129,7 +129,7 @@ Plovdiv 1.0 (replaced by cities/plovdiv) · Apps (HTML holder prototype). Old Gi
 - 2026-12-23 — Baghdad and Iraq, third round (live version 1798001241-15c7). Baghdad: `areas.json` (50 areas, 6 lenses, OSM quarter
   borders), `plans` (3–5 days, 1 day, 4 tastes each), fame `f` for all stops, Arabic names and corrected addresses, 243 links and 81
   explanations in the guides, events for January 2027. Iraq: `areas.json` (29 regions, tab named "Regions"), driving time from Baghdad on every
-  place (`dr`), practical line rewritten for all 316 places, events. Both: guides fact-checked, 41 pins moved, approximate pins 73 → 58.
+  place (`dr`), practical line rewritten for all 316 places, events. Both: guides fact-checked, 41 pins moved, approximate pins 73 → 57.
   Engine concrete/0.3, additive, off for other cities: `cfg.driveFrom` + `s.dr`; "Show to a driver" (Arabic names only); `areas.json` keys `tab`,
   `hint`, `labelZoom`, area `lb`; `cfg.evNames`, `evOrder`, `evDays`, event `place`, `evdata.closedTitle`; `cfg.findEg` (search example, the
   old Turin examples are gone). Shared pages (Rome, Vatra Dornei, Plovdiv) not rebuilt: nothing changes for them.
